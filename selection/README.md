@@ -7,7 +7,8 @@ Generated from the 20 seed runs (`runs/zika_v1_std_s42` – `s61`) by
 |---|---|
 | `consensus.json` | largest 2 Å RMSD cluster, then its lowest-energy pose |
 | `global_min.json` | lowest-energy pose across all 20 runs |
-| `hybrid.json` | consensus when the largest cluster has ≥ 8/20 seeds, otherwise global minimum |
+| `hybrid_base.json` | automated hybrid: consensus when the largest cluster has ≥ 8/20 seeds, otherwise global minimum |
+| `hybrid.json` | `hybrid_base.json` plus four manual PoseBusters fixes (used for the reported submission) |
 
 Each entry records the chosen `run`, its `energy`, `cluster_size`,
 `n_clusters`, and the global-minimum run/energy for reference.

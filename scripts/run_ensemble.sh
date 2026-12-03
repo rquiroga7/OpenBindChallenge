@@ -50,8 +50,9 @@ echo "==> selecting poses"
 .tools/validate-venv/bin/python scripts/select_poses.py \
     --runs 'runs/zika_v1_std_s*' --out selection/global_min.json --method global_min
 .tools/validate-venv/bin/python scripts/select_poses.py \
-    --runs 'runs/zika_v1_std_s*' --out selection/hybrid.json --method hybrid
+    --runs 'runs/zika_v1_std_s*' --out selection/hybrid_base.json --method hybrid
 
 echo "==> done"
 echo "Build a submission with:"
-echo "  python3 scripts/build_submission.py --selection selection/hybrid.json --out submission/hybrid"
+echo "  python3 scripts/build_submission.py --selection selection/hybrid_base.json --out submission/hybrid"
+echo "The committed selection/hybrid.json includes four manual PoseBusters fixes."

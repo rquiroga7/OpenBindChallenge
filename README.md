@@ -5,11 +5,13 @@ Docking run for the [OpenBind Blind Challenge 1](https://huggingface.co/spaces/o
 [vinardock-skill](https://github.com/arloa/vinardock-skill) pipeline.
 
 **Nothing has been uploaded to the challenge.** The validated submission
-zips are ready under `submission/`; submission is a separate, manual step.
+zips are generated locally under `submission/`; submission is a separate,
+manual step.
 
 The repository is self-contained except for the large/generated pieces:
 `vinardock-skill/`, `.tools/`, `runs/`, and the unpacked/zips under
-`submission/` are gitignored. `setup.sh` recreates them.
+`submission/` are gitignored. `setup.sh` recreates the toolchain and the
+committed selection JSONs reproduce the selected poses.
 
 ## Quick start
 
@@ -85,9 +87,10 @@ in the common receptor frame. The two base selections are:
 
 The recommended `hybrid` uses consensus when the largest cluster has at
 least 8/20 seeds (the ensemble agrees), and the global minimum otherwise
-(the ensemble is split, so trust the scoring function). Four ligands
-(117, 129, 176, 230) were moved to a nearby PoseBusters-passing pose;
-ligand 098 has no passing alternative near its converged binding mode.
+(the ensemble is split, so trust the scoring function). `hybrid_base.json` is
+the automated output; the committed `hybrid.json` adds four manual
+PoseBusters fixes (117, 129, 176, 230) and is the reported selection. Ligand
+098 has no passing alternative near its converged binding mode.
 
 ```bash
 .tools/validate-venv/bin/python scripts/select_poses.py \
@@ -134,6 +137,9 @@ protocol recover a known fragment binding mode.
 | `submission/consensus.zip` | 400 PDBs, largest-cluster pose for every ligand |
 | `submission/global_min.zip` | 400 PDBs, lowest-energy pose across all 20 runs |
 | `submission/v1.zip` | single-seed (42) baseline, kept for comparison |
+
+The archives are local build artifacts and are not committed; the committed
+`selection/*.json` files reproduce them with `scripts/build_submission.py`.
 
 Each PDB is the 29HN receptor (chains A/B) plus one ligand residue `LIG`
 on chain C, with ligand hydrogens removed and CONECT records added. Rebuild
