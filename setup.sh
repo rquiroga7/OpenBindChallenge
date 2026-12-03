@@ -53,7 +53,7 @@ fi
 echo "==> installing validation packages"
 "$ROOT/.tools/uvbin/uv" pip install \
     --python "$ROOT/.tools/validate-venv/bin/python" \
-    mdanalysis rdkit posebusters
+    mdanalysis rdkit posebusters gemmi
 
 echo
 echo "==> probe"

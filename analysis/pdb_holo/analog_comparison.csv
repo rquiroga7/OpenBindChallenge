@@ -1,0 +1,10 @@
+public,public_smiles,pdb,resolution,challenge,tanimoto,mapped_atoms,rmsd,centroid_dist,contact_jaccard,crystal_contacts,pred_contacts,shared
+T6R,CCn1cnc2c1cccc2,7H1X,1.4,blind_challenge_345,0.72,11,2.84,1.17,0.89,9,8,8
+US7,CS(=O)(=O)c1ccc(cc1)N2CCNCC2,7H1P,1.38,blind_challenge_330,0.69,15,4.45,4.19,0.29,9,9,4
+WKY,Cc1cnccc1NC(=O)C,7H23,1.49,blind_challenge_362,0.66,10,10.82,9.9,0.0,7,8,0
+VWJ,CC(C)Nc1[nH]c2ccccc2n1,7H1I,1.41,blind_challenge_042,0.65,11,0.26,0.07,0.8,10,8,8
+7HQ,c1ccc2c(c1)ncn2CO,5H4I,2.0,blind_challenge_345,0.61,10,1.94,1.61,0.75,6,8,6
+U4C,c1ccc2c(c1)C[C@@]3(CCCN3)C(=O)N2,7H1N,1.41,blind_challenge_098,0.61,15,4.73,3.08,0.64,7,11,7
+UWD,CNCc1nnc2n1cccc2,7H2O,1.71,blind_challenge_354,0.57,10,11.37,10.76,0.14,7,9,2
+W3S,c1ccn2c(c1)nnc2N,7H1T,1.42,blind_challenge_354,0.53,9,12.48,12.14,0.07,6,9,1
+JOV,CC(C)(CO)NC(=O)c1cccc(c1)Cl,7H1J,1.55,blind_challenge_099,0.52,15,6.52,4.78,0.69,9,13,9

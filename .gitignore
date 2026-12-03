@@ -22,3 +22,6 @@ nohup.out
 # OS/editor noise
 .DS_Store
 *~
+
+# Generated PDB holo scan (only the analog_ligands subset is committed)
+analysis/pdb_holo/ligands/

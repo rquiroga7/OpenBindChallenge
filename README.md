@@ -129,6 +129,18 @@ A control redock of the fragment `7HQ` from `5H4I` into `29HN` reproduced
 the crystal pose at 0.34–0.66 Å RMSD across five seeds, so the box and
 protocol recover a known fragment binding mode.
 
+### Public PDB cross-check
+
+`analysis/pdb_holo/REPORT.md` compares the predictions with 267 public Zika
+NS2B–NS3 holo entries (155 active-site ligands from 142 entries after
+filters). The predicted poses reproduce the crystallographic contact
+profile (Pearson 0.973, Spearman 0.944 against 20–36-heavy-atom crystal
+ligands) and all 400 centroids fall within 5 Å of a crystallographic ligand
+centroid. Close-analogue comparisons are strongest for
+`blind_challenge_042` (0.26 Å to the VWJ crystal pose) and
+`blind_challenge_345` (1.9–2.8 Å); `blind_challenge_098`, `_354` and `_362`
+are the least certain.
+
 ## Submissions (not uploaded)
 
 | File | Description |
@@ -155,9 +167,10 @@ python3 scripts/build_submission.py \
 ```
 setup.sh           clone skill, install PLIP + validation environment
 data/              inputs (CSV, SMILES, 29HN receptor, autobox reference)
+analysis/pdb_holo/ public PDB cross-check (report, ligand contacts, analogues)
 selection/         hybrid.json, consensus.json, global_min.json (ligand -> run)
 scripts/           run_ensemble.sh, build_submission.py, select_poses.py,
-                   validate_submission.py
+                   validate_submission.py, scan_pdb_holo.py
 submission/        PoseBusters result CSVs (zips/PDBs are gitignored)
 challenge-tools/   validator + evaluation code from the challenge tutorial
 runs/              per-seed run dirs (gitignored)
