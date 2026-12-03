@@ -90,8 +90,12 @@ Interpretation:
   same sub-pocket and shares all seven of its contact residues with our
   prediction, but the scaffold RMSD is 4.7 Å and 098 is the single
   PoseBusters failure (C···O at 2.37 Å). The bromine substituent and/or a
-  small orientational shift may be responsible; a U4C-template pose is
-  worth testing.
+  small orientational shift may be responsible. A trial U4C-template pose
+  (crystal scaffold plus Br placed along the replaced C–H vector) has a
+  minimum protein distance of 2.82 Å and passes the dock-mode
+  protein-distance, geometry and volume-overlap checks, suggesting a
+  template-guided correction could rescue this compound. It is not part of
+  the current submission.
 
 ## Control redock
 
