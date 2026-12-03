@@ -25,3 +25,9 @@ nohup.out
 
 # Generated PDB holo scan (only the analog_ligands subset is committed)
 analysis/pdb_holo/ligands/
+
+# Pose-diagnostic run directories (report/CSV/crystal inputs are committed)
+analysis/pose_diagnostics/*_score/
+analysis/pose_diagnostics/*_min/
+analysis/pose_diagnostics/*_dock_s*/
+analysis/pose_diagnostics/*.log

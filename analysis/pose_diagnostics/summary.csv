@@ -1,0 +1,6 @@
+ligand,crystal_score,min_score,min_rmsd_to_crystal,dock_best,dock_median,best_seed,best_rmsd_to_crystal,seeds_lt_1A,seeds_lt_2A,seeds_lt_3A,box_inside_fraction
+US7,-0.88,-3.66,0.03,-5.53,-5.53,5,0.61,20,20,20,1.0
+U4C,-5.0,-5.13,0.0,-5.18,-5.15,3,0.0,20,20,20,1.0
+JOV,10.15,-0.76,1.11,-4.67,-4.31,1,0.79,12,20,20,1.0
+WKY,-2.39,-3.62,0.63,-4.1,-4.1,4,0.56,20,20,20,1.0
+W3S,-3.27,-3.53,0.0,-4.71,-4.71,1,0.0,20,20,20,1.0

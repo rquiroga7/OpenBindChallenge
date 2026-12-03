@@ -141,6 +141,13 @@ centroid. Close-analogue comparisons are strongest for
 `blind_challenge_345` (1.9–2.8 Å); `blind_challenge_098`, `_354` and `_362`
 are the least certain.
 
+`analysis/pose_diagnostics/REPORT.md` tests whether those differences are
+protocol failures: the exact public ligands US7, U4C, JOV, WKY and W3S all
+dock back to their crystal poses (20/20 seeds within 2 Å; 0.56–0.79 Å for
+the best poses), and minimization stays in the same basin. The box contains
+100% of every crystal ligand, so the analogue differences are chemical, not
+box/search/scoring failures.
+
 ## Submissions (not uploaded)
 
 | File | Description |
@@ -168,6 +175,7 @@ python3 scripts/build_submission.py \
 setup.sh           clone skill, install PLIP + validation environment
 data/              inputs (CSV, SMILES, 29HN receptor, autobox reference)
 analysis/pdb_holo/ public PDB cross-check (report, ligand contacts, analogues)
+analysis/pose_diagnostics/ crystal-pose score/minimize/redock diagnostics
 selection/         hybrid.json, consensus.json, global_min.json (ligand -> run)
 scripts/           run_ensemble.sh, build_submission.py, select_poses.py,
                    validate_submission.py, scan_pdb_holo.py
