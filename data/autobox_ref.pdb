@@ -1,0 +1,25 @@
+REMARK  reference ligand 7HS from PDB 5H6V, superposed onto 29HN (CA RMSD check)
+HETATM    1 N    LIG Z 201      14.588  17.683  13.121  1.00  0.00           N
+HETATM    2 CA   LIG Z 201      13.204  17.211  13.041  1.00  0.00           C
+HETATM    3 CAA  LIG Z 201      16.382  19.201  13.530  1.00  0.00           C
+HETATM    4 CAB  LIG Z 201      14.877  18.887  13.595  1.00  0.00           C
+HETATM    5 CAN  LIG Z 201      11.058  15.859  15.835  1.00  0.00           C
+HETATM    6 CAO  LIG Z 201       9.775  15.216  15.267  1.00  0.00           C
+HETATM    7 CAQ  LIG Z 201      10.813  16.706  17.102  1.00  0.00           C
+HETATM    8 CAR  LIG Z 201      12.144  16.963  17.795  1.00  0.00           C
+HETATM    9 CAS  LIG Z 201      12.870  15.654  18.073  1.00  0.00           C
+HETATM   10 CAU  LIG Z 201      15.050  16.002  19.247  1.00  0.00           C
+HETATM   11 C    LIG Z 201      12.826  16.390  14.258  1.00  0.00           C
+HETATM   12 O    LIG Z 201      13.597  15.586  14.779  1.00  0.00           O
+HETATM   13 NAM  LIG Z 201      11.605  16.625  14.706  1.00  0.00           N
+HETATM   14 NAT  LIG Z 201      14.319  15.910  18.121  1.00  0.00           N
+HETATM   15 NAV  LIG Z 201      14.466  15.859  20.458  1.00  0.00           N
+HETATM   16 NAW  LIG Z 201      16.373  16.226  19.153  1.00  0.00           N
+HETATM   17 OAC  LIG Z 201      14.027  19.672  14.033  1.00  0.00           O
+HETATM   18 OAX  LIG Z 201       9.899  14.423  14.330  1.00  0.00           O
+HETATM   19 CB   LIG Z 201      13.075  16.343  11.778  1.00  0.00           C
+HETATM   20 CG   LIG Z 201      12.105  17.035  10.820  1.00  0.00           C
+HETATM   21 CD   LIG Z 201      12.844  18.079   9.992  1.00  0.00           C
+HETATM   22 CE   LIG Z 201      11.827  18.877   9.186  1.00  0.00           C
+HETATM   23 NZ   LIG Z 201      12.312  19.084   7.818  1.00  0.00           N
+END

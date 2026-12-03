@@ -1,0 +1,3633 @@
+{
+  "method": "global_min",
+  "cutoff": 2.0,
+  "n_runs": 20,
+  "runs": [
+    "runs/zika_v1_std_s42",
+    "runs/zika_v1_std_s43",
+    "runs/zika_v1_std_s44",
+    "runs/zika_v1_std_s45",
+    "runs/zika_v1_std_s46",
+    "runs/zika_v1_std_s47",
+    "runs/zika_v1_std_s48",
+    "runs/zika_v1_std_s49",
+    "runs/zika_v1_std_s50",
+    "runs/zika_v1_std_s51",
+    "runs/zika_v1_std_s52",
+    "runs/zika_v1_std_s53",
+    "runs/zika_v1_std_s54",
+    "runs/zika_v1_std_s55",
+    "runs/zika_v1_std_s56",
+    "runs/zika_v1_std_s57",
+    "runs/zika_v1_std_s58",
+    "runs/zika_v1_std_s59",
+    "runs/zika_v1_std_s60",
+    "runs/zika_v1_std_s61"
+  ],
+  "ligands": {
+    "blind_challenge_001": {
+      "run": "runs/zika_v1_std_s48",
+      "energy": -6.695,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s48",
+      "global_min_energy": -6.695,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_002": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.234,
+      "cluster_size": 11,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.234,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_003": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.525,
+      "cluster_size": 16,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.525,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_004": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -7.071,
+      "cluster_size": 17,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -7.071,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_005": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.567,
+      "cluster_size": 17,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.567,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_006": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -7.523,
+      "cluster_size": 16,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -7.523,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_007": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -6.363,
+      "cluster_size": 10,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -6.363,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_008": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -7.245,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -7.245,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_009": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.853,
+      "cluster_size": 18,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.853,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_010": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.246,
+      "cluster_size": 12,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.246,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_011": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.466,
+      "cluster_size": 16,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.466,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_012": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -6.97,
+      "cluster_size": 14,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -6.97,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_013": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -6.796,
+      "cluster_size": 18,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -6.796,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_014": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -4.237,
+      "cluster_size": 14,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -4.237,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_015": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -5.35,
+      "cluster_size": 18,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -5.35,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_016": {
+      "run": "runs/zika_v1_std_s52",
+      "energy": -5.333,
+      "cluster_size": 8,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s52",
+      "global_min_energy": -5.333,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_017": {
+      "run": "runs/zika_v1_std_s57",
+      "energy": -5.538,
+      "cluster_size": 13,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s57",
+      "global_min_energy": -5.538,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_018": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -4.917,
+      "cluster_size": 7,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -4.917,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_019": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -6.36,
+      "cluster_size": 14,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -6.36,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_020": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -5.1,
+      "cluster_size": 12,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -5.1,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_021": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -6.651,
+      "cluster_size": 8,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -6.651,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_022": {
+      "run": "runs/zika_v1_std_s57",
+      "energy": -4.911,
+      "cluster_size": 7,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s57",
+      "global_min_energy": -4.911,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_023": {
+      "run": "runs/zika_v1_std_s51",
+      "energy": -6.91,
+      "cluster_size": 13,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s51",
+      "global_min_energy": -6.91,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_024": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -6.101,
+      "cluster_size": 11,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -6.101,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_025": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -5.05,
+      "cluster_size": 11,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -5.05,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_026": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -4.148,
+      "cluster_size": 9,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -4.148,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_027": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -5.184,
+      "cluster_size": 18,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -5.184,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_028": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -3.989,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -3.989,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_029": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -3.961,
+      "cluster_size": 11,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -3.961,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_030": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -3.273,
+      "cluster_size": 17,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -3.273,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_031": {
+      "run": "runs/zika_v1_std_s56",
+      "energy": -4.083,
+      "cluster_size": 6,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s56",
+      "global_min_energy": -4.083,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_032": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -4.703,
+      "cluster_size": 14,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -4.703,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_033": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -4.865,
+      "cluster_size": 20,
+      "n_clusters": 1,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -4.865,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_034": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -4.461,
+      "cluster_size": 17,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -4.461,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_035": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -4.331,
+      "cluster_size": 7,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -4.331,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_036": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -4.508,
+      "cluster_size": 13,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -4.508,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_037": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -4.853,
+      "cluster_size": 6,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -4.853,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_038": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -4.347,
+      "cluster_size": 20,
+      "n_clusters": 1,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -4.347,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_039": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -5.203,
+      "cluster_size": 20,
+      "n_clusters": 1,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -5.203,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_040": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -4.047,
+      "cluster_size": 13,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -4.047,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_041": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -4.921,
+      "cluster_size": 20,
+      "n_clusters": 1,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -4.921,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_042": {
+      "run": "runs/zika_v1_std_s57",
+      "energy": -4.844,
+      "cluster_size": 7,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s57",
+      "global_min_energy": -4.844,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_043": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -4.158,
+      "cluster_size": 10,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -4.158,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_044": {
+      "run": "runs/zika_v1_std_s53",
+      "energy": -3.944,
+      "cluster_size": 11,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s53",
+      "global_min_energy": -3.944,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_045": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -4.215,
+      "cluster_size": 13,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -4.215,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_046": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -4.087,
+      "cluster_size": 20,
+      "n_clusters": 1,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -4.087,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_047": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -3.875,
+      "cluster_size": 16,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -3.875,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_048": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -4.012,
+      "cluster_size": 20,
+      "n_clusters": 1,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -4.012,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_049": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -4.028,
+      "cluster_size": 15,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -4.028,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_050": {
+      "run": "runs/zika_v1_std_s55",
+      "energy": -5.4,
+      "cluster_size": 14,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s55",
+      "global_min_energy": -5.4,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_051": {
+      "run": "runs/zika_v1_std_s48",
+      "energy": -6.544,
+      "cluster_size": 17,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s48",
+      "global_min_energy": -6.544,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_052": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.095,
+      "cluster_size": 16,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.095,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_053": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.242,
+      "cluster_size": 8,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.242,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_054": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -5.208,
+      "cluster_size": 9,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -5.208,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_055": {
+      "run": "runs/zika_v1_std_s53",
+      "energy": -5.935,
+      "cluster_size": 12,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s53",
+      "global_min_energy": -5.935,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_056": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -4.951,
+      "cluster_size": 16,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -4.951,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_057": {
+      "run": "runs/zika_v1_std_s53",
+      "energy": -6.972,
+      "cluster_size": 14,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s53",
+      "global_min_energy": -6.972,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_058": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -5.657,
+      "cluster_size": 9,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -5.657,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_059": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -6.902,
+      "cluster_size": 18,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -6.902,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_060": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.722,
+      "cluster_size": 17,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.722,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_061": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -5.774,
+      "cluster_size": 14,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -5.774,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_062": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -5.963,
+      "cluster_size": 10,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -5.963,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_063": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.55,
+      "cluster_size": 16,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.55,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_064": {
+      "run": "runs/zika_v1_std_s59",
+      "energy": -6.53,
+      "cluster_size": 13,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s59",
+      "global_min_energy": -6.53,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_065": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.307,
+      "cluster_size": 17,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.307,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_066": {
+      "run": "runs/zika_v1_std_s54",
+      "energy": -5.339,
+      "cluster_size": 10,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s54",
+      "global_min_energy": -5.339,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_067": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -6.167,
+      "cluster_size": 18,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -6.167,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_068": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.662,
+      "cluster_size": 12,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.662,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_069": {
+      "run": "runs/zika_v1_std_s56",
+      "energy": -6.906,
+      "cluster_size": 17,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s56",
+      "global_min_energy": -6.906,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_070": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -6.015,
+      "cluster_size": 17,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -6.015,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_071": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -6.524,
+      "cluster_size": 16,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -6.524,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_072": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -6.955,
+      "cluster_size": 17,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -6.955,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_073": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.982,
+      "cluster_size": 17,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.982,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_074": {
+      "run": "runs/zika_v1_std_s59",
+      "energy": -6.794,
+      "cluster_size": 11,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s59",
+      "global_min_energy": -6.794,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_075": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -5.236,
+      "cluster_size": 11,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -5.236,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_076": {
+      "run": "runs/zika_v1_std_s56",
+      "energy": -6.176,
+      "cluster_size": 9,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s56",
+      "global_min_energy": -6.176,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_077": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -6.744,
+      "cluster_size": 10,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -6.744,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_078": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -6.775,
+      "cluster_size": 16,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -6.775,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_079": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -6.292,
+      "cluster_size": 15,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -6.292,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_080": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -6.704,
+      "cluster_size": 16,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -6.704,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_081": {
+      "run": "runs/zika_v1_std_s57",
+      "energy": -6.416,
+      "cluster_size": 15,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s57",
+      "global_min_energy": -6.416,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_082": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.4,
+      "cluster_size": 20,
+      "n_clusters": 1,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.4,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_083": {
+      "run": "runs/zika_v1_std_s55",
+      "energy": -5.043,
+      "cluster_size": 6,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s55",
+      "global_min_energy": -5.043,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_084": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.275,
+      "cluster_size": 8,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.275,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_085": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -6.631,
+      "cluster_size": 7,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -6.631,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_086": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -6.258,
+      "cluster_size": 5,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -6.258,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_087": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -5.532,
+      "cluster_size": 18,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -5.532,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_088": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -5.255,
+      "cluster_size": 9,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -5.255,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_089": {
+      "run": "runs/zika_v1_std_s57",
+      "energy": -5.705,
+      "cluster_size": 8,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s57",
+      "global_min_energy": -5.705,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_090": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -6.27,
+      "cluster_size": 5,
+      "n_clusters": 9,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -6.27,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_091": {
+      "run": "runs/zika_v1_std_s53",
+      "energy": -5.698,
+      "cluster_size": 13,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s53",
+      "global_min_energy": -5.698,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_092": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.667,
+      "cluster_size": 17,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.667,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_093": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -5.695,
+      "cluster_size": 9,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -5.695,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_094": {
+      "run": "runs/zika_v1_std_s51",
+      "energy": -7.074,
+      "cluster_size": 16,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s51",
+      "global_min_energy": -7.074,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_095": {
+      "run": "runs/zika_v1_std_s56",
+      "energy": -5.476,
+      "cluster_size": 9,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s56",
+      "global_min_energy": -5.476,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_096": {
+      "run": "runs/zika_v1_std_s58",
+      "energy": -4.602,
+      "cluster_size": 5,
+      "n_clusters": 9,
+      "global_min_run": "runs/zika_v1_std_s58",
+      "global_min_energy": -4.602,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_097": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -5.181,
+      "cluster_size": 7,
+      "n_clusters": 9,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -5.181,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_098": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -5.739,
+      "cluster_size": 16,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -5.739,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_099": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -5.257,
+      "cluster_size": 10,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -5.257,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_100": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -5.926,
+      "cluster_size": 8,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -5.926,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_101": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.821,
+      "cluster_size": 16,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.821,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_102": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.911,
+      "cluster_size": 15,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.911,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_103": {
+      "run": "runs/zika_v1_std_s53",
+      "energy": -6.465,
+      "cluster_size": 13,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s53",
+      "global_min_energy": -6.465,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_104": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -6.303,
+      "cluster_size": 12,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -6.303,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_105": {
+      "run": "runs/zika_v1_std_s58",
+      "energy": -6.511,
+      "cluster_size": 6,
+      "n_clusters": 11,
+      "global_min_run": "runs/zika_v1_std_s58",
+      "global_min_energy": -6.511,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_106": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -6.098,
+      "cluster_size": 6,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -6.098,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_107": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -5.871,
+      "cluster_size": 13,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -5.871,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_108": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.383,
+      "cluster_size": 6,
+      "n_clusters": 9,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.383,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_109": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -6.994,
+      "cluster_size": 6,
+      "n_clusters": 9,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -6.994,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_110": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -5.948,
+      "cluster_size": 5,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -5.948,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_111": {
+      "run": "runs/zika_v1_std_s51",
+      "energy": -5.537,
+      "cluster_size": 9,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s51",
+      "global_min_energy": -5.537,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_112": {
+      "run": "runs/zika_v1_std_s48",
+      "energy": -6.885,
+      "cluster_size": 18,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s48",
+      "global_min_energy": -6.885,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_113": {
+      "run": "runs/zika_v1_std_s51",
+      "energy": -6.468,
+      "cluster_size": 8,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s51",
+      "global_min_energy": -6.468,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_114": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.52,
+      "cluster_size": 5,
+      "n_clusters": 12,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.52,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_115": {
+      "run": "runs/zika_v1_std_s54",
+      "energy": -7.338,
+      "cluster_size": 12,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s54",
+      "global_min_energy": -7.338,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_116": {
+      "run": "runs/zika_v1_std_s59",
+      "energy": -7.163,
+      "cluster_size": 5,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s59",
+      "global_min_energy": -7.163,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_117": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.677,
+      "cluster_size": 13,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -6.904,
+      "energy_penalty": 0.0,
+      "posebusters_fix": true,
+      "rmsd_to_global_min": 0.722844307480624
+    },
+    "blind_challenge_118": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.736,
+      "cluster_size": 6,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.736,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_119": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -7.415,
+      "cluster_size": 12,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -7.415,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_120": {
+      "run": "runs/zika_v1_std_s53",
+      "energy": -6.824,
+      "cluster_size": 14,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s53",
+      "global_min_energy": -6.824,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_121": {
+      "run": "runs/zika_v1_std_s59",
+      "energy": -6.852,
+      "cluster_size": 17,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s59",
+      "global_min_energy": -6.852,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_122": {
+      "run": "runs/zika_v1_std_s54",
+      "energy": -6.977,
+      "cluster_size": 11,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s54",
+      "global_min_energy": -6.977,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_123": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.82,
+      "cluster_size": 16,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.82,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_124": {
+      "run": "runs/zika_v1_std_s51",
+      "energy": -7.178,
+      "cluster_size": 9,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s51",
+      "global_min_energy": -7.178,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_125": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -6.576,
+      "cluster_size": 10,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -6.576,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_126": {
+      "run": "runs/zika_v1_std_s54",
+      "energy": -7.352,
+      "cluster_size": 5,
+      "n_clusters": 14,
+      "global_min_run": "runs/zika_v1_std_s54",
+      "global_min_energy": -7.352,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_127": {
+      "run": "runs/zika_v1_std_s55",
+      "energy": -7.032,
+      "cluster_size": 3,
+      "n_clusters": 12,
+      "global_min_run": "runs/zika_v1_std_s55",
+      "global_min_energy": -7.032,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_128": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -7.066,
+      "cluster_size": 14,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -7.066,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_129": {
+      "run": "runs/zika_v1_std_s54",
+      "energy": -7.76,
+      "cluster_size": 5,
+      "n_clusters": 9,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -8.077,
+      "energy_penalty": 0.0,
+      "posebusters_fix": true,
+      "rmsd_to_global_min": 0.9633298154491707
+    },
+    "blind_challenge_130": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -7.244,
+      "cluster_size": 17,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -7.244,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_131": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -7.627,
+      "cluster_size": 5,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -7.627,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_132": {
+      "run": "runs/zika_v1_std_s56",
+      "energy": -7.55,
+      "cluster_size": 10,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s56",
+      "global_min_energy": -7.55,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_133": {
+      "run": "runs/zika_v1_std_s59",
+      "energy": -6.871,
+      "cluster_size": 4,
+      "n_clusters": 12,
+      "global_min_run": "runs/zika_v1_std_s59",
+      "global_min_energy": -6.871,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_134": {
+      "run": "runs/zika_v1_std_s53",
+      "energy": -7.355,
+      "cluster_size": 3,
+      "n_clusters": 15,
+      "global_min_run": "runs/zika_v1_std_s53",
+      "global_min_energy": -7.355,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_135": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -7.709,
+      "cluster_size": 11,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -7.709,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_136": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -7.327,
+      "cluster_size": 9,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -7.327,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_137": {
+      "run": "runs/zika_v1_std_s57",
+      "energy": -6.35,
+      "cluster_size": 3,
+      "n_clusters": 13,
+      "global_min_run": "runs/zika_v1_std_s57",
+      "global_min_energy": -6.35,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_138": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -7.041,
+      "cluster_size": 6,
+      "n_clusters": 9,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -7.041,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_139": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -6.199,
+      "cluster_size": 8,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -6.199,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_140": {
+      "run": "runs/zika_v1_std_s55",
+      "energy": -6.202,
+      "cluster_size": 10,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s55",
+      "global_min_energy": -6.202,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_141": {
+      "run": "runs/zika_v1_std_s53",
+      "energy": -7.508,
+      "cluster_size": 8,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s53",
+      "global_min_energy": -7.508,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_142": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -6.994,
+      "cluster_size": 10,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -6.994,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_143": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.783,
+      "cluster_size": 14,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.783,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_144": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -7.14,
+      "cluster_size": 12,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -7.14,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_145": {
+      "run": "runs/zika_v1_std_s48",
+      "energy": -6.639,
+      "cluster_size": 15,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s48",
+      "global_min_energy": -6.639,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_146": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -7.281,
+      "cluster_size": 17,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -7.281,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_147": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -7.596,
+      "cluster_size": 9,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -7.596,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_148": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -7.202,
+      "cluster_size": 15,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -7.202,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_149": {
+      "run": "runs/zika_v1_std_s61",
+      "energy": -6.644,
+      "cluster_size": 14,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s61",
+      "global_min_energy": -6.644,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_150": {
+      "run": "runs/zika_v1_std_s54",
+      "energy": -7.134,
+      "cluster_size": 8,
+      "n_clusters": 9,
+      "global_min_run": "runs/zika_v1_std_s54",
+      "global_min_energy": -7.134,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_151": {
+      "run": "runs/zika_v1_std_s55",
+      "energy": -7.009,
+      "cluster_size": 9,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s55",
+      "global_min_energy": -7.009,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_152": {
+      "run": "runs/zika_v1_std_s53",
+      "energy": -7.235,
+      "cluster_size": 20,
+      "n_clusters": 1,
+      "global_min_run": "runs/zika_v1_std_s53",
+      "global_min_energy": -7.235,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_153": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -7.038,
+      "cluster_size": 17,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -7.038,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_154": {
+      "run": "runs/zika_v1_std_s52",
+      "energy": -6.859,
+      "cluster_size": 7,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s52",
+      "global_min_energy": -6.859,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_155": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -6.96,
+      "cluster_size": 17,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -6.96,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_156": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.854,
+      "cluster_size": 4,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.854,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_157": {
+      "run": "runs/zika_v1_std_s59",
+      "energy": -6.899,
+      "cluster_size": 11,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s59",
+      "global_min_energy": -6.899,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_158": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.945,
+      "cluster_size": 17,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.945,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_159": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -7.653,
+      "cluster_size": 12,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -7.653,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_160": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -7.721,
+      "cluster_size": 9,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -7.721,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_161": {
+      "run": "runs/zika_v1_std_s56",
+      "energy": -7.177,
+      "cluster_size": 15,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s56",
+      "global_min_energy": -7.177,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_162": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -7.38,
+      "cluster_size": 9,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -7.38,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_163": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.908,
+      "cluster_size": 20,
+      "n_clusters": 1,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.908,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_164": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -7.198,
+      "cluster_size": 14,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -7.198,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_165": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -6.954,
+      "cluster_size": 9,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -6.954,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_166": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -7.32,
+      "cluster_size": 11,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -7.32,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_167": {
+      "run": "runs/zika_v1_std_s52",
+      "energy": -6.671,
+      "cluster_size": 16,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s52",
+      "global_min_energy": -6.671,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_168": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -7.615,
+      "cluster_size": 10,
+      "n_clusters": 9,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -7.615,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_169": {
+      "run": "runs/zika_v1_std_s55",
+      "energy": -7.218,
+      "cluster_size": 9,
+      "n_clusters": 9,
+      "global_min_run": "runs/zika_v1_std_s55",
+      "global_min_energy": -7.218,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_170": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -7.719,
+      "cluster_size": 5,
+      "n_clusters": 9,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -7.719,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_171": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.697,
+      "cluster_size": 16,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.697,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_172": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -6.753,
+      "cluster_size": 17,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -6.753,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_173": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -7.812,
+      "cluster_size": 5,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -7.812,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_174": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -6.957,
+      "cluster_size": 12,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -6.957,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_175": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.994,
+      "cluster_size": 12,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.994,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_176": {
+      "run": "runs/zika_v1_std_s57",
+      "energy": -7.327,
+      "cluster_size": 5,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s57",
+      "global_min_energy": -7.327,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_177": {
+      "run": "runs/zika_v1_std_s48",
+      "energy": -6.491,
+      "cluster_size": 8,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s48",
+      "global_min_energy": -6.491,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_178": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.834,
+      "cluster_size": 8,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.834,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_179": {
+      "run": "runs/zika_v1_std_s54",
+      "energy": -6.728,
+      "cluster_size": 14,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s54",
+      "global_min_energy": -6.728,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_180": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.418,
+      "cluster_size": 14,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.418,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_181": {
+      "run": "runs/zika_v1_std_s55",
+      "energy": -7.346,
+      "cluster_size": 7,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s55",
+      "global_min_energy": -7.346,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_182": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.459,
+      "cluster_size": 11,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.459,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_183": {
+      "run": "runs/zika_v1_std_s57",
+      "energy": -6.682,
+      "cluster_size": 11,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s57",
+      "global_min_energy": -6.682,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_184": {
+      "run": "runs/zika_v1_std_s55",
+      "energy": -6.643,
+      "cluster_size": 11,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s55",
+      "global_min_energy": -6.643,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_185": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.421,
+      "cluster_size": 18,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.421,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_186": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.558,
+      "cluster_size": 6,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.558,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_187": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -5.975,
+      "cluster_size": 13,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -5.975,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_188": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -6.907,
+      "cluster_size": 10,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -6.907,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_189": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -7.051,
+      "cluster_size": 16,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -7.051,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_190": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -7.202,
+      "cluster_size": 6,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -7.202,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_191": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -6.445,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -6.445,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_192": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -7.398,
+      "cluster_size": 3,
+      "n_clusters": 14,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -7.398,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_193": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.526,
+      "cluster_size": 15,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.526,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_194": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -6.948,
+      "cluster_size": 4,
+      "n_clusters": 12,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -6.948,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_195": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -5.392,
+      "cluster_size": 9,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -5.392,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_196": {
+      "run": "runs/zika_v1_std_s48",
+      "energy": -6.755,
+      "cluster_size": 18,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s48",
+      "global_min_energy": -6.755,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_197": {
+      "run": "runs/zika_v1_std_s59",
+      "energy": -6.788,
+      "cluster_size": 14,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s59",
+      "global_min_energy": -6.788,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_198": {
+      "run": "runs/zika_v1_std_s54",
+      "energy": -6.351,
+      "cluster_size": 5,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s54",
+      "global_min_energy": -6.351,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_199": {
+      "run": "runs/zika_v1_std_s59",
+      "energy": -6.245,
+      "cluster_size": 10,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s59",
+      "global_min_energy": -6.245,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_200": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -6.509,
+      "cluster_size": 8,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -6.509,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_201": {
+      "run": "runs/zika_v1_std_s52",
+      "energy": -7.36,
+      "cluster_size": 7,
+      "n_clusters": 9,
+      "global_min_run": "runs/zika_v1_std_s52",
+      "global_min_energy": -7.36,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_202": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -7.311,
+      "cluster_size": 5,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -7.311,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_203": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.355,
+      "cluster_size": 10,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.355,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_204": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.491,
+      "cluster_size": 15,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.491,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_205": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -5.944,
+      "cluster_size": 10,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -5.944,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_206": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -6.606,
+      "cluster_size": 7,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -6.606,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_207": {
+      "run": "runs/zika_v1_std_s59",
+      "energy": -6.078,
+      "cluster_size": 10,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s59",
+      "global_min_energy": -6.078,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_208": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.157,
+      "cluster_size": 11,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.157,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_209": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.607,
+      "cluster_size": 15,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.607,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_210": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.129,
+      "cluster_size": 15,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.129,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_211": {
+      "run": "runs/zika_v1_std_s51",
+      "energy": -7.08,
+      "cluster_size": 9,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s51",
+      "global_min_energy": -7.08,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_212": {
+      "run": "runs/zika_v1_std_s58",
+      "energy": -6.549,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s58",
+      "global_min_energy": -6.549,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_213": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -6.795,
+      "cluster_size": 13,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -6.795,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_214": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.966,
+      "cluster_size": 12,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.966,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_215": {
+      "run": "runs/zika_v1_std_s58",
+      "energy": -6.799,
+      "cluster_size": 9,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s58",
+      "global_min_energy": -6.799,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_216": {
+      "run": "runs/zika_v1_std_s54",
+      "energy": -6.675,
+      "cluster_size": 15,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s54",
+      "global_min_energy": -6.675,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_217": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -7.205,
+      "cluster_size": 17,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -7.205,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_218": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -6.411,
+      "cluster_size": 15,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -6.411,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_219": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -7.054,
+      "cluster_size": 9,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -7.054,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_220": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -6.62,
+      "cluster_size": 7,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -6.62,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_221": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.028,
+      "cluster_size": 13,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.028,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_222": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.764,
+      "cluster_size": 15,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.764,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_223": {
+      "run": "runs/zika_v1_std_s54",
+      "energy": -6.646,
+      "cluster_size": 4,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s54",
+      "global_min_energy": -6.646,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_224": {
+      "run": "runs/zika_v1_std_s61",
+      "energy": -7.085,
+      "cluster_size": 8,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s61",
+      "global_min_energy": -7.085,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_225": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -6.433,
+      "cluster_size": 17,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -6.433,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_226": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.836,
+      "cluster_size": 5,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.836,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_227": {
+      "run": "runs/zika_v1_std_s48",
+      "energy": -7.385,
+      "cluster_size": 11,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s48",
+      "global_min_energy": -7.385,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_228": {
+      "run": "runs/zika_v1_std_s59",
+      "energy": -7.171,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s59",
+      "global_min_energy": -7.171,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_229": {
+      "run": "runs/zika_v1_std_s57",
+      "energy": -7.045,
+      "cluster_size": 16,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s57",
+      "global_min_energy": -7.045,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_230": {
+      "run": "runs/zika_v1_std_s57",
+      "energy": -6.861,
+      "cluster_size": 5,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s57",
+      "global_min_energy": -6.861,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_231": {
+      "run": "runs/zika_v1_std_s51",
+      "energy": -6.968,
+      "cluster_size": 6,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s51",
+      "global_min_energy": -6.968,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_232": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.329,
+      "cluster_size": 16,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.329,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_233": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -7.775,
+      "cluster_size": 8,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -7.775,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_234": {
+      "run": "runs/zika_v1_std_s53",
+      "energy": -6.916,
+      "cluster_size": 13,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s53",
+      "global_min_energy": -6.916,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_235": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -8.302,
+      "cluster_size": 10,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -8.302,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_236": {
+      "run": "runs/zika_v1_std_s54",
+      "energy": -7.784,
+      "cluster_size": 5,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s54",
+      "global_min_energy": -7.784,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_237": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -7.759,
+      "cluster_size": 15,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -7.759,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_238": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -7.522,
+      "cluster_size": 18,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -7.522,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_239": {
+      "run": "runs/zika_v1_std_s56",
+      "energy": -7.752,
+      "cluster_size": 17,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s56",
+      "global_min_energy": -7.752,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_240": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -7.14,
+      "cluster_size": 15,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -7.14,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_241": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -7.739,
+      "cluster_size": 12,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -7.739,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_242": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -7.471,
+      "cluster_size": 18,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -7.471,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_243": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -6.745,
+      "cluster_size": 10,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -6.745,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_244": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.346,
+      "cluster_size": 5,
+      "n_clusters": 11,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.346,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_245": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.452,
+      "cluster_size": 9,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.452,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_246": {
+      "run": "runs/zika_v1_std_s61",
+      "energy": -7.273,
+      "cluster_size": 8,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s61",
+      "global_min_energy": -7.273,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_247": {
+      "run": "runs/zika_v1_std_s52",
+      "energy": -7.219,
+      "cluster_size": 16,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s52",
+      "global_min_energy": -7.219,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_248": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.943,
+      "cluster_size": 14,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.943,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_249": {
+      "run": "runs/zika_v1_std_s48",
+      "energy": -6.156,
+      "cluster_size": 11,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s48",
+      "global_min_energy": -6.156,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_250": {
+      "run": "runs/zika_v1_std_s54",
+      "energy": -6.971,
+      "cluster_size": 15,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s54",
+      "global_min_energy": -6.971,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_251": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -6.651,
+      "cluster_size": 16,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -6.651,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_252": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.159,
+      "cluster_size": 16,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.159,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_253": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.354,
+      "cluster_size": 17,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.354,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_254": {
+      "run": "runs/zika_v1_std_s58",
+      "energy": -6.45,
+      "cluster_size": 14,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s58",
+      "global_min_energy": -6.45,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_255": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.442,
+      "cluster_size": 13,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.442,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_256": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -6.859,
+      "cluster_size": 12,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -6.859,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_257": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.559,
+      "cluster_size": 13,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.559,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_258": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.407,
+      "cluster_size": 8,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.407,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_259": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.527,
+      "cluster_size": 11,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.527,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_260": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -7.085,
+      "cluster_size": 11,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -7.085,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_261": {
+      "run": "runs/zika_v1_std_s52",
+      "energy": -6.696,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s52",
+      "global_min_energy": -6.696,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_262": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.889,
+      "cluster_size": 16,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.889,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_263": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.404,
+      "cluster_size": 14,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.404,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_264": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -5.984,
+      "cluster_size": 13,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -5.984,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_265": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -6.988,
+      "cluster_size": 20,
+      "n_clusters": 1,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -6.988,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_266": {
+      "run": "runs/zika_v1_std_s57",
+      "energy": -6.915,
+      "cluster_size": 15,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s57",
+      "global_min_energy": -6.915,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_267": {
+      "run": "runs/zika_v1_std_s48",
+      "energy": -7.147,
+      "cluster_size": 15,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s48",
+      "global_min_energy": -7.147,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_268": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.742,
+      "cluster_size": 17,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.742,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_269": {
+      "run": "runs/zika_v1_std_s48",
+      "energy": -6.302,
+      "cluster_size": 20,
+      "n_clusters": 1,
+      "global_min_run": "runs/zika_v1_std_s48",
+      "global_min_energy": -6.302,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_270": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.728,
+      "cluster_size": 15,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.728,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_271": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -6.355,
+      "cluster_size": 15,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -6.355,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_272": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -6.222,
+      "cluster_size": 18,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -6.222,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_273": {
+      "run": "runs/zika_v1_std_s48",
+      "energy": -6.564,
+      "cluster_size": 6,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s48",
+      "global_min_energy": -6.564,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_274": {
+      "run": "runs/zika_v1_std_s48",
+      "energy": -7.133,
+      "cluster_size": 8,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s48",
+      "global_min_energy": -7.133,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_275": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -7.112,
+      "cluster_size": 8,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -7.112,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_276": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -7.92,
+      "cluster_size": 16,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -7.92,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_277": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -7.001,
+      "cluster_size": 10,
+      "n_clusters": 9,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -7.001,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_278": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.81,
+      "cluster_size": 15,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.81,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_279": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -6.267,
+      "cluster_size": 9,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -6.267,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_280": {
+      "run": "runs/zika_v1_std_s51",
+      "energy": -6.271,
+      "cluster_size": 14,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s51",
+      "global_min_energy": -6.271,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_281": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.675,
+      "cluster_size": 13,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.675,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_282": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -7.108,
+      "cluster_size": 7,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -7.108,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_283": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.943,
+      "cluster_size": 7,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.943,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_284": {
+      "run": "runs/zika_v1_std_s57",
+      "energy": -7.36,
+      "cluster_size": 13,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s57",
+      "global_min_energy": -7.36,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_285": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.97,
+      "cluster_size": 14,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.97,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_286": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.749,
+      "cluster_size": 12,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.749,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_287": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -7.292,
+      "cluster_size": 5,
+      "n_clusters": 11,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -7.292,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_288": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.338,
+      "cluster_size": 18,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.338,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_289": {
+      "run": "runs/zika_v1_std_s48",
+      "energy": -7.302,
+      "cluster_size": 15,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s48",
+      "global_min_energy": -7.302,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_290": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -6.738,
+      "cluster_size": 14,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -6.738,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_291": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.922,
+      "cluster_size": 12,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.922,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_292": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -5.714,
+      "cluster_size": 9,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -5.714,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_293": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.304,
+      "cluster_size": 5,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.304,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_294": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -6.503,
+      "cluster_size": 10,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -6.503,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_295": {
+      "run": "runs/zika_v1_std_s57",
+      "energy": -6.179,
+      "cluster_size": 10,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s57",
+      "global_min_energy": -6.179,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_296": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -6.72,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -6.72,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_297": {
+      "run": "runs/zika_v1_std_s51",
+      "energy": -6.701,
+      "cluster_size": 7,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s51",
+      "global_min_energy": -6.701,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_298": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.302,
+      "cluster_size": 18,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.302,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_299": {
+      "run": "runs/zika_v1_std_s59",
+      "energy": -7.134,
+      "cluster_size": 12,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s59",
+      "global_min_energy": -7.134,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_300": {
+      "run": "runs/zika_v1_std_s54",
+      "energy": -6.964,
+      "cluster_size": 17,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s54",
+      "global_min_energy": -6.964,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_301": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -7.196,
+      "cluster_size": 17,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -7.196,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_302": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -7.216,
+      "cluster_size": 10,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -7.216,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_303": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.29,
+      "cluster_size": 13,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.29,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_304": {
+      "run": "runs/zika_v1_std_s48",
+      "energy": -7.078,
+      "cluster_size": 16,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s48",
+      "global_min_energy": -7.078,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_305": {
+      "run": "runs/zika_v1_std_s58",
+      "energy": -6.699,
+      "cluster_size": 9,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s58",
+      "global_min_energy": -6.699,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_306": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -6.765,
+      "cluster_size": 11,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -6.765,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_307": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.324,
+      "cluster_size": 13,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.324,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_308": {
+      "run": "runs/zika_v1_std_s58",
+      "energy": -6.744,
+      "cluster_size": 6,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s58",
+      "global_min_energy": -6.744,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_309": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.659,
+      "cluster_size": 17,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.659,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_310": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.763,
+      "cluster_size": 6,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.763,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_311": {
+      "run": "runs/zika_v1_std_s52",
+      "energy": -7.411,
+      "cluster_size": 20,
+      "n_clusters": 1,
+      "global_min_run": "runs/zika_v1_std_s52",
+      "global_min_energy": -7.411,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_312": {
+      "run": "runs/zika_v1_std_s55",
+      "energy": -6.388,
+      "cluster_size": 10,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s55",
+      "global_min_energy": -6.388,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_313": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.007,
+      "cluster_size": 8,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.007,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_314": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -7.143,
+      "cluster_size": 8,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -7.143,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_315": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -6.844,
+      "cluster_size": 7,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -6.844,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_316": {
+      "run": "runs/zika_v1_std_s54",
+      "energy": -6.991,
+      "cluster_size": 11,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s54",
+      "global_min_energy": -6.991,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_317": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.667,
+      "cluster_size": 16,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.667,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_318": {
+      "run": "runs/zika_v1_std_s57",
+      "energy": -4.481,
+      "cluster_size": 15,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s57",
+      "global_min_energy": -4.481,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_319": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -3.483,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -3.483,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_320": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -4.47,
+      "cluster_size": 17,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -4.47,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_321": {
+      "run": "runs/zika_v1_std_s59",
+      "energy": -3.507,
+      "cluster_size": 12,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s59",
+      "global_min_energy": -3.507,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_322": {
+      "run": "runs/zika_v1_std_s57",
+      "energy": -5.166,
+      "cluster_size": 11,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s57",
+      "global_min_energy": -5.166,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_323": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -5.14,
+      "cluster_size": 15,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -5.14,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_324": {
+      "run": "runs/zika_v1_std_s55",
+      "energy": -5.24,
+      "cluster_size": 5,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s55",
+      "global_min_energy": -5.24,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_325": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -4.7,
+      "cluster_size": 13,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -4.7,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_326": {
+      "run": "runs/zika_v1_std_s48",
+      "energy": -5.476,
+      "cluster_size": 9,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s48",
+      "global_min_energy": -5.476,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_327": {
+      "run": "runs/zika_v1_std_s48",
+      "energy": -4.071,
+      "cluster_size": 12,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s48",
+      "global_min_energy": -4.071,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_328": {
+      "run": "runs/zika_v1_std_s51",
+      "energy": -4.337,
+      "cluster_size": 15,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s51",
+      "global_min_energy": -4.337,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_329": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -4.423,
+      "cluster_size": 16,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -4.423,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_330": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -5.828,
+      "cluster_size": 20,
+      "n_clusters": 1,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -5.828,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_331": {
+      "run": "runs/zika_v1_std_s54",
+      "energy": -5.446,
+      "cluster_size": 14,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s54",
+      "global_min_energy": -5.446,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_332": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -5.207,
+      "cluster_size": 13,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -5.207,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_333": {
+      "run": "runs/zika_v1_std_s57",
+      "energy": -5.74,
+      "cluster_size": 5,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s57",
+      "global_min_energy": -5.74,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_334": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -4.363,
+      "cluster_size": 15,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -4.363,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_335": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -4.687,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -4.687,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_336": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -4.532,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -4.532,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_337": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -4.938,
+      "cluster_size": 10,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -4.938,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_338": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -6.562,
+      "cluster_size": 9,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -6.562,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_339": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.067,
+      "cluster_size": 14,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.067,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_340": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -6.334,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -6.334,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_341": {
+      "run": "runs/zika_v1_std_s55",
+      "energy": -7.076,
+      "cluster_size": 5,
+      "n_clusters": 11,
+      "global_min_run": "runs/zika_v1_std_s55",
+      "global_min_energy": -7.076,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_342": {
+      "run": "runs/zika_v1_std_s55",
+      "energy": -7.42,
+      "cluster_size": 16,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s55",
+      "global_min_energy": -7.42,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_343": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.949,
+      "cluster_size": 17,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.949,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_344": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -4.859,
+      "cluster_size": 9,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -4.859,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_345": {
+      "run": "runs/zika_v1_std_s54",
+      "energy": -4.02,
+      "cluster_size": 10,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s54",
+      "global_min_energy": -4.02,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_346": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -3.531,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -3.531,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_347": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -3.59,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -3.59,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_348": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -5.254,
+      "cluster_size": 14,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -5.254,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_349": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -5.287,
+      "cluster_size": 7,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -5.287,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_350": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -5.164,
+      "cluster_size": 15,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -5.164,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_351": {
+      "run": "runs/zika_v1_std_s60",
+      "energy": -5.161,
+      "cluster_size": 8,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s60",
+      "global_min_energy": -5.161,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_352": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -4.897,
+      "cluster_size": 18,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -4.897,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_353": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -3.761,
+      "cluster_size": 16,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -3.761,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_354": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -5.345,
+      "cluster_size": 15,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -5.345,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_355": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.109,
+      "cluster_size": 15,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.109,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_356": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -5.351,
+      "cluster_size": 11,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -5.351,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_357": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -4.224,
+      "cluster_size": 14,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -4.224,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_358": {
+      "run": "runs/zika_v1_std_s52",
+      "energy": -4.494,
+      "cluster_size": 10,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s52",
+      "global_min_energy": -4.494,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_359": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -4.096,
+      "cluster_size": 11,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -4.096,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_360": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -5.726,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -5.726,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_361": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -5.423,
+      "cluster_size": 18,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -5.423,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_362": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -4.512,
+      "cluster_size": 16,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -4.512,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_363": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.623,
+      "cluster_size": 17,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.623,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_364": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -7.122,
+      "cluster_size": 12,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -7.122,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_365": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -7.785,
+      "cluster_size": 11,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -7.785,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_366": {
+      "run": "runs/zika_v1_std_s55",
+      "energy": -6.602,
+      "cluster_size": 18,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s55",
+      "global_min_energy": -6.602,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_367": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -7.379,
+      "cluster_size": 7,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -7.379,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_368": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.408,
+      "cluster_size": 13,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.408,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_369": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.15,
+      "cluster_size": 10,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.15,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_370": {
+      "run": "runs/zika_v1_std_s50",
+      "energy": -7.437,
+      "cluster_size": 9,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s50",
+      "global_min_energy": -7.437,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_371": {
+      "run": "runs/zika_v1_std_s61",
+      "energy": -7.317,
+      "cluster_size": 7,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s61",
+      "global_min_energy": -7.317,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_372": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -7.47,
+      "cluster_size": 8,
+      "n_clusters": 9,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -7.47,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_373": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -7.289,
+      "cluster_size": 4,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -7.289,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_374": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.104,
+      "cluster_size": 9,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.104,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_375": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.256,
+      "cluster_size": 7,
+      "n_clusters": 10,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.256,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_376": {
+      "run": "runs/zika_v1_std_s58",
+      "energy": -7.851,
+      "cluster_size": 11,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s58",
+      "global_min_energy": -7.851,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_377": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -6.462,
+      "cluster_size": 10,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -6.462,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_378": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.704,
+      "cluster_size": 13,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.704,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_379": {
+      "run": "runs/zika_v1_std_s42",
+      "energy": -6.605,
+      "cluster_size": 8,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s42",
+      "global_min_energy": -6.605,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_380": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.4,
+      "cluster_size": 16,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.4,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_381": {
+      "run": "runs/zika_v1_std_s55",
+      "energy": -7.405,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s55",
+      "global_min_energy": -7.405,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_382": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -7.797,
+      "cluster_size": 17,
+      "n_clusters": 4,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -7.797,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_383": {
+      "run": "runs/zika_v1_std_s51",
+      "energy": -7.244,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s51",
+      "global_min_energy": -7.244,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_384": {
+      "run": "runs/zika_v1_std_s55",
+      "energy": -7.5,
+      "cluster_size": 12,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s55",
+      "global_min_energy": -7.5,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_385": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.41,
+      "cluster_size": 8,
+      "n_clusters": 6,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.41,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_386": {
+      "run": "runs/zika_v1_std_s53",
+      "energy": -7.129,
+      "cluster_size": 4,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s53",
+      "global_min_energy": -7.129,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_387": {
+      "run": "runs/zika_v1_std_s58",
+      "energy": -7.19,
+      "cluster_size": 10,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s58",
+      "global_min_energy": -7.19,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_388": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.584,
+      "cluster_size": 12,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.584,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_389": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -8.587,
+      "cluster_size": 9,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -8.587,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_390": {
+      "run": "runs/zika_v1_std_s49",
+      "energy": -7.163,
+      "cluster_size": 5,
+      "n_clusters": 9,
+      "global_min_run": "runs/zika_v1_std_s49",
+      "global_min_energy": -7.163,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_391": {
+      "run": "runs/zika_v1_std_s47",
+      "energy": -7.291,
+      "cluster_size": 14,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s47",
+      "global_min_energy": -7.291,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_392": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -7.722,
+      "cluster_size": 6,
+      "n_clusters": 9,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -7.722,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_393": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -7.644,
+      "cluster_size": 7,
+      "n_clusters": 8,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -7.644,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_394": {
+      "run": "runs/zika_v1_std_s45",
+      "energy": -6.672,
+      "cluster_size": 8,
+      "n_clusters": 7,
+      "global_min_run": "runs/zika_v1_std_s45",
+      "global_min_energy": -6.672,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_395": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.802,
+      "cluster_size": 19,
+      "n_clusters": 2,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.802,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_396": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -6.798,
+      "cluster_size": 20,
+      "n_clusters": 1,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -6.798,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_397": {
+      "run": "runs/zika_v1_std_s44",
+      "energy": -7.157,
+      "cluster_size": 17,
+      "n_clusters": 3,
+      "global_min_run": "runs/zika_v1_std_s44",
+      "global_min_energy": -7.157,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_398": {
+      "run": "runs/zika_v1_std_s46",
+      "energy": -6.859,
+      "cluster_size": 20,
+      "n_clusters": 1,
+      "global_min_run": "runs/zika_v1_std_s46",
+      "global_min_energy": -6.859,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_399": {
+      "run": "runs/zika_v1_std_s43",
+      "energy": -5.814,
+      "cluster_size": 14,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s43",
+      "global_min_energy": -5.814,
+      "energy_penalty": 0.0
+    },
+    "blind_challenge_400": {
+      "run": "runs/zika_v1_std_s58",
+      "energy": -6.523,
+      "cluster_size": 14,
+      "n_clusters": 5,
+      "global_min_run": "runs/zika_v1_std_s58",
+      "global_min_energy": -6.523,
+      "energy_penalty": 0.0
+    }
+  }
+}

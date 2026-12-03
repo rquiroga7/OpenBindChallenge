@@ -1,0 +1,24 @@
+# Local tool installations and environments
+.tools/
+vinardock-skill/
+.opencode/
+
+# Docking outputs are reproducible and large
+runs/
+
+# Unpacked submission PDBs and archives; rebuild with scripts/build_submission.py
+submission/*/
+submission/*.zip
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Logs and scratch files
+*.log
+nohup.out
+
+# OS/editor noise
+.DS_Store
+*~
