@@ -1,7 +1,6 @@
 # Conformational diversity of Zika NS2B–NS3 structures in the PDB
 
-Backbone and side-chain comparison of the public Zika NS2B–NS3 protease
-structures, using `29HN` as the reference frame.
+Backbone and side-chain comparison of the public Zika NS2B–NS3 protease structures, using `29HN` as the reference frame.
 
 ## Method
 
@@ -150,6 +149,97 @@ The flexible side chains in/near the pocket are:
   not represented in this ligand-bound set; it would dominate a comparison
   that included apo/open structures.
 
+## Docked poses contacting the flexible residues
+
+The 400 hybrid-selection poses were tested for side-chain contacts to
+`B:TRP50`, `B:TYR150`, `B:VAL154` and `B:ASN158`. A residue is counted as
+contacted when at least one ligand heavy atom is within the cutoff;
+"extensive" means at least three ligand heavy atoms within the cutoff.
+Both altloc A and B side-chain conformers were included for TRP50 and
+ASN158. Results are in `flexible_residue_contacts.csv` (4 Å) and
+`flexible_residue_contacts_5A.csv` (5 Å).
+
+### Summary
+
+| Target | Any contact, 4 Å | Extensive, 4 Å | Any contact, 5 Å | Extensive, 5 Å |
+|---|---:|---:|---:|---:|
+| B:TRP50 | 22/400 (5.5%) | 5/400 (1.2%) | 36/400 (9.0%) | 18/400 (4.5%) |
+| B:TYR150 | 296/400 (74.0%) | 27/400 (6.8%) | 360/400 (90.0%) | 284/400 (71.0%) |
+| B:VAL154 | 13/400 (3.2%) | 0/400 (0.0%) | 28/400 (7.0%) | 16/400 (4.0%) |
+| B:ASN158 | 0/400 (0.0%) | 0/400 (0.0%) | 3/400 (0.8%) | 0/400 (0.0%) |
+
+Number of flexible residues extensively contacted per pose:
+
+| Cutoff | 0 | 1 | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|---:|
+| 4 Å | 368 | 32 | 0 | 0 | 0 |
+| 5 Å | 92 | 299 | 8 | 1 | 0 |
+
+No pose contacts all four flexible residues extensively. At 5 Å one pose
+contacts three; eight poses contact two.
+
+### Strongest candidates at 5 Å
+
+| Ligand | Energy | Extensive targets | TRP50 atoms | TYR150 atoms | VAL154 atoms | ASN158 atoms | Total pairs |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| `blind_challenge_129` | −7.76 | **3** | 5 | 4 | 4 | 0 | 35 |
+| `blind_challenge_299` | −7.13 | 2 | 6 | 3 | 0 | 0 | 29 |
+| `blind_challenge_308` | −6.74 | 2 | 5 | 3 | 0 | 0 | 25 |
+| `blind_challenge_067` | −6.17 | 2 | 0 | 3 | 4 | 0 | 23 |
+| `blind_challenge_293` | −6.30 | 2 | 0 | 3 | 4 | 0 | 22 |
+| `blind_challenge_158` | −6.91 | 2 | 4 | 3 | 0 | 0 | 18 |
+| `blind_challenge_294` | −6.35 | 2 | 3 | 3 | 0 | 0 | 20 |
+| `blind_challenge_251` | −6.49 | 2 | 3 | 3 | 0 | 0 | 15 |
+| `blind_challenge_192` | −7.40 | 2 | 0 | 3 | 3 | 0 | 13 |
+| `blind_challenge_354` | −5.35 | 1 | **7** | 0 | 0 | 0 | 27 |
+| `blind_challenge_173` | −7.81 | 1 | 5 | 2 | 0 | 0 | 21 |
+| `blind_challenge_138` | −7.04 | 1 | 0 | 2 | **5** | 0 | 12 |
+
+At the stricter 4 Å cutoff the leaders are `blind_challenge_157`
+(TYR150, 5 atoms), `blind_challenge_299` and `_308` (TRP50, 4 atoms;
+TYR150, 1), `blind_challenge_163/164/265/311` (TYR150, 4), and
+`blind_challenge_354` (TRP50, 4). No pose has two extensive 4 Å contacts.
+
+### Interpretation
+
+- **`blind_challenge_129` is the clearest case for flexible docking.** It
+  is the only pose that extensively contacts three of the four flexible
+  residues (TRP50, TYR150 and VAL154) at 5 Å, with 13 ligand atoms and 35
+  contact pairs. It was also one of the four PoseBusters-adjusted poses,
+  so its binding mode is already less certain than the consensus.
+- **TRP50-specific cases:** `blind_challenge_354` makes the most extensive
+  TRP50 contact (7 atoms, 27 pairs), followed by `_299` (6), `_129`/`_308`/
+  `_173` (5). These are the poses most likely to benefit from a flexible
+  TRP50 side chain.
+- **VAL154-specific cases:** `blind_challenge_138` (5 atoms), `_067` and
+  `_293` (4 atoms), and `_192` (3). All also contact TYR150, but only the
+  VAL154 contact is extensive at 5 Å.
+- **TYR150 is the dominant flexible contact.** 90% of poses are within
+  5 Å and 71% are extensive; it is also a major crystallographic contact
+  (68% of the 155 crystal ligands). Flexible TYR150 would affect many
+  ligands, but it is already the main anchor of the predicted poses.
+- **ASN158 does not contact any selected pose at 4 Å** and only three poses
+  come within 5 Å. It is a peripheral flexible residue (1% crystal-ligand
+  contact frequency), so flexible ASN158 is unlikely to change these
+  poses.
+
+### Suggested flexible-docking shortlist
+
+Priority order for a flexible side-chain run covering TRP50/TYR150/VAL154:
+
+1. `blind_challenge_129` (all three)
+2. `blind_challenge_299`, `blind_challenge_308`, `blind_challenge_158`,
+   `blind_challenge_294`, `blind_challenge_251` (TRP50 + TYR150)
+3. `blind_challenge_067`, `blind_challenge_293`, `blind_challenge_192`
+   (TYR150 + VAL154)
+4. `blind_challenge_354` (TRP50 only, but the most extensive single
+   contact), `blind_challenge_138` (VAL154 only)
+
+`B:ASP129` is another flexible pocket residue (51% crystal-ligand contact
+frequency) and is contacted by many poses; although it was not in the
+requested list, adding it to the flexible set would cover the remaining
+major side-chain degree of freedom in the pocket.
+
 ## Caveats
 
 - All 201 structures are ligand-bound closed conformations. The excluded
@@ -166,6 +256,9 @@ The flexible side chains in/near the pocket are:
 
 - `per_residue_diversity.csv` — 194 residues with Cα RMSD, side-chain RMSD,
   χ angles, rotamer entropy, contact frequency and binding-site flag.
+- `flexible_residue_contacts.csv` — per-pose contacts to TRP50/TYR150/
+  VAL154/ASN158 at 4 Å.
+- `flexible_residue_contacts_5A.csv` — same at 5 Å.
 - `structure_summary.csv` — 201 structures with resolution, chain pair,
   alignment RMSD, NS2B closure distance, ligands and cluster labels.
 - `pairwise_ca_rmsd.csv` — 201 × 201 pairwise Cα RMSD matrix.

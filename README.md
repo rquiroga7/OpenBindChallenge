@@ -154,7 +154,11 @@ Backbone variation is small (per-residue Cα RMSD median 0.20 Å), and the
 catalytic triad/S1 residues are essentially single-conformer. The main
 side-chain flexibility in the pocket is at Asp129, Tyr150, Asn158, Val154,
 Ser160, Lys54 and Trp50; these are the residues most likely to benefit from
-flexible side-chain docking or multiple receptor conformations.
+flexible side-chain docking or multiple receptor conformations. The poses
+with the most extensive contacts to Trp50/Tyr150/Val154/Asn158 are
+`blind_challenge_129` (three of the four at 5 Å), `_299`/`_308`
+(Trp50+Tyr150), `_067`/`_293` (Tyr150+Val154), and `_354` (the largest
+Trp50 contact).
 
 ## Submissions (not uploaded)
 
