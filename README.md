@@ -160,11 +160,20 @@ with the most extensive contacts to Trp50/Tyr150/Val154/Asn158 are
 (Trp50+Tyr150), `_067`/`_293` (Tyr150+Val154), and `_354` (the largest
 Trp50 contact).
 
+A flexible Tyr150/Asp129 run (`runs/flex_Y150_D129`, 4 threads) improved
+the Vinardo score in 386/400 poses (median −0.92 kcal/mol), but the gain is
+driven mainly by Asp129 remodeling; 176 poses contact both residues
+extensively. The flex/rigid hybrid selection
+(`selection/flex_hybrid.json`, `submission/flex_hybrid.zip`) passes
+PoseBusters 400/400 and the official validator 400/400. See
+`analysis/conformational_diversity/REPORT.md` for the full comparison.
+
 ## Submissions (not uploaded)
 
 | File | Description |
 |---|---|
-| `submission/hybrid.zip` | **recommended** — consensus for strong clusters, global min for weak clusters |
+| `submission/hybrid.zip` | **recommended rigid** — consensus for strong clusters, global min for weak clusters |
+| `submission/flex_hybrid.zip` | flex/rigid hybrid — Tyr150/Asp129 flex where it passes PoseBusters and improves the score |
 | `submission/consensus.zip` | 400 PDBs, largest-cluster pose for every ligand |
 | `submission/global_min.zip` | 400 PDBs, lowest-energy pose across all 20 runs |
 | `submission/v1.zip` | single-seed (42) baseline, kept for comparison |
@@ -190,8 +199,10 @@ analysis/pdb_holo/ public PDB cross-check (report, ligand contacts, analogues)
 analysis/pose_diagnostics/ crystal-pose score/minimize/redock diagnostics
 analysis/conformational_diversity/ backbone/side-chain/rotamer diversity
 selection/         hybrid.json, consensus.json, global_min.json (ligand -> run)
-scripts/           run_ensemble.sh, build_submission.py, select_poses.py,
-                   validate_submission.py, scan_pdb_holo.py
+scripts/           run_ensemble.sh, run_flexible_docking.sh, build_submission.py,
+                   select_poses.py, validate_submission.py, scan_pdb_holo.py,
+                   analyze_conformational_diversity.py, flexible_residue_contacts.py,
+                   compare_flexible_docking.py
 submission/        PoseBusters result CSVs (zips/PDBs are gitignored)
 challenge-tools/   validator + evaluation code from the challenge tutorial
 runs/              per-seed run dirs (gitignored)

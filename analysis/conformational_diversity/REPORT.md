@@ -240,6 +240,147 @@ frequency) and is contacted by many poses; although it was not in the
 requested list, adding it to the flexible set would cover the remaining
 major side-chain degree of freedom in the pocket.
 
+## Flexible docking with Tyr150 and Asp129
+
+### Setup
+
+- Separate run: `runs/flex_Y150_D129/` (gitignored).
+- Flexible residues: `B:TYR150` and `B:ASP129`
+  (`--flexres.res B:Y150Y,B:D129D`).
+- `--threads 4`, standard recipe, 20 conformations, seed 42.
+- **400/400 ligands completed in 51.6 s.**
+- The flexible Cβ margin expanded the box from
+  22.607 × 21.249 × 28.640 Å to **25.495 × 21.249 × 32.232 Å**.
+- The pipeline's automatic dock validation fails closed in flex mode because
+  `log.csv` exposes `E_corrected` while REMARK 980 is the binding energy
+  (`binding_energy`). The run was therefore launched with `vinardock`
+  directly; a valid `dock/status.json` was built from the PDBT energies and
+  the pipeline `analyse` stage was run. `scripts/run_flexible_docking.sh`
+  reproduces the whole procedure.
+
+### Overall comparison
+
+| Metric | Result |
+|---|---:|
+| Ligands completed | 400/400 |
+| Flex energy better than rigid | 386/400 (96.5%) |
+| Median / mean energy change | −0.92 / −0.87 kcal/mol |
+| Energy range | −2.29 to +0.53 kcal/mol |
+| Pose RMSD, flex vs rigid | median 0.89 Å, mean 0.92 Å, max 3.62 Å |
+| Poses shifted >1 Å | 177/400 |
+| Poses shifted >2 Å | 39/400 |
+| Tyr150 side chain moved >1 Å | 241/400 (mean 1.17 Å) |
+| Asp129 side chain moved >1 Å | 366/400 (mean 2.70 Å) |
+| PoseBusters pass, flex | 396/400 |
+| PoseBusters pass, rigid | 399/400 |
+
+The four flex PoseBusters failures are internal steric clashes in
+`blind_challenge_118`, `_132`, `_135` and `_194`. Flex fixes the rigid
+failure `blind_challenge_098`, but the net physical-validity count is
+slightly lower (396 vs 399).
+
+### Focus subset: poses contacting both Tyr150 and Asp129
+
+The strict focus set is the 176 rigid poses with at least three ligand
+heavy atoms within 5 Å of both Tyr150 and Asp129 side chains.
+
+| Metric | Result |
+|---|---:|
+| Focus ligands | 176 |
+| Flex energy better | 170/176 |
+| Flex energy worse | 6/176 |
+| Median energy change | −0.87 kcal/mol |
+| Pose RMSD, median / max | 0.91 / 3.62 Å |
+| Pose RMSD >1 / >2 / >3 Å | 83 / 16 / 2 |
+| Tyr150 contacts: increased / unchanged / decreased / lost | 55 / 86 / 22 / 13 |
+| Asp129 contacts: increased / unchanged / decreased / lost | 26 / 14 / 48 / 88 |
+| PoseBusters pass, flex / rigid | 175/176 / 175/176 |
+
+The pattern is asymmetric: **Tyr150 is a stable anchor**, while **Asp129 is
+remodeled**. In the focus subset the flex run reduces Asp129 contacts in
+136/176 poses and loses them entirely in 88/176, while Tyr150 contacts are
+preserved or increased in 141/176.
+
+The most extreme subset — 12 poses with at least five ligand atoms on each
+residue — reinforces this: all 12 improve energetically, but mean Asp129
+contact atoms fall from 5.7 to 1.6 and are lost in 8/12, while Tyr150 falls
+only from 5.2 to 4.2. The energy gain in these poses is therefore partly
+the result of moving Asp129 out of contact.
+
+### Top focus improvements
+
+| Ligand | ΔE (kcal/mol) | Pose RMSD | Tyr150 atoms (rigid→flex) | Asp129 atoms (rigid→flex) | Tyr150 SC RMSD | Asp129 SC RMSD | PoseBusters |
+|---|---:|---:|---:|---:|---:|---:|---|
+| `blind_challenge_230` | −2.29 | 2.30 Å | 3 → 3 | 4 → 4 | 1.68 Å | 3.07 Å | pass |
+| `blind_challenge_176` | −1.86 | 2.60 Å | 3 → 3 | 3 → 2 | 1.62 Å | 3.08 Å | pass |
+| `blind_challenge_131` | −1.77 | 1.22 Å | 3 → 5 | 10 → 3 | 1.59 Å | 3.07 Å | pass |
+| `blind_challenge_125` | −1.63 | 1.18 Å | 3 → 4 | 3 → 0 | 1.58 Å | 2.99 Å | pass |
+| `blind_challenge_133` | −1.60 | 0.42 Å | 3 → 3 | 7 → 3 | 1.69 Å | 3.06 Å | pass |
+| `blind_challenge_370` | −1.57 | 0.52 Å | 4 → 3 | 8 → 3 | 0.27 Å | 2.66 Å | pass |
+| `blind_challenge_154` | −1.55 | 0.42 Å | 3 → 3 | 8 → 3 | 0.46 Å | 2.98 Å | pass |
+| `blind_challenge_263` | −1.53 | 0.14 Å | 5 → 5 | 5 → 5 | 0.64 Å | 1.56 Å | pass |
+| `blind_challenge_127` | −1.51 | 1.52 Å | 3 → 3 | 12 → 3 | 1.62 Å | 3.08 Å | pass |
+| `blind_challenge_174` | −1.49 | 0.60 Å | 3 → 3 | 10 → 2 | 1.64 Å | 3.07 Å | pass |
+| `blind_challenge_246` | −1.49 | 0.98 Å | 3 → 3 | 9 → 4 | 0.32 Å | 2.98 Å | pass |
+| `blind_challenge_223` | −1.48 | 0.62 Å | 3 → 3 | 11 → 2 | 1.62 Å | 3.09 Å | pass |
+
+`blind_challenge_118` is the cautionary case in this group: −1.77 kcal/mol,
+Tyr150 0 → 3 and Asp129 0 → 10, but the flex pose fails PoseBusters with an
+internal steric clash. The energy gain and new contacts are not usable
+without fixing the ligand geometry.
+
+The six focus cases where flex is worse should keep the rigid pose:
+`blind_challenge_115` (+0.07, 3.62 Å pose shift, both contacts lost),
+`_267` (+0.53), `_172` (+0.13, Asp129 contacts increase but score worsens),
+`_391` (+0.52), `_284` (+0.29) and `_390` (+0.17, 2.79 Å shift, both
+contacts lost).
+
+### `blind_challenge_129`, the three-flexible-residue pose
+
+In the rigid run, `blind_challenge_129` was the only pose contacting three
+of the four flexible residues extensively (Trp50, Tyr150, Val154). With
+Tyr150/Asp129 flexible it moves by 2.53 Å and its score improves only
+modestly (−7.76 → −8.10, ΔE = −0.34). Tyr150 contacts go 4 → 3 and Asp129
+2 → 1; Tyr150 moves 1.67 Å while Asp129 moves only 0.23 Å. This is a case
+where the flexible run changes the pose without a large energetic reward,
+so the pose remains uncertain.
+
+### Flex/rigid hybrid selection
+
+Because flex improves the score consistently but fails PoseBusters for four
+ligands and worsens six focus cases, a conservative selection was built:
+
+- use the flex pose when it passes PoseBusters and improves the Vinardo
+  score (or when the rigid pose fails PoseBusters but flex passes);
+- otherwise use the rigid hybrid pose.
+
+`selection/flex_hybrid.json` selects **382 flex poses and 18 rigid poses**.
+`submission/flex_hybrid.zip` passes the official validator **400/400** and
+PoseBusters **400/400**. This combines the score gains (median −0.93 kcal/mol
+for the chosen flex poses) with full physical validity.
+
+### Interpretation
+
+- Flexible Tyr150/Asp129 docking consistently lowers the Vinardo score
+  (≈0.9 kcal/mol median) and usually leaves the ligand pose close to the
+  rigid pose (median 0.9 Å).
+- The dominant mechanism is **Asp129 remodeling**: it moves by ~2.7 Å on
+  average and loses ligand contacts in most of the focus subset. The crystal
+  ensemble does show Asp129 rotamer diversity (five rotamers, 70% dominant,
+  entropy 1.36 bits), so some of this is plausible induced fit. But the
+  systematic loss of Asp129 contacts in the most Asp129-engaged poses means
+  part of the score gain may be receptor relaxation rather than a better
+  ligand pose.
+- **Tyr150 remains a stable anchor**; its contacts are preserved or
+  increased in most focus ligands even when its side chain moves ~1.2 Å.
+- The largest pose shifts (>2 Å in 39/400, >3 Å in 2/400) identify ligands
+  whose binding mode is sensitive to receptor flexibility. These should be
+  treated as hypotheses, not automatically preferred over rigid poses.
+- The flex/rigid hybrid is the best physical-validity option (400/400
+  PoseBusters) and is a reasonable conservative submission candidate. It
+  does not prove that the flex poses are more accurate: the challenge's
+  actual metrics are BiSyRMSD/lDDT-PLI, which need the withheld references.
+
 ## Caveats
 
 - All 201 structures are ligand-bound closed conformations. The excluded
@@ -259,6 +400,14 @@ major side-chain degree of freedom in the pocket.
 - `flexible_residue_contacts.csv` — per-pose contacts to TRP50/TYR150/
   VAL154/ASN158 at 4 Å.
 - `flexible_residue_contacts_5A.csv` — same at 5 Å.
+- `analysis/flexible_docking/flex_vs_rigid.csv` — all 400 flex/rigid
+  energies, pose RMSDs, side-chain movements and Tyr150/Asp129 contacts.
+- `analysis/flexible_docking/focus_ligands.csv` — the 176 poses with
+  extensive rigid contacts to both Tyr150 and Asp129.
+- `analysis/flexible_docking/posebusters_flex.csv` and
+  `posebusters_flex_hybrid.csv` — PoseBusters results.
+- `selection/flex_hybrid.json` — 382 flex / 18 rigid selection;
+  `submission/flex_hybrid.zip` is the validated archive (gitignored).
 - `structure_summary.csv` — 201 structures with resolution, chain pair,
   alignment RMSD, NS2B closure distance, ligands and cluster labels.
 - `pairwise_ca_rmsd.csv` — 201 × 201 pairwise Cα RMSD matrix.
