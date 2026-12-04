@@ -161,19 +161,23 @@ with the most extensive contacts to Trp50/Tyr150/Val154/Asn158 are
 Trp50 contact).
 
 A flexible Tyr150/Asp129 run (`runs/flex_Y150_D129`, 4 threads) improved
-the Vinardo score in 386/400 poses (median −0.92 kcal/mol), but the gain is
-driven mainly by Asp129 remodeling; 176 poses contact both residues
-extensively. The flex/rigid hybrid selection
+the Vinardo score in 386/400 poses (median −0.92 kcal/mol), but it often
+moves the ligand substantially (median 2.06 Å; 160/400 >3 Å) and the gain is
+driven mainly by Asp129 remodeling. The high-Tanimoto analogue comparison
+shows the risk: the best rigid match (`blind_challenge_042`, 0.26 Å to the
+VWJ crystal pose) is moved 9.86 Å away by flex docking, while both
+`blind_challenge_345` analogues get worse. The flex/rigid hybrid
 (`selection/flex_hybrid.json`, `submission/flex_hybrid.zip`) passes
-PoseBusters 400/400 and the official validator 400/400. See
+PoseBusters 400/400 and the official validator 400/400, but it is an
+**exploratory alternative**; the rigid `hybrid.zip` remains primary. See
 `analysis/conformational_diversity/REPORT.md` for the full comparison.
 
 ## Submissions (not uploaded)
 
 | File | Description |
 |---|---|
-| `submission/hybrid.zip` | **recommended rigid** — consensus for strong clusters, global min for weak clusters |
-| `submission/flex_hybrid.zip` | flex/rigid hybrid — Tyr150/Asp129 flex where it passes PoseBusters and improves the score |
+| `submission/hybrid.zip` | **primary/recommended** — rigid consensus for strong clusters, global min for weak clusters |
+| `submission/flex_hybrid.zip` | exploratory flex/rigid hybrid — Tyr150/Asp129 flex where it passes PoseBusters and improves the score; analogue-anchored for 042/345 |
 | `submission/consensus.zip` | 400 PDBs, largest-cluster pose for every ligand |
 | `submission/global_min.zip` | 400 PDBs, lowest-energy pose across all 20 runs |
 | `submission/v1.zip` | single-seed (42) baseline, kept for comparison |

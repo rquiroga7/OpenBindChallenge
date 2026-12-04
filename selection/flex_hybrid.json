@@ -1,5 +1,5 @@
 {
-  "method": "flex/rigid hybrid: flexible Tyr150+Asp129 pose when it passes PoseBusters and improves the Vinardo score; otherwise rigid hybrid pose",
+  "method": "flex/rigid hybrid: flexible Tyr150+Asp129 pose when it passes PoseBusters and improves the Vinardo score; rigid otherwise; rigid anchored for 042 and 345 because the high-Tanimoto analogues disagree with flex",
   "cutoff": 2.0,
   "n_runs": 20,
   "runs": [
@@ -37,7 +37,7 @@
       "rigid_run": "runs/zika_v1_std_s48",
       "rigid_energy": -6.695,
       "delta_vs_rigid": -0.677,
-      "pose_rmsd_vs_rigid": 0.599
+      "pose_rmsd_vs_rigid": 0.731
     },
     "blind_challenge_002": {
       "run": "runs/flex_Y150_D129",
@@ -51,7 +51,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.234,
       "delta_vs_rigid": -0.762,
-      "pose_rmsd_vs_rigid": 1.534
+      "pose_rmsd_vs_rigid": 7.665
     },
     "blind_challenge_003": {
       "run": "runs/flex_Y150_D129",
@@ -65,7 +65,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.525,
       "delta_vs_rigid": -0.181,
-      "pose_rmsd_vs_rigid": 1.446
+      "pose_rmsd_vs_rigid": 7.545
     },
     "blind_challenge_004": {
       "run": "runs/flex_Y150_D129",
@@ -79,7 +79,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -7.071,
       "delta_vs_rigid": -0.587,
-      "pose_rmsd_vs_rigid": 0.253
+      "pose_rmsd_vs_rigid": 0.305
     },
     "blind_challenge_005": {
       "run": "runs/flex_Y150_D129",
@@ -93,7 +93,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.567,
       "delta_vs_rigid": -0.841,
-      "pose_rmsd_vs_rigid": 0.042
+      "pose_rmsd_vs_rigid": 0.14
     },
     "blind_challenge_006": {
       "run": "runs/flex_Y150_D129",
@@ -107,7 +107,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -7.523,
       "delta_vs_rigid": -0.896,
-      "pose_rmsd_vs_rigid": 0.068
+      "pose_rmsd_vs_rigid": 0.114
     },
     "blind_challenge_007": {
       "run": "runs/flex_Y150_D129",
@@ -121,7 +121,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -6.363,
       "delta_vs_rigid": -1.163,
-      "pose_rmsd_vs_rigid": 1.585
+      "pose_rmsd_vs_rigid": 10.564
     },
     "blind_challenge_008": {
       "run": "runs/flex_Y150_D129",
@@ -135,7 +135,7 @@
       "rigid_run": "runs/zika_v1_std_s50",
       "rigid_energy": -7.245,
       "delta_vs_rigid": -1.095,
-      "pose_rmsd_vs_rigid": 0.061
+      "pose_rmsd_vs_rigid": 0.081
     },
     "blind_challenge_009": {
       "run": "runs/flex_Y150_D129",
@@ -149,7 +149,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.853,
       "delta_vs_rigid": -0.999,
-      "pose_rmsd_vs_rigid": 0.048
+      "pose_rmsd_vs_rigid": 0.095
     },
     "blind_challenge_010": {
       "run": "runs/flex_Y150_D129",
@@ -163,7 +163,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.246,
       "delta_vs_rigid": -0.927,
-      "pose_rmsd_vs_rigid": 1.464
+      "pose_rmsd_vs_rigid": 7.633
     },
     "blind_challenge_011": {
       "run": "runs/flex_Y150_D129",
@@ -177,7 +177,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.466,
       "delta_vs_rigid": -0.899,
-      "pose_rmsd_vs_rigid": 0.042
+      "pose_rmsd_vs_rigid": 0.138
     },
     "blind_challenge_012": {
       "run": "runs/flex_Y150_D129",
@@ -191,7 +191,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -6.97,
       "delta_vs_rigid": -1.067,
-      "pose_rmsd_vs_rigid": 0.242
+      "pose_rmsd_vs_rigid": 0.391
     },
     "blind_challenge_013": {
       "run": "runs/flex_Y150_D129",
@@ -205,7 +205,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -6.796,
       "delta_vs_rigid": -0.967,
-      "pose_rmsd_vs_rigid": 0.038
+      "pose_rmsd_vs_rigid": 0.082
     },
     "blind_challenge_014": {
       "run": "runs/flex_Y150_D129",
@@ -219,7 +219,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -4.237,
       "delta_vs_rigid": -1.096,
-      "pose_rmsd_vs_rigid": 0.604
+      "pose_rmsd_vs_rigid": 13.374
     },
     "blind_challenge_015": {
       "run": "runs/flex_Y150_D129",
@@ -233,7 +233,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -5.35,
       "delta_vs_rigid": -0.979,
-      "pose_rmsd_vs_rigid": 0.024
+      "pose_rmsd_vs_rigid": 0.326
     },
     "blind_challenge_016": {
       "run": "runs/flex_Y150_D129",
@@ -247,7 +247,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -5.249,
       "delta_vs_rigid": -0.934,
-      "pose_rmsd_vs_rigid": 1.2
+      "pose_rmsd_vs_rigid": 5.277
     },
     "blind_challenge_017": {
       "run": "runs/flex_Y150_D129",
@@ -261,7 +261,7 @@
       "rigid_run": "runs/zika_v1_std_s55",
       "rigid_energy": -5.054,
       "delta_vs_rigid": -0.798,
-      "pose_rmsd_vs_rigid": 0.58
+      "pose_rmsd_vs_rigid": 6.1
     },
     "blind_challenge_018": {
       "run": "runs/flex_Y150_D129",
@@ -275,7 +275,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -4.917,
       "delta_vs_rigid": -0.992,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 6.143
     },
     "blind_challenge_019": {
       "run": "runs/flex_Y150_D129",
@@ -289,7 +289,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -6.36,
       "delta_vs_rigid": -0.945,
-      "pose_rmsd_vs_rigid": 0.172
+      "pose_rmsd_vs_rigid": 0.341
     },
     "blind_challenge_020": {
       "run": "runs/flex_Y150_D129",
@@ -303,7 +303,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -5.1,
       "delta_vs_rigid": -0.978,
-      "pose_rmsd_vs_rigid": 0.019
+      "pose_rmsd_vs_rigid": 0.028
     },
     "blind_challenge_021": {
       "run": "runs/zika_v1_std_s42",
@@ -313,7 +313,8 @@
       "global_min_run": "runs/zika_v1_std_s42",
       "global_min_energy": -6.651,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_022": {
       "run": "runs/flex_Y150_D129",
@@ -327,7 +328,7 @@
       "rigid_run": "runs/zika_v1_std_s57",
       "rigid_energy": -4.911,
       "delta_vs_rigid": -0.843,
-      "pose_rmsd_vs_rigid": 0.422
+      "pose_rmsd_vs_rigid": 3.934
     },
     "blind_challenge_023": {
       "run": "runs/zika_v1_std_s51",
@@ -337,7 +338,8 @@
       "global_min_run": "runs/zika_v1_std_s51",
       "global_min_energy": -6.91,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_024": {
       "run": "runs/flex_Y150_D129",
@@ -351,7 +353,7 @@
       "rigid_run": "runs/zika_v1_std_s53",
       "rigid_energy": -5.724,
       "delta_vs_rigid": -0.303,
-      "pose_rmsd_vs_rigid": 1.717
+      "pose_rmsd_vs_rigid": 6.58
     },
     "blind_challenge_025": {
       "run": "runs/flex_Y150_D129",
@@ -365,7 +367,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -5.05,
       "delta_vs_rigid": -0.868,
-      "pose_rmsd_vs_rigid": 1.671
+      "pose_rmsd_vs_rigid": 5.765
     },
     "blind_challenge_026": {
       "run": "runs/flex_Y150_D129",
@@ -379,7 +381,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -3.916,
       "delta_vs_rigid": -1.132,
-      "pose_rmsd_vs_rigid": 0.009
+      "pose_rmsd_vs_rigid": 4.082
     },
     "blind_challenge_027": {
       "run": "runs/flex_Y150_D129",
@@ -393,7 +395,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -5.184,
       "delta_vs_rigid": -1.019,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 0.154
     },
     "blind_challenge_028": {
       "run": "runs/flex_Y150_D129",
@@ -407,7 +409,7 @@
       "rigid_run": "runs/zika_v1_std_s57",
       "rigid_energy": -3.983,
       "delta_vs_rigid": -1.627,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 12.318
     },
     "blind_challenge_029": {
       "run": "runs/flex_Y150_D129",
@@ -421,7 +423,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -3.653,
       "delta_vs_rigid": -1.121,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 3.542
     },
     "blind_challenge_030": {
       "run": "runs/flex_Y150_D129",
@@ -435,7 +437,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -3.273,
       "delta_vs_rigid": -0.916,
-      "pose_rmsd_vs_rigid": 0.023
+      "pose_rmsd_vs_rigid": 4.778
     },
     "blind_challenge_031": {
       "run": "runs/flex_Y150_D129",
@@ -449,7 +451,7 @@
       "rigid_run": "runs/zika_v1_std_s56",
       "rigid_energy": -4.083,
       "delta_vs_rigid": -0.67,
-      "pose_rmsd_vs_rigid": 1.117
+      "pose_rmsd_vs_rigid": 8.448
     },
     "blind_challenge_032": {
       "run": "runs/flex_Y150_D129",
@@ -463,7 +465,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -4.703,
       "delta_vs_rigid": -0.908,
-      "pose_rmsd_vs_rigid": 0.071
+      "pose_rmsd_vs_rigid": 0.2
     },
     "blind_challenge_033": {
       "run": "runs/flex_Y150_D129",
@@ -477,7 +479,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -4.865,
       "delta_vs_rigid": -1.01,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 0.045
     },
     "blind_challenge_034": {
       "run": "runs/flex_Y150_D129",
@@ -491,7 +493,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -4.461,
       "delta_vs_rigid": -0.528,
-      "pose_rmsd_vs_rigid": 0.785
+      "pose_rmsd_vs_rigid": 3.428
     },
     "blind_challenge_035": {
       "run": "runs/flex_Y150_D129",
@@ -505,7 +507,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -4.331,
       "delta_vs_rigid": -0.539,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 3.873
     },
     "blind_challenge_036": {
       "run": "runs/flex_Y150_D129",
@@ -519,7 +521,7 @@
       "rigid_run": "runs/zika_v1_std_s48",
       "rigid_energy": -4.46,
       "delta_vs_rigid": -0.933,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 0.73
     },
     "blind_challenge_037": {
       "run": "runs/flex_Y150_D129",
@@ -533,7 +535,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -4.853,
       "delta_vs_rigid": -0.781,
-      "pose_rmsd_vs_rigid": 0.049
+      "pose_rmsd_vs_rigid": 2.611
     },
     "blind_challenge_038": {
       "run": "runs/flex_Y150_D129",
@@ -547,7 +549,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -4.347,
       "delta_vs_rigid": -1.304,
-      "pose_rmsd_vs_rigid": 0.074
+      "pose_rmsd_vs_rigid": 0.351
     },
     "blind_challenge_039": {
       "run": "runs/flex_Y150_D129",
@@ -561,7 +563,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -5.203,
       "delta_vs_rigid": -1.265,
-      "pose_rmsd_vs_rigid": 0.2
+      "pose_rmsd_vs_rigid": 0.45
     },
     "blind_challenge_040": {
       "run": "runs/flex_Y150_D129",
@@ -575,7 +577,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -4.047,
       "delta_vs_rigid": -0.915,
-      "pose_rmsd_vs_rigid": 0.634
+      "pose_rmsd_vs_rigid": 11.806
     },
     "blind_challenge_041": {
       "run": "runs/flex_Y150_D129",
@@ -589,21 +591,18 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -4.921,
       "delta_vs_rigid": -0.439,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 2.277
     },
     "blind_challenge_042": {
-      "run": "runs/flex_Y150_D129",
-      "energy": -5.475,
+      "run": "runs/zika_v1_std_s57",
+      "energy": -4.844,
       "cluster_size": 7,
       "n_clusters": 5,
       "global_min_run": "runs/zika_v1_std_s57",
       "global_min_energy": -4.844,
       "energy_penalty": 0.0,
-      "source": "flex",
-      "rigid_run": "runs/zika_v1_std_s57",
-      "rigid_energy": -4.844,
-      "delta_vs_rigid": -0.631,
-      "pose_rmsd_vs_rigid": 0.001
+      "source": "rigid",
+      "analog_anchor": true
     },
     "blind_challenge_043": {
       "run": "runs/flex_Y150_D129",
@@ -617,7 +616,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -4.158,
       "delta_vs_rigid": -0.931,
-      "pose_rmsd_vs_rigid": 0.0
+      "pose_rmsd_vs_rigid": 0.569
     },
     "blind_challenge_044": {
       "run": "runs/flex_Y150_D129",
@@ -631,7 +630,7 @@
       "rigid_run": "runs/zika_v1_std_s53",
       "rigid_energy": -3.944,
       "delta_vs_rigid": -0.67,
-      "pose_rmsd_vs_rigid": 0.595
+      "pose_rmsd_vs_rigid": 2.344
     },
     "blind_challenge_045": {
       "run": "runs/flex_Y150_D129",
@@ -645,7 +644,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -3.991,
       "delta_vs_rigid": -0.961,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 0.061
     },
     "blind_challenge_046": {
       "run": "runs/flex_Y150_D129",
@@ -659,7 +658,7 @@
       "rigid_run": "runs/zika_v1_std_s50",
       "rigid_energy": -4.087,
       "delta_vs_rigid": -0.935,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 1.246
     },
     "blind_challenge_047": {
       "run": "runs/flex_Y150_D129",
@@ -673,7 +672,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -3.875,
       "delta_vs_rigid": -0.978,
-      "pose_rmsd_vs_rigid": 0.696
+      "pose_rmsd_vs_rigid": 2.226
     },
     "blind_challenge_048": {
       "run": "runs/flex_Y150_D129",
@@ -687,7 +686,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -4.012,
       "delta_vs_rigid": -0.95,
-      "pose_rmsd_vs_rigid": 0.005
+      "pose_rmsd_vs_rigid": 0.127
     },
     "blind_challenge_049": {
       "run": "runs/flex_Y150_D129",
@@ -701,7 +700,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -4.028,
       "delta_vs_rigid": -0.764,
-      "pose_rmsd_vs_rigid": 1.077
+      "pose_rmsd_vs_rigid": 1.391
     },
     "blind_challenge_050": {
       "run": "runs/flex_Y150_D129",
@@ -715,7 +714,7 @@
       "rigid_run": "runs/zika_v1_std_s55",
       "rigid_energy": -5.4,
       "delta_vs_rigid": -1.18,
-      "pose_rmsd_vs_rigid": 0.886
+      "pose_rmsd_vs_rigid": 4.852
     },
     "blind_challenge_051": {
       "run": "runs/flex_Y150_D129",
@@ -729,7 +728,7 @@
       "rigid_run": "runs/zika_v1_std_s48",
       "rigid_energy": -6.544,
       "delta_vs_rigid": -0.966,
-      "pose_rmsd_vs_rigid": 0.083
+      "pose_rmsd_vs_rigid": 0.121
     },
     "blind_challenge_052": {
       "run": "runs/flex_Y150_D129",
@@ -743,7 +742,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.095,
       "delta_vs_rigid": -1.062,
-      "pose_rmsd_vs_rigid": 1.656
+      "pose_rmsd_vs_rigid": 7.607
     },
     "blind_challenge_053": {
       "run": "runs/flex_Y150_D129",
@@ -757,7 +756,7 @@
       "rigid_run": "runs/zika_v1_std_s53",
       "rigid_energy": -6.075,
       "delta_vs_rigid": -1.267,
-      "pose_rmsd_vs_rigid": 1.119
+      "pose_rmsd_vs_rigid": 7.672
     },
     "blind_challenge_054": {
       "run": "runs/flex_Y150_D129",
@@ -771,7 +770,7 @@
       "rigid_run": "runs/zika_v1_std_s50",
       "rigid_energy": -5.199,
       "delta_vs_rigid": -0.919,
-      "pose_rmsd_vs_rigid": 1.013
+      "pose_rmsd_vs_rigid": 2.219
     },
     "blind_challenge_055": {
       "run": "runs/flex_Y150_D129",
@@ -785,7 +784,7 @@
       "rigid_run": "runs/zika_v1_std_s53",
       "rigid_energy": -5.935,
       "delta_vs_rigid": -1.297,
-      "pose_rmsd_vs_rigid": 0.99
+      "pose_rmsd_vs_rigid": 7.425
     },
     "blind_challenge_056": {
       "run": "runs/flex_Y150_D129",
@@ -799,7 +798,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -4.951,
       "delta_vs_rigid": -1.091,
-      "pose_rmsd_vs_rigid": 0.033
+      "pose_rmsd_vs_rigid": 0.263
     },
     "blind_challenge_057": {
       "run": "runs/flex_Y150_D129",
@@ -813,7 +812,7 @@
       "rigid_run": "runs/zika_v1_std_s53",
       "rigid_energy": -6.972,
       "delta_vs_rigid": -0.829,
-      "pose_rmsd_vs_rigid": 0.062
+      "pose_rmsd_vs_rigid": 0.157
     },
     "blind_challenge_058": {
       "run": "runs/flex_Y150_D129",
@@ -827,7 +826,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -5.657,
       "delta_vs_rigid": -1.16,
-      "pose_rmsd_vs_rigid": 0.705
+      "pose_rmsd_vs_rigid": 6.863
     },
     "blind_challenge_059": {
       "run": "runs/flex_Y150_D129",
@@ -841,7 +840,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -6.902,
       "delta_vs_rigid": -0.815,
-      "pose_rmsd_vs_rigid": 0.017
+      "pose_rmsd_vs_rigid": 0.065
     },
     "blind_challenge_060": {
       "run": "runs/flex_Y150_D129",
@@ -855,7 +854,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.722,
       "delta_vs_rigid": -0.77,
-      "pose_rmsd_vs_rigid": 1.719
+      "pose_rmsd_vs_rigid": 7.997
     },
     "blind_challenge_061": {
       "run": "runs/flex_Y150_D129",
@@ -869,7 +868,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -5.774,
       "delta_vs_rigid": -1.17,
-      "pose_rmsd_vs_rigid": 0.083
+      "pose_rmsd_vs_rigid": 0.142
     },
     "blind_challenge_062": {
       "run": "runs/flex_Y150_D129",
@@ -883,7 +882,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -5.937,
       "delta_vs_rigid": -1.088,
-      "pose_rmsd_vs_rigid": 1.513
+      "pose_rmsd_vs_rigid": 8.55
     },
     "blind_challenge_063": {
       "run": "runs/flex_Y150_D129",
@@ -897,7 +896,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.55,
       "delta_vs_rigid": -0.768,
-      "pose_rmsd_vs_rigid": 1.349
+      "pose_rmsd_vs_rigid": 14.228
     },
     "blind_challenge_064": {
       "run": "runs/flex_Y150_D129",
@@ -911,7 +910,7 @@
       "rigid_run": "runs/zika_v1_std_s59",
       "rigid_energy": -6.53,
       "delta_vs_rigid": -0.999,
-      "pose_rmsd_vs_rigid": 1.508
+      "pose_rmsd_vs_rigid": 7.257
     },
     "blind_challenge_065": {
       "run": "runs/flex_Y150_D129",
@@ -925,7 +924,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.307,
       "delta_vs_rigid": -0.656,
-      "pose_rmsd_vs_rigid": 1.568
+      "pose_rmsd_vs_rigid": 2.736
     },
     "blind_challenge_066": {
       "run": "runs/flex_Y150_D129",
@@ -939,7 +938,7 @@
       "rigid_run": "runs/zika_v1_std_s54",
       "rigid_energy": -5.339,
       "delta_vs_rigid": -0.332,
-      "pose_rmsd_vs_rigid": 1.33
+      "pose_rmsd_vs_rigid": 7.515
     },
     "blind_challenge_067": {
       "run": "runs/zika_v1_std_s50",
@@ -949,7 +948,8 @@
       "global_min_run": "runs/zika_v1_std_s50",
       "global_min_energy": -6.167,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_068": {
       "run": "runs/flex_Y150_D129",
@@ -963,7 +963,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.662,
       "delta_vs_rigid": -0.886,
-      "pose_rmsd_vs_rigid": 0.166
+      "pose_rmsd_vs_rigid": 0.224
     },
     "blind_challenge_069": {
       "run": "runs/flex_Y150_D129",
@@ -977,7 +977,7 @@
       "rigid_run": "runs/zika_v1_std_s56",
       "rigid_energy": -6.906,
       "delta_vs_rigid": -0.641,
-      "pose_rmsd_vs_rigid": 1.73
+      "pose_rmsd_vs_rigid": 7.983
     },
     "blind_challenge_070": {
       "run": "runs/flex_Y150_D129",
@@ -991,7 +991,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -6.015,
       "delta_vs_rigid": -0.894,
-      "pose_rmsd_vs_rigid": 0.067
+      "pose_rmsd_vs_rigid": 0.167
     },
     "blind_challenge_071": {
       "run": "runs/flex_Y150_D129",
@@ -1005,7 +1005,7 @@
       "rigid_run": "runs/zika_v1_std_s50",
       "rigid_energy": -6.524,
       "delta_vs_rigid": -1.795,
-      "pose_rmsd_vs_rigid": 0.23
+      "pose_rmsd_vs_rigid": 0.63
     },
     "blind_challenge_072": {
       "run": "runs/flex_Y150_D129",
@@ -1019,7 +1019,7 @@
       "rigid_run": "runs/zika_v1_std_s60",
       "rigid_energy": -6.955,
       "delta_vs_rigid": -0.856,
-      "pose_rmsd_vs_rigid": 0.011
+      "pose_rmsd_vs_rigid": 0.083
     },
     "blind_challenge_073": {
       "run": "runs/flex_Y150_D129",
@@ -1033,7 +1033,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.982,
       "delta_vs_rigid": -0.774,
-      "pose_rmsd_vs_rigid": 0.016
+      "pose_rmsd_vs_rigid": 0.086
     },
     "blind_challenge_074": {
       "run": "runs/flex_Y150_D129",
@@ -1047,7 +1047,7 @@
       "rigid_run": "runs/zika_v1_std_s61",
       "rigid_energy": -6.368,
       "delta_vs_rigid": -1.464,
-      "pose_rmsd_vs_rigid": 1.475
+      "pose_rmsd_vs_rigid": 7.282
     },
     "blind_challenge_075": {
       "run": "runs/flex_Y150_D129",
@@ -1061,7 +1061,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -5.236,
       "delta_vs_rigid": -0.632,
-      "pose_rmsd_vs_rigid": 1.624
+      "pose_rmsd_vs_rigid": 2.59
     },
     "blind_challenge_076": {
       "run": "runs/flex_Y150_D129",
@@ -1075,7 +1075,7 @@
       "rigid_run": "runs/zika_v1_std_s56",
       "rigid_energy": -6.176,
       "delta_vs_rigid": -1.061,
-      "pose_rmsd_vs_rigid": 0.011
+      "pose_rmsd_vs_rigid": 0.105
     },
     "blind_challenge_077": {
       "run": "runs/flex_Y150_D129",
@@ -1089,7 +1089,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -6.684,
       "delta_vs_rigid": -1.116,
-      "pose_rmsd_vs_rigid": 0.901
+      "pose_rmsd_vs_rigid": 1.018
     },
     "blind_challenge_078": {
       "run": "runs/zika_v1_std_s49",
@@ -1099,7 +1099,8 @@
       "global_min_run": "runs/zika_v1_std_s49",
       "global_min_energy": -6.775,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_079": {
       "run": "runs/flex_Y150_D129",
@@ -1113,7 +1114,7 @@
       "rigid_run": "runs/zika_v1_std_s55",
       "rigid_energy": -6.152,
       "delta_vs_rigid": -0.865,
-      "pose_rmsd_vs_rigid": 0.08
+      "pose_rmsd_vs_rigid": 0.228
     },
     "blind_challenge_080": {
       "run": "runs/flex_Y150_D129",
@@ -1127,7 +1128,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -6.704,
       "delta_vs_rigid": -0.97,
-      "pose_rmsd_vs_rigid": 1.31
+      "pose_rmsd_vs_rigid": 7.69
     },
     "blind_challenge_081": {
       "run": "runs/flex_Y150_D129",
@@ -1141,7 +1142,7 @@
       "rigid_run": "runs/zika_v1_std_s57",
       "rigid_energy": -6.416,
       "delta_vs_rigid": -1.293,
-      "pose_rmsd_vs_rigid": 1.335
+      "pose_rmsd_vs_rigid": 7.204
     },
     "blind_challenge_082": {
       "run": "runs/flex_Y150_D129",
@@ -1155,7 +1156,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.4,
       "delta_vs_rigid": -1.238,
-      "pose_rmsd_vs_rigid": 0.026
+      "pose_rmsd_vs_rigid": 0.153
     },
     "blind_challenge_083": {
       "run": "runs/flex_Y150_D129",
@@ -1169,7 +1170,7 @@
       "rigid_run": "runs/zika_v1_std_s55",
       "rigid_energy": -5.043,
       "delta_vs_rigid": -0.849,
-      "pose_rmsd_vs_rigid": 1.337
+      "pose_rmsd_vs_rigid": 5.942
     },
     "blind_challenge_084": {
       "run": "runs/flex_Y150_D129",
@@ -1183,7 +1184,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.275,
       "delta_vs_rigid": -0.291,
-      "pose_rmsd_vs_rigid": 1.778
+      "pose_rmsd_vs_rigid": 9.149
     },
     "blind_challenge_085": {
       "run": "runs/flex_Y150_D129",
@@ -1197,7 +1198,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -6.631,
       "delta_vs_rigid": -1.01,
-      "pose_rmsd_vs_rigid": 0.545
+      "pose_rmsd_vs_rigid": 0.662
     },
     "blind_challenge_086": {
       "run": "runs/flex_Y150_D129",
@@ -1211,7 +1212,7 @@
       "rigid_run": "runs/zika_v1_std_s60",
       "rigid_energy": -6.258,
       "delta_vs_rigid": -0.345,
-      "pose_rmsd_vs_rigid": 1.872
+      "pose_rmsd_vs_rigid": 7.997
     },
     "blind_challenge_087": {
       "run": "runs/flex_Y150_D129",
@@ -1225,7 +1226,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -5.528,
       "delta_vs_rigid": -0.252,
-      "pose_rmsd_vs_rigid": 1.592
+      "pose_rmsd_vs_rigid": 6.481
     },
     "blind_challenge_088": {
       "run": "runs/flex_Y150_D129",
@@ -1239,7 +1240,7 @@
       "rigid_run": "runs/zika_v1_std_s61",
       "rigid_energy": -4.981,
       "delta_vs_rigid": -1.071,
-      "pose_rmsd_vs_rigid": 0.115
+      "pose_rmsd_vs_rigid": 0.376
     },
     "blind_challenge_089": {
       "run": "runs/flex_Y150_D129",
@@ -1253,7 +1254,7 @@
       "rigid_run": "runs/zika_v1_std_s57",
       "rigid_energy": -5.705,
       "delta_vs_rigid": -0.757,
-      "pose_rmsd_vs_rigid": 0.566
+      "pose_rmsd_vs_rigid": 5.532
     },
     "blind_challenge_090": {
       "run": "runs/flex_Y150_D129",
@@ -1267,7 +1268,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -6.27,
       "delta_vs_rigid": -0.528,
-      "pose_rmsd_vs_rigid": 1.903
+      "pose_rmsd_vs_rigid": 13.847
     },
     "blind_challenge_091": {
       "run": "runs/flex_Y150_D129",
@@ -1281,7 +1282,7 @@
       "rigid_run": "runs/zika_v1_std_s59",
       "rigid_energy": -5.596,
       "delta_vs_rigid": -0.898,
-      "pose_rmsd_vs_rigid": 0.08
+      "pose_rmsd_vs_rigid": 0.162
     },
     "blind_challenge_092": {
       "run": "runs/flex_Y150_D129",
@@ -1295,7 +1296,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.667,
       "delta_vs_rigid": -1.109,
-      "pose_rmsd_vs_rigid": 0.029
+      "pose_rmsd_vs_rigid": 0.06
     },
     "blind_challenge_093": {
       "run": "runs/flex_Y150_D129",
@@ -1309,7 +1310,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -5.695,
       "delta_vs_rigid": -0.939,
-      "pose_rmsd_vs_rigid": 0.011
+      "pose_rmsd_vs_rigid": 0.02
     },
     "blind_challenge_094": {
       "run": "runs/flex_Y150_D129",
@@ -1323,7 +1324,7 @@
       "rigid_run": "runs/zika_v1_std_s51",
       "rigid_energy": -7.074,
       "delta_vs_rigid": -0.967,
-      "pose_rmsd_vs_rigid": 0.016
+      "pose_rmsd_vs_rigid": 0.022
     },
     "blind_challenge_095": {
       "run": "runs/flex_Y150_D129",
@@ -1337,7 +1338,7 @@
       "rigid_run": "runs/zika_v1_std_s56",
       "rigid_energy": -5.476,
       "delta_vs_rigid": -0.893,
-      "pose_rmsd_vs_rigid": 1.524
+      "pose_rmsd_vs_rigid": 7.86
     },
     "blind_challenge_096": {
       "run": "runs/flex_Y150_D129",
@@ -1351,7 +1352,7 @@
       "rigid_run": "runs/zika_v1_std_s58",
       "rigid_energy": -4.602,
       "delta_vs_rigid": -0.783,
-      "pose_rmsd_vs_rigid": 0.5
+      "pose_rmsd_vs_rigid": 6.354
     },
     "blind_challenge_097": {
       "run": "runs/flex_Y150_D129",
@@ -1365,7 +1366,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -5.181,
       "delta_vs_rigid": -1.026,
-      "pose_rmsd_vs_rigid": 0.176
+      "pose_rmsd_vs_rigid": 0.437
     },
     "blind_challenge_098": {
       "run": "runs/flex_Y150_D129",
@@ -1379,7 +1380,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -5.739,
       "delta_vs_rigid": -0.7,
-      "pose_rmsd_vs_rigid": 0.012
+      "pose_rmsd_vs_rigid": 5.616
     },
     "blind_challenge_099": {
       "run": "runs/flex_Y150_D129",
@@ -1393,7 +1394,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -5.192,
       "delta_vs_rigid": -1.321,
-      "pose_rmsd_vs_rigid": 1.378
+      "pose_rmsd_vs_rigid": 2.632
     },
     "blind_challenge_100": {
       "run": "runs/flex_Y150_D129",
@@ -1407,7 +1408,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -5.926,
       "delta_vs_rigid": -0.612,
-      "pose_rmsd_vs_rigid": 1.793
+      "pose_rmsd_vs_rigid": 3.726
     },
     "blind_challenge_101": {
       "run": "runs/flex_Y150_D129",
@@ -1421,7 +1422,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.821,
       "delta_vs_rigid": -0.087,
-      "pose_rmsd_vs_rigid": 2.592
+      "pose_rmsd_vs_rigid": 10.658
     },
     "blind_challenge_102": {
       "run": "runs/flex_Y150_D129",
@@ -1435,7 +1436,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.911,
       "delta_vs_rigid": -0.868,
-      "pose_rmsd_vs_rigid": 1.039
+      "pose_rmsd_vs_rigid": 4.233
     },
     "blind_challenge_103": {
       "run": "runs/flex_Y150_D129",
@@ -1449,7 +1450,7 @@
       "rigid_run": "runs/zika_v1_std_s53",
       "rigid_energy": -6.465,
       "delta_vs_rigid": -0.45,
-      "pose_rmsd_vs_rigid": 2.38
+      "pose_rmsd_vs_rigid": 5.475
     },
     "blind_challenge_104": {
       "run": "runs/flex_Y150_D129",
@@ -1463,7 +1464,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -6.303,
       "delta_vs_rigid": -0.631,
-      "pose_rmsd_vs_rigid": 1.468
+      "pose_rmsd_vs_rigid": 7.865
     },
     "blind_challenge_105": {
       "run": "runs/flex_Y150_D129",
@@ -1477,7 +1478,7 @@
       "rigid_run": "runs/zika_v1_std_s58",
       "rigid_energy": -6.511,
       "delta_vs_rigid": -0.641,
-      "pose_rmsd_vs_rigid": 1.425
+      "pose_rmsd_vs_rigid": 20.371
     },
     "blind_challenge_106": {
       "run": "runs/flex_Y150_D129",
@@ -1491,7 +1492,7 @@
       "rigid_run": "runs/zika_v1_std_s60",
       "rigid_energy": -6.098,
       "delta_vs_rigid": -1.717,
-      "pose_rmsd_vs_rigid": 1.519
+      "pose_rmsd_vs_rigid": 12.799
     },
     "blind_challenge_107": {
       "run": "runs/flex_Y150_D129",
@@ -1505,7 +1506,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -5.871,
       "delta_vs_rigid": -0.963,
-      "pose_rmsd_vs_rigid": 1.785
+      "pose_rmsd_vs_rigid": 8.392
     },
     "blind_challenge_108": {
       "run": "runs/flex_Y150_D129",
@@ -1519,7 +1520,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.383,
       "delta_vs_rigid": -1.083,
-      "pose_rmsd_vs_rigid": 1.612
+      "pose_rmsd_vs_rigid": 10.182
     },
     "blind_challenge_109": {
       "run": "runs/flex_Y150_D129",
@@ -1533,7 +1534,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -6.994,
       "delta_vs_rigid": -0.169,
-      "pose_rmsd_vs_rigid": 2.27
+      "pose_rmsd_vs_rigid": 9.881
     },
     "blind_challenge_110": {
       "run": "runs/flex_Y150_D129",
@@ -1547,7 +1548,7 @@
       "rigid_run": "runs/zika_v1_std_s50",
       "rigid_energy": -5.948,
       "delta_vs_rigid": -1.064,
-      "pose_rmsd_vs_rigid": 1.143
+      "pose_rmsd_vs_rigid": 1.684
     },
     "blind_challenge_111": {
       "run": "runs/flex_Y150_D129",
@@ -1561,7 +1562,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -5.451,
       "delta_vs_rigid": -0.744,
-      "pose_rmsd_vs_rigid": 1.887
+      "pose_rmsd_vs_rigid": 4.426
     },
     "blind_challenge_112": {
       "run": "runs/flex_Y150_D129",
@@ -1575,7 +1576,7 @@
       "rigid_run": "runs/zika_v1_std_s48",
       "rigid_energy": -6.885,
       "delta_vs_rigid": -1.059,
-      "pose_rmsd_vs_rigid": 0.419
+      "pose_rmsd_vs_rigid": 0.631
     },
     "blind_challenge_113": {
       "run": "runs/flex_Y150_D129",
@@ -1589,7 +1590,7 @@
       "rigid_run": "runs/zika_v1_std_s51",
       "rigid_energy": -6.468,
       "delta_vs_rigid": -0.843,
-      "pose_rmsd_vs_rigid": 0.411
+      "pose_rmsd_vs_rigid": 7.899
     },
     "blind_challenge_114": {
       "run": "runs/flex_Y150_D129",
@@ -1603,7 +1604,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.52,
       "delta_vs_rigid": -0.255,
-      "pose_rmsd_vs_rigid": 1.746
+      "pose_rmsd_vs_rigid": 9.974
     },
     "blind_challenge_115": {
       "run": "runs/zika_v1_std_s54",
@@ -1613,7 +1614,8 @@
       "global_min_run": "runs/zika_v1_std_s54",
       "global_min_energy": -7.338,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_116": {
       "run": "runs/flex_Y150_D129",
@@ -1627,7 +1629,7 @@
       "rigid_run": "runs/zika_v1_std_s59",
       "rigid_energy": -7.163,
       "delta_vs_rigid": -1.328,
-      "pose_rmsd_vs_rigid": 1.276
+      "pose_rmsd_vs_rigid": 2.082
     },
     "blind_challenge_117": {
       "run": "runs/flex_Y150_D129",
@@ -1643,7 +1645,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.677,
       "delta_vs_rigid": -1.146,
-      "pose_rmsd_vs_rigid": 1.789
+      "pose_rmsd_vs_rigid": 2.268
     },
     "blind_challenge_118": {
       "run": "runs/zika_v1_std_s46",
@@ -1653,7 +1655,8 @@
       "global_min_run": "runs/zika_v1_std_s46",
       "global_min_energy": -6.736,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_119": {
       "run": "runs/flex_Y150_D129",
@@ -1667,7 +1670,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -7.415,
       "delta_vs_rigid": -1.44,
-      "pose_rmsd_vs_rigid": 1.408
+      "pose_rmsd_vs_rigid": 1.665
     },
     "blind_challenge_120": {
       "run": "runs/flex_Y150_D129",
@@ -1681,7 +1684,7 @@
       "rigid_run": "runs/zika_v1_std_s53",
       "rigid_energy": -6.824,
       "delta_vs_rigid": -0.568,
-      "pose_rmsd_vs_rigid": 0.853
+      "pose_rmsd_vs_rigid": 7.531
     },
     "blind_challenge_121": {
       "run": "runs/flex_Y150_D129",
@@ -1695,7 +1698,7 @@
       "rigid_run": "runs/zika_v1_std_s59",
       "rigid_energy": -6.852,
       "delta_vs_rigid": -0.855,
-      "pose_rmsd_vs_rigid": 0.948
+      "pose_rmsd_vs_rigid": 1.079
     },
     "blind_challenge_122": {
       "run": "runs/flex_Y150_D129",
@@ -1709,7 +1712,7 @@
       "rigid_run": "runs/zika_v1_std_s54",
       "rigid_energy": -6.977,
       "delta_vs_rigid": -0.775,
-      "pose_rmsd_vs_rigid": 2.014
+      "pose_rmsd_vs_rigid": 5.213
     },
     "blind_challenge_123": {
       "run": "runs/flex_Y150_D129",
@@ -1723,7 +1726,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.82,
       "delta_vs_rigid": -0.205,
-      "pose_rmsd_vs_rigid": 2.186
+      "pose_rmsd_vs_rigid": 3.049
     },
     "blind_challenge_124": {
       "run": "runs/flex_Y150_D129",
@@ -1737,7 +1740,7 @@
       "rigid_run": "runs/zika_v1_std_s51",
       "rigid_energy": -7.178,
       "delta_vs_rigid": -0.886,
-      "pose_rmsd_vs_rigid": 1.802
+      "pose_rmsd_vs_rigid": 1.958
     },
     "blind_challenge_125": {
       "run": "runs/flex_Y150_D129",
@@ -1751,7 +1754,7 @@
       "rigid_run": "runs/zika_v1_std_s60",
       "rigid_energy": -6.576,
       "delta_vs_rigid": -1.633,
-      "pose_rmsd_vs_rigid": 1.18
+      "pose_rmsd_vs_rigid": 1.685
     },
     "blind_challenge_126": {
       "run": "runs/flex_Y150_D129",
@@ -1765,7 +1768,7 @@
       "rigid_run": "runs/zika_v1_std_s54",
       "rigid_energy": -7.352,
       "delta_vs_rigid": -0.291,
-      "pose_rmsd_vs_rigid": 2.066
+      "pose_rmsd_vs_rigid": 16.298
     },
     "blind_challenge_127": {
       "run": "runs/flex_Y150_D129",
@@ -1779,7 +1782,7 @@
       "rigid_run": "runs/zika_v1_std_s55",
       "rigid_energy": -7.032,
       "delta_vs_rigid": -1.512,
-      "pose_rmsd_vs_rigid": 1.518
+      "pose_rmsd_vs_rigid": 10.8
     },
     "blind_challenge_128": {
       "run": "runs/flex_Y150_D129",
@@ -1793,7 +1796,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -7.066,
       "delta_vs_rigid": -1.18,
-      "pose_rmsd_vs_rigid": 1.984
+      "pose_rmsd_vs_rigid": 2.777
     },
     "blind_challenge_129": {
       "run": "runs/flex_Y150_D129",
@@ -1809,7 +1812,7 @@
       "rigid_run": "runs/zika_v1_std_s54",
       "rigid_energy": -7.76,
       "delta_vs_rigid": -0.337,
-      "pose_rmsd_vs_rigid": 2.532
+      "pose_rmsd_vs_rigid": 7.791
     },
     "blind_challenge_130": {
       "run": "runs/flex_Y150_D129",
@@ -1823,7 +1826,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -7.244,
       "delta_vs_rigid": -0.146,
-      "pose_rmsd_vs_rigid": 1.302
+      "pose_rmsd_vs_rigid": 8.97
     },
     "blind_challenge_131": {
       "run": "runs/flex_Y150_D129",
@@ -1837,7 +1840,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -7.627,
       "delta_vs_rigid": -1.77,
-      "pose_rmsd_vs_rigid": 1.218
+      "pose_rmsd_vs_rigid": 1.428
     },
     "blind_challenge_132": {
       "run": "runs/zika_v1_std_s56",
@@ -1847,7 +1850,8 @@
       "global_min_run": "runs/zika_v1_std_s56",
       "global_min_energy": -7.55,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_133": {
       "run": "runs/flex_Y150_D129",
@@ -1861,7 +1865,7 @@
       "rigid_run": "runs/zika_v1_std_s59",
       "rigid_energy": -6.871,
       "delta_vs_rigid": -1.598,
-      "pose_rmsd_vs_rigid": 0.423
+      "pose_rmsd_vs_rigid": 1.125
     },
     "blind_challenge_134": {
       "run": "runs/flex_Y150_D129",
@@ -1875,7 +1879,7 @@
       "rigid_run": "runs/zika_v1_std_s53",
       "rigid_energy": -7.355,
       "delta_vs_rigid": -1.539,
-      "pose_rmsd_vs_rigid": 2.615
+      "pose_rmsd_vs_rigid": 11.917
     },
     "blind_challenge_135": {
       "run": "runs/zika_v1_std_s60",
@@ -1885,7 +1889,8 @@
       "global_min_run": "runs/zika_v1_std_s60",
       "global_min_energy": -7.709,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_136": {
       "run": "runs/flex_Y150_D129",
@@ -1899,7 +1904,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -7.327,
       "delta_vs_rigid": -1.314,
-      "pose_rmsd_vs_rigid": 1.104
+      "pose_rmsd_vs_rigid": 1.224
     },
     "blind_challenge_137": {
       "run": "runs/flex_Y150_D129",
@@ -1913,7 +1918,7 @@
       "rigid_run": "runs/zika_v1_std_s57",
       "rigid_energy": -6.35,
       "delta_vs_rigid": -1.056,
-      "pose_rmsd_vs_rigid": 1.708
+      "pose_rmsd_vs_rigid": 10.124
     },
     "blind_challenge_138": {
       "run": "runs/flex_Y150_D129",
@@ -1927,7 +1932,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -7.041,
       "delta_vs_rigid": -0.582,
-      "pose_rmsd_vs_rigid": 1.883
+      "pose_rmsd_vs_rigid": 8.509
     },
     "blind_challenge_139": {
       "run": "runs/flex_Y150_D129",
@@ -1941,7 +1946,7 @@
       "rigid_run": "runs/zika_v1_std_s52",
       "rigid_energy": -6.088,
       "delta_vs_rigid": -1.012,
-      "pose_rmsd_vs_rigid": 0.968
+      "pose_rmsd_vs_rigid": 10.488
     },
     "blind_challenge_140": {
       "run": "runs/flex_Y150_D129",
@@ -1955,7 +1960,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.122,
       "delta_vs_rigid": -0.894,
-      "pose_rmsd_vs_rigid": 1.049
+      "pose_rmsd_vs_rigid": 1.421
     },
     "blind_challenge_141": {
       "run": "runs/flex_Y150_D129",
@@ -1969,7 +1974,7 @@
       "rigid_run": "runs/zika_v1_std_s53",
       "rigid_energy": -7.508,
       "delta_vs_rigid": -1.422,
-      "pose_rmsd_vs_rigid": 0.716
+      "pose_rmsd_vs_rigid": 0.881
     },
     "blind_challenge_142": {
       "run": "runs/flex_Y150_D129",
@@ -1983,7 +1988,7 @@
       "rigid_run": "runs/zika_v1_std_s60",
       "rigid_energy": -6.994,
       "delta_vs_rigid": -1.368,
-      "pose_rmsd_vs_rigid": 0.096
+      "pose_rmsd_vs_rigid": 0.199
     },
     "blind_challenge_143": {
       "run": "runs/flex_Y150_D129",
@@ -1997,7 +2002,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.783,
       "delta_vs_rigid": -1.184,
-      "pose_rmsd_vs_rigid": 1.192
+      "pose_rmsd_vs_rigid": 1.611
     },
     "blind_challenge_144": {
       "run": "runs/flex_Y150_D129",
@@ -2011,7 +2016,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -7.14,
       "delta_vs_rigid": -0.791,
-      "pose_rmsd_vs_rigid": 1.874
+      "pose_rmsd_vs_rigid": 2.941
     },
     "blind_challenge_145": {
       "run": "runs/flex_Y150_D129",
@@ -2025,7 +2030,7 @@
       "rigid_run": "runs/zika_v1_std_s48",
       "rigid_energy": -6.639,
       "delta_vs_rigid": -1.006,
-      "pose_rmsd_vs_rigid": 0.112
+      "pose_rmsd_vs_rigid": 0.147
     },
     "blind_challenge_146": {
       "run": "runs/flex_Y150_D129",
@@ -2039,7 +2044,7 @@
       "rigid_run": "runs/zika_v1_std_s60",
       "rigid_energy": -7.281,
       "delta_vs_rigid": -0.694,
-      "pose_rmsd_vs_rigid": 0.024
+      "pose_rmsd_vs_rigid": 0.051
     },
     "blind_challenge_147": {
       "run": "runs/flex_Y150_D129",
@@ -2053,7 +2058,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -7.596,
       "delta_vs_rigid": -1.07,
-      "pose_rmsd_vs_rigid": 1.56
+      "pose_rmsd_vs_rigid": 1.706
     },
     "blind_challenge_148": {
       "run": "runs/flex_Y150_D129",
@@ -2067,7 +2072,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -7.202,
       "delta_vs_rigid": -0.997,
-      "pose_rmsd_vs_rigid": 0.139
+      "pose_rmsd_vs_rigid": 0.332
     },
     "blind_challenge_149": {
       "run": "runs/flex_Y150_D129",
@@ -2081,7 +2086,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.549,
       "delta_vs_rigid": -1.28,
-      "pose_rmsd_vs_rigid": 0.124
+      "pose_rmsd_vs_rigid": 0.435
     },
     "blind_challenge_150": {
       "run": "runs/flex_Y150_D129",
@@ -2095,7 +2100,7 @@
       "rigid_run": "runs/zika_v1_std_s54",
       "rigid_energy": -7.134,
       "delta_vs_rigid": -0.11,
-      "pose_rmsd_vs_rigid": 2.691
+      "pose_rmsd_vs_rigid": 12.178
     },
     "blind_challenge_151": {
       "run": "runs/flex_Y150_D129",
@@ -2109,7 +2114,7 @@
       "rigid_run": "runs/zika_v1_std_s55",
       "rigid_energy": -7.009,
       "delta_vs_rigid": -1.114,
-      "pose_rmsd_vs_rigid": 0.446
+      "pose_rmsd_vs_rigid": 0.588
     },
     "blind_challenge_152": {
       "run": "runs/flex_Y150_D129",
@@ -2123,7 +2128,7 @@
       "rigid_run": "runs/zika_v1_std_s53",
       "rigid_energy": -7.235,
       "delta_vs_rigid": -0.301,
-      "pose_rmsd_vs_rigid": 1.022
+      "pose_rmsd_vs_rigid": 8.209
     },
     "blind_challenge_153": {
       "run": "runs/flex_Y150_D129",
@@ -2137,7 +2142,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -7.038,
       "delta_vs_rigid": -0.589,
-      "pose_rmsd_vs_rigid": 0.75
+      "pose_rmsd_vs_rigid": 0.908
     },
     "blind_challenge_154": {
       "run": "runs/flex_Y150_D129",
@@ -2151,7 +2156,7 @@
       "rigid_run": "runs/zika_v1_std_s52",
       "rigid_energy": -6.859,
       "delta_vs_rigid": -1.549,
-      "pose_rmsd_vs_rigid": 0.423
+      "pose_rmsd_vs_rigid": 1.099
     },
     "blind_challenge_155": {
       "run": "runs/flex_Y150_D129",
@@ -2165,7 +2170,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -6.96,
       "delta_vs_rigid": -1.037,
-      "pose_rmsd_vs_rigid": 0.561
+      "pose_rmsd_vs_rigid": 1.084
     },
     "blind_challenge_156": {
       "run": "runs/flex_Y150_D129",
@@ -2179,7 +2184,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.854,
       "delta_vs_rigid": -0.486,
-      "pose_rmsd_vs_rigid": 2.194
+      "pose_rmsd_vs_rigid": 7.753
     },
     "blind_challenge_157": {
       "run": "runs/flex_Y150_D129",
@@ -2193,7 +2198,7 @@
       "rigid_run": "runs/zika_v1_std_s59",
       "rigid_energy": -6.899,
       "delta_vs_rigid": -0.747,
-      "pose_rmsd_vs_rigid": 1.991
+      "pose_rmsd_vs_rigid": 2.543
     },
     "blind_challenge_158": {
       "run": "runs/flex_Y150_D129",
@@ -2207,7 +2212,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.914,
       "delta_vs_rigid": -0.953,
-      "pose_rmsd_vs_rigid": 0.061
+      "pose_rmsd_vs_rigid": 0.087
     },
     "blind_challenge_159": {
       "run": "runs/flex_Y150_D129",
@@ -2221,7 +2226,7 @@
       "rigid_run": "runs/zika_v1_std_s57",
       "rigid_energy": -6.967,
       "delta_vs_rigid": -0.779,
-      "pose_rmsd_vs_rigid": 1.692
+      "pose_rmsd_vs_rigid": 10.917
     },
     "blind_challenge_160": {
       "run": "runs/flex_Y150_D129",
@@ -2235,7 +2240,7 @@
       "rigid_run": "runs/zika_v1_std_s60",
       "rigid_energy": -7.721,
       "delta_vs_rigid": -1.43,
-      "pose_rmsd_vs_rigid": 0.785
+      "pose_rmsd_vs_rigid": 1.533
     },
     "blind_challenge_161": {
       "run": "runs/flex_Y150_D129",
@@ -2249,7 +2254,7 @@
       "rigid_run": "runs/zika_v1_std_s56",
       "rigid_energy": -7.177,
       "delta_vs_rigid": -0.649,
-      "pose_rmsd_vs_rigid": 0.806
+      "pose_rmsd_vs_rigid": 0.899
     },
     "blind_challenge_162": {
       "run": "runs/flex_Y150_D129",
@@ -2263,7 +2268,7 @@
       "rigid_run": "runs/zika_v1_std_s55",
       "rigid_energy": -7.318,
       "delta_vs_rigid": -1.021,
-      "pose_rmsd_vs_rigid": 0.089
+      "pose_rmsd_vs_rigid": 0.123
     },
     "blind_challenge_163": {
       "run": "runs/flex_Y150_D129",
@@ -2277,7 +2282,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.908,
       "delta_vs_rigid": -0.852,
-      "pose_rmsd_vs_rigid": 1.386
+      "pose_rmsd_vs_rigid": 2.005
     },
     "blind_challenge_164": {
       "run": "runs/flex_Y150_D129",
@@ -2291,7 +2296,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -7.198,
       "delta_vs_rigid": -0.753,
-      "pose_rmsd_vs_rigid": 0.919
+      "pose_rmsd_vs_rigid": 1.473
     },
     "blind_challenge_165": {
       "run": "runs/flex_Y150_D129",
@@ -2305,7 +2310,7 @@
       "rigid_run": "runs/zika_v1_std_s60",
       "rigid_energy": -6.954,
       "delta_vs_rigid": -0.399,
-      "pose_rmsd_vs_rigid": 0.622
+      "pose_rmsd_vs_rigid": 1.09
     },
     "blind_challenge_166": {
       "run": "runs/flex_Y150_D129",
@@ -2319,7 +2324,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -7.32,
       "delta_vs_rigid": -0.25,
-      "pose_rmsd_vs_rigid": 1.808
+      "pose_rmsd_vs_rigid": 7.031
     },
     "blind_challenge_167": {
       "run": "runs/flex_Y150_D129",
@@ -2333,7 +2338,7 @@
       "rigid_run": "runs/zika_v1_std_s52",
       "rigid_energy": -6.671,
       "delta_vs_rigid": -0.115,
-      "pose_rmsd_vs_rigid": 1.638
+      "pose_rmsd_vs_rigid": 7.016
     },
     "blind_challenge_168": {
       "run": "runs/flex_Y150_D129",
@@ -2347,7 +2352,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -7.615,
       "delta_vs_rigid": -1.179,
-      "pose_rmsd_vs_rigid": 1.758
+      "pose_rmsd_vs_rigid": 2.137
     },
     "blind_challenge_169": {
       "run": "runs/flex_Y150_D129",
@@ -2361,7 +2366,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -7.195,
       "delta_vs_rigid": -0.854,
-      "pose_rmsd_vs_rigid": 3.283
+      "pose_rmsd_vs_rigid": 12.087
     },
     "blind_challenge_170": {
       "run": "runs/flex_Y150_D129",
@@ -2375,7 +2380,7 @@
       "rigid_run": "runs/zika_v1_std_s50",
       "rigid_energy": -7.719,
       "delta_vs_rigid": -1.372,
-      "pose_rmsd_vs_rigid": 0.525
+      "pose_rmsd_vs_rigid": 0.723
     },
     "blind_challenge_171": {
       "run": "runs/flex_Y150_D129",
@@ -2389,7 +2394,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.697,
       "delta_vs_rigid": -1.192,
-      "pose_rmsd_vs_rigid": 1.1
+      "pose_rmsd_vs_rigid": 1.388
     },
     "blind_challenge_172": {
       "run": "runs/zika_v1_std_s42",
@@ -2399,7 +2404,8 @@
       "global_min_run": "runs/zika_v1_std_s42",
       "global_min_energy": -6.753,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_173": {
       "run": "runs/zika_v1_std_s50",
@@ -2409,7 +2415,8 @@
       "global_min_run": "runs/zika_v1_std_s50",
       "global_min_energy": -7.812,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_174": {
       "run": "runs/flex_Y150_D129",
@@ -2423,7 +2430,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -6.957,
       "delta_vs_rigid": -1.487,
-      "pose_rmsd_vs_rigid": 0.604
+      "pose_rmsd_vs_rigid": 1.004
     },
     "blind_challenge_175": {
       "run": "runs/flex_Y150_D129",
@@ -2437,7 +2444,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.994,
       "delta_vs_rigid": -1.186,
-      "pose_rmsd_vs_rigid": 2.155
+      "pose_rmsd_vs_rigid": 3.159
     },
     "blind_challenge_176": {
       "run": "runs/flex_Y150_D129",
@@ -2453,7 +2460,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.762,
       "delta_vs_rigid": -1.864,
-      "pose_rmsd_vs_rigid": 2.602
+      "pose_rmsd_vs_rigid": 4.535
     },
     "blind_challenge_177": {
       "run": "runs/flex_Y150_D129",
@@ -2467,7 +2474,7 @@
       "rigid_run": "runs/zika_v1_std_s48",
       "rigid_energy": -6.491,
       "delta_vs_rigid": -1.107,
-      "pose_rmsd_vs_rigid": 1.109
+      "pose_rmsd_vs_rigid": 2.167
     },
     "blind_challenge_178": {
       "run": "runs/flex_Y150_D129",
@@ -2481,7 +2488,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -6.708,
       "delta_vs_rigid": -1.651,
-      "pose_rmsd_vs_rigid": 2.239
+      "pose_rmsd_vs_rigid": 3.985
     },
     "blind_challenge_179": {
       "run": "runs/flex_Y150_D129",
@@ -2495,7 +2502,7 @@
       "rigid_run": "runs/zika_v1_std_s54",
       "rigid_energy": -6.728,
       "delta_vs_rigid": -0.11,
-      "pose_rmsd_vs_rigid": 2.176
+      "pose_rmsd_vs_rigid": 7.467
     },
     "blind_challenge_180": {
       "run": "runs/flex_Y150_D129",
@@ -2509,7 +2516,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.418,
       "delta_vs_rigid": -0.567,
-      "pose_rmsd_vs_rigid": 1.052
+      "pose_rmsd_vs_rigid": 1.398
     },
     "blind_challenge_181": {
       "run": "runs/flex_Y150_D129",
@@ -2523,7 +2530,7 @@
       "rigid_run": "runs/zika_v1_std_s55",
       "rigid_energy": -7.346,
       "delta_vs_rigid": -1.606,
-      "pose_rmsd_vs_rigid": 0.625
+      "pose_rmsd_vs_rigid": 1.211
     },
     "blind_challenge_182": {
       "run": "runs/flex_Y150_D129",
@@ -2537,7 +2544,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.459,
       "delta_vs_rigid": -0.734,
-      "pose_rmsd_vs_rigid": 2.198
+      "pose_rmsd_vs_rigid": 2.214
     },
     "blind_challenge_183": {
       "run": "runs/flex_Y150_D129",
@@ -2551,7 +2558,7 @@
       "rigid_run": "runs/zika_v1_std_s57",
       "rigid_energy": -6.682,
       "delta_vs_rigid": -1.24,
-      "pose_rmsd_vs_rigid": 0.039
+      "pose_rmsd_vs_rigid": 0.068
     },
     "blind_challenge_184": {
       "run": "runs/flex_Y150_D129",
@@ -2565,7 +2572,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.616,
       "delta_vs_rigid": -0.984,
-      "pose_rmsd_vs_rigid": 1.582
+      "pose_rmsd_vs_rigid": 3.178
     },
     "blind_challenge_185": {
       "run": "runs/flex_Y150_D129",
@@ -2579,7 +2586,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.421,
       "delta_vs_rigid": -0.883,
-      "pose_rmsd_vs_rigid": 1.687
+      "pose_rmsd_vs_rigid": 2.143
     },
     "blind_challenge_186": {
       "run": "runs/flex_Y150_D129",
@@ -2593,7 +2600,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.558,
       "delta_vs_rigid": -1.437,
-      "pose_rmsd_vs_rigid": 2.122
+      "pose_rmsd_vs_rigid": 9.061
     },
     "blind_challenge_187": {
       "run": "runs/flex_Y150_D129",
@@ -2607,7 +2614,7 @@
       "rigid_run": "runs/zika_v1_std_s54",
       "rigid_energy": -5.921,
       "delta_vs_rigid": -1.017,
-      "pose_rmsd_vs_rigid": 0.187
+      "pose_rmsd_vs_rigid": 0.404
     },
     "blind_challenge_188": {
       "run": "runs/flex_Y150_D129",
@@ -2621,7 +2628,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -6.907,
       "delta_vs_rigid": -1.049,
-      "pose_rmsd_vs_rigid": 0.071
+      "pose_rmsd_vs_rigid": 0.21
     },
     "blind_challenge_189": {
       "run": "runs/flex_Y150_D129",
@@ -2635,7 +2642,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -6.614,
       "delta_vs_rigid": -1.239,
-      "pose_rmsd_vs_rigid": 0.033
+      "pose_rmsd_vs_rigid": 0.103
     },
     "blind_challenge_190": {
       "run": "runs/zika_v1_std_s47",
@@ -2645,7 +2652,8 @@
       "global_min_run": "runs/zika_v1_std_s47",
       "global_min_energy": -7.202,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_191": {
       "run": "runs/flex_Y150_D129",
@@ -2659,7 +2667,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -6.445,
       "delta_vs_rigid": -1.046,
-      "pose_rmsd_vs_rigid": 0.991
+      "pose_rmsd_vs_rigid": 1.408
     },
     "blind_challenge_192": {
       "run": "runs/flex_Y150_D129",
@@ -2673,7 +2681,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -7.398,
       "delta_vs_rigid": -1.207,
-      "pose_rmsd_vs_rigid": 2.363
+      "pose_rmsd_vs_rigid": 5.415
     },
     "blind_challenge_193": {
       "run": "runs/flex_Y150_D129",
@@ -2687,7 +2695,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.526,
       "delta_vs_rigid": -0.965,
-      "pose_rmsd_vs_rigid": 0.385
+      "pose_rmsd_vs_rigid": 1.139
     },
     "blind_challenge_194": {
       "run": "runs/zika_v1_std_s60",
@@ -2697,7 +2705,8 @@
       "global_min_run": "runs/zika_v1_std_s60",
       "global_min_energy": -6.948,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_195": {
       "run": "runs/flex_Y150_D129",
@@ -2711,7 +2720,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -5.392,
       "delta_vs_rigid": -0.965,
-      "pose_rmsd_vs_rigid": 0.444
+      "pose_rmsd_vs_rigid": 4.114
     },
     "blind_challenge_196": {
       "run": "runs/flex_Y150_D129",
@@ -2725,7 +2734,7 @@
       "rigid_run": "runs/zika_v1_std_s48",
       "rigid_energy": -6.755,
       "delta_vs_rigid": -0.877,
-      "pose_rmsd_vs_rigid": 0.033
+      "pose_rmsd_vs_rigid": 0.061
     },
     "blind_challenge_197": {
       "run": "runs/flex_Y150_D129",
@@ -2739,7 +2748,7 @@
       "rigid_run": "runs/zika_v1_std_s59",
       "rigid_energy": -6.788,
       "delta_vs_rigid": -0.413,
-      "pose_rmsd_vs_rigid": 0.565
+      "pose_rmsd_vs_rigid": 1.081
     },
     "blind_challenge_198": {
       "run": "runs/flex_Y150_D129",
@@ -2753,7 +2762,7 @@
       "rigid_run": "runs/zika_v1_std_s54",
       "rigid_energy": -6.351,
       "delta_vs_rigid": -0.344,
-      "pose_rmsd_vs_rigid": 0.279
+      "pose_rmsd_vs_rigid": 5.686
     },
     "blind_challenge_199": {
       "run": "runs/flex_Y150_D129",
@@ -2767,7 +2776,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -5.953,
       "delta_vs_rigid": -0.717,
-      "pose_rmsd_vs_rigid": 1.494
+      "pose_rmsd_vs_rigid": 6.777
     },
     "blind_challenge_200": {
       "run": "runs/flex_Y150_D129",
@@ -2781,7 +2790,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -6.509,
       "delta_vs_rigid": -0.282,
-      "pose_rmsd_vs_rigid": 1.204
+      "pose_rmsd_vs_rigid": 8.223
     },
     "blind_challenge_201": {
       "run": "runs/flex_Y150_D129",
@@ -2795,7 +2804,7 @@
       "rigid_run": "runs/zika_v1_std_s52",
       "rigid_energy": -7.36,
       "delta_vs_rigid": -0.419,
-      "pose_rmsd_vs_rigid": 2.711
+      "pose_rmsd_vs_rigid": 11.04
     },
     "blind_challenge_202": {
       "run": "runs/flex_Y150_D129",
@@ -2809,7 +2818,7 @@
       "rigid_run": "runs/zika_v1_std_s50",
       "rigid_energy": -7.311,
       "delta_vs_rigid": -0.856,
-      "pose_rmsd_vs_rigid": 2.461
+      "pose_rmsd_vs_rigid": 2.707
     },
     "blind_challenge_203": {
       "run": "runs/flex_Y150_D129",
@@ -2823,7 +2832,7 @@
       "rigid_run": "runs/zika_v1_std_s58",
       "rigid_energy": -6.34,
       "delta_vs_rigid": -1.131,
-      "pose_rmsd_vs_rigid": 1.702
+      "pose_rmsd_vs_rigid": 8.263
     },
     "blind_challenge_204": {
       "run": "runs/flex_Y150_D129",
@@ -2837,7 +2846,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.491,
       "delta_vs_rigid": -0.913,
-      "pose_rmsd_vs_rigid": 1.748
+      "pose_rmsd_vs_rigid": 2.104
     },
     "blind_challenge_205": {
       "run": "runs/flex_Y150_D129",
@@ -2851,7 +2860,7 @@
       "rigid_run": "runs/zika_v1_std_s56",
       "rigid_energy": -5.676,
       "delta_vs_rigid": -1.647,
-      "pose_rmsd_vs_rigid": 0.449
+      "pose_rmsd_vs_rigid": 2.032
     },
     "blind_challenge_206": {
       "run": "runs/flex_Y150_D129",
@@ -2865,7 +2874,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -6.606,
       "delta_vs_rigid": -1.115,
-      "pose_rmsd_vs_rigid": 2.119
+      "pose_rmsd_vs_rigid": 2.512
     },
     "blind_challenge_207": {
       "run": "runs/flex_Y150_D129",
@@ -2879,7 +2888,7 @@
       "rigid_run": "runs/zika_v1_std_s59",
       "rigid_energy": -6.078,
       "delta_vs_rigid": -1.181,
-      "pose_rmsd_vs_rigid": 1.546
+      "pose_rmsd_vs_rigid": 10.588
     },
     "blind_challenge_208": {
       "run": "runs/flex_Y150_D129",
@@ -2893,7 +2902,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.157,
       "delta_vs_rigid": -0.621,
-      "pose_rmsd_vs_rigid": 0.89
+      "pose_rmsd_vs_rigid": 1.077
     },
     "blind_challenge_209": {
       "run": "runs/flex_Y150_D129",
@@ -2907,7 +2916,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.607,
       "delta_vs_rigid": -1.238,
-      "pose_rmsd_vs_rigid": 1.438
+      "pose_rmsd_vs_rigid": 2.672
     },
     "blind_challenge_210": {
       "run": "runs/flex_Y150_D129",
@@ -2921,7 +2930,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.129,
       "delta_vs_rigid": -0.859,
-      "pose_rmsd_vs_rigid": 0.643
+      "pose_rmsd_vs_rigid": 0.736
     },
     "blind_challenge_211": {
       "run": "runs/flex_Y150_D129",
@@ -2935,7 +2944,7 @@
       "rigid_run": "runs/zika_v1_std_s51",
       "rigid_energy": -7.08,
       "delta_vs_rigid": -1.077,
-      "pose_rmsd_vs_rigid": 0.066
+      "pose_rmsd_vs_rigid": 0.147
     },
     "blind_challenge_212": {
       "run": "runs/flex_Y150_D129",
@@ -2949,7 +2958,7 @@
       "rigid_run": "runs/zika_v1_std_s58",
       "rigid_energy": -6.549,
       "delta_vs_rigid": -0.285,
-      "pose_rmsd_vs_rigid": 1.945
+      "pose_rmsd_vs_rigid": 9.46
     },
     "blind_challenge_213": {
       "run": "runs/flex_Y150_D129",
@@ -2963,7 +2972,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -6.795,
       "delta_vs_rigid": -0.857,
-      "pose_rmsd_vs_rigid": 0.172
+      "pose_rmsd_vs_rigid": 0.204
     },
     "blind_challenge_214": {
       "run": "runs/flex_Y150_D129",
@@ -2977,7 +2986,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.966,
       "delta_vs_rigid": -1.298,
-      "pose_rmsd_vs_rigid": 0.113
+      "pose_rmsd_vs_rigid": 0.243
     },
     "blind_challenge_215": {
       "run": "runs/flex_Y150_D129",
@@ -2991,7 +3000,7 @@
       "rigid_run": "runs/zika_v1_std_s58",
       "rigid_energy": -6.799,
       "delta_vs_rigid": -0.307,
-      "pose_rmsd_vs_rigid": 1.557
+      "pose_rmsd_vs_rigid": 7.364
     },
     "blind_challenge_216": {
       "run": "runs/flex_Y150_D129",
@@ -3005,7 +3014,7 @@
       "rigid_run": "runs/zika_v1_std_s54",
       "rigid_energy": -6.675,
       "delta_vs_rigid": -0.124,
-      "pose_rmsd_vs_rigid": 1.64
+      "pose_rmsd_vs_rigid": 7.718
     },
     "blind_challenge_217": {
       "run": "runs/flex_Y150_D129",
@@ -3019,7 +3028,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -7.205,
       "delta_vs_rigid": -0.104,
-      "pose_rmsd_vs_rigid": 1.778
+      "pose_rmsd_vs_rigid": 8.171
     },
     "blind_challenge_218": {
       "run": "runs/flex_Y150_D129",
@@ -3033,7 +3042,7 @@
       "rigid_run": "runs/zika_v1_std_s50",
       "rigid_energy": -6.411,
       "delta_vs_rigid": -1.066,
-      "pose_rmsd_vs_rigid": 0.406
+      "pose_rmsd_vs_rigid": 0.746
     },
     "blind_challenge_219": {
       "run": "runs/flex_Y150_D129",
@@ -3047,7 +3056,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -7.054,
       "delta_vs_rigid": -1.279,
-      "pose_rmsd_vs_rigid": 0.093
+      "pose_rmsd_vs_rigid": 0.174
     },
     "blind_challenge_220": {
       "run": "runs/flex_Y150_D129",
@@ -3061,7 +3070,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -6.62,
       "delta_vs_rigid": -0.901,
-      "pose_rmsd_vs_rigid": 1.585
+      "pose_rmsd_vs_rigid": 6.846
     },
     "blind_challenge_221": {
       "run": "runs/flex_Y150_D129",
@@ -3075,7 +3084,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.028,
       "delta_vs_rigid": -0.14,
-      "pose_rmsd_vs_rigid": 1.1
+      "pose_rmsd_vs_rigid": 5.717
     },
     "blind_challenge_222": {
       "run": "runs/flex_Y150_D129",
@@ -3089,7 +3098,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.764,
       "delta_vs_rigid": -0.938,
-      "pose_rmsd_vs_rigid": 0.114
+      "pose_rmsd_vs_rigid": 0.146
     },
     "blind_challenge_223": {
       "run": "runs/flex_Y150_D129",
@@ -3103,7 +3112,7 @@
       "rigid_run": "runs/zika_v1_std_s54",
       "rigid_energy": -6.646,
       "delta_vs_rigid": -1.479,
-      "pose_rmsd_vs_rigid": 0.623
+      "pose_rmsd_vs_rigid": 1.011
     },
     "blind_challenge_224": {
       "run": "runs/flex_Y150_D129",
@@ -3117,7 +3126,7 @@
       "rigid_run": "runs/zika_v1_std_s61",
       "rigid_energy": -7.085,
       "delta_vs_rigid": -0.121,
-      "pose_rmsd_vs_rigid": 2.026
+      "pose_rmsd_vs_rigid": 7.525
     },
     "blind_challenge_225": {
       "run": "runs/flex_Y150_D129",
@@ -3131,7 +3140,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -6.433,
       "delta_vs_rigid": -0.963,
-      "pose_rmsd_vs_rigid": 1.293
+      "pose_rmsd_vs_rigid": 1.487
     },
     "blind_challenge_226": {
       "run": "runs/flex_Y150_D129",
@@ -3145,7 +3154,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.836,
       "delta_vs_rigid": -1.047,
-      "pose_rmsd_vs_rigid": 2.319
+      "pose_rmsd_vs_rigid": 4.167
     },
     "blind_challenge_227": {
       "run": "runs/flex_Y150_D129",
@@ -3159,7 +3168,7 @@
       "rigid_run": "runs/zika_v1_std_s48",
       "rigid_energy": -7.385,
       "delta_vs_rigid": -0.991,
-      "pose_rmsd_vs_rigid": 1.13
+      "pose_rmsd_vs_rigid": 1.451
     },
     "blind_challenge_228": {
       "run": "runs/flex_Y150_D129",
@@ -3173,7 +3182,7 @@
       "rigid_run": "runs/zika_v1_std_s59",
       "rigid_energy": -7.171,
       "delta_vs_rigid": -0.862,
-      "pose_rmsd_vs_rigid": 0.058
+      "pose_rmsd_vs_rigid": 0.098
     },
     "blind_challenge_229": {
       "run": "runs/flex_Y150_D129",
@@ -3187,7 +3196,7 @@
       "rigid_run": "runs/zika_v1_std_s57",
       "rigid_energy": -7.045,
       "delta_vs_rigid": -1.385,
-      "pose_rmsd_vs_rigid": 1.174
+      "pose_rmsd_vs_rigid": 1.368
     },
     "blind_challenge_230": {
       "run": "runs/flex_Y150_D129",
@@ -3203,7 +3212,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -6.29,
       "delta_vs_rigid": -2.29,
-      "pose_rmsd_vs_rigid": 2.303
+      "pose_rmsd_vs_rigid": 4.091
     },
     "blind_challenge_231": {
       "run": "runs/flex_Y150_D129",
@@ -3217,7 +3226,7 @@
       "rigid_run": "runs/zika_v1_std_s51",
       "rigid_energy": -6.968,
       "delta_vs_rigid": -0.786,
-      "pose_rmsd_vs_rigid": 1.515
+      "pose_rmsd_vs_rigid": 1.765
     },
     "blind_challenge_232": {
       "run": "runs/flex_Y150_D129",
@@ -3231,7 +3240,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.329,
       "delta_vs_rigid": -0.354,
-      "pose_rmsd_vs_rigid": 1.953
+      "pose_rmsd_vs_rigid": 7.626
     },
     "blind_challenge_233": {
       "run": "runs/flex_Y150_D129",
@@ -3245,7 +3254,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -7.775,
       "delta_vs_rigid": -0.162,
-      "pose_rmsd_vs_rigid": 2.389
+      "pose_rmsd_vs_rigid": 6.574
     },
     "blind_challenge_234": {
       "run": "runs/flex_Y150_D129",
@@ -3259,7 +3268,7 @@
       "rigid_run": "runs/zika_v1_std_s53",
       "rigid_energy": -6.916,
       "delta_vs_rigid": -0.523,
-      "pose_rmsd_vs_rigid": 1.318
+      "pose_rmsd_vs_rigid": 7.686
     },
     "blind_challenge_235": {
       "run": "runs/flex_Y150_D129",
@@ -3273,7 +3282,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.917,
       "delta_vs_rigid": -0.018,
-      "pose_rmsd_vs_rigid": 1.937
+      "pose_rmsd_vs_rigid": 6.213
     },
     "blind_challenge_236": {
       "run": "runs/flex_Y150_D129",
@@ -3287,7 +3296,7 @@
       "rigid_run": "runs/zika_v1_std_s54",
       "rigid_energy": -7.784,
       "delta_vs_rigid": -0.81,
-      "pose_rmsd_vs_rigid": 1.7
+      "pose_rmsd_vs_rigid": 4.17
     },
     "blind_challenge_237": {
       "run": "runs/flex_Y150_D129",
@@ -3301,7 +3310,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -7.759,
       "delta_vs_rigid": -0.718,
-      "pose_rmsd_vs_rigid": 1.23
+      "pose_rmsd_vs_rigid": 2.529
     },
     "blind_challenge_238": {
       "run": "runs/flex_Y150_D129",
@@ -3315,7 +3324,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -7.522,
       "delta_vs_rigid": -0.155,
-      "pose_rmsd_vs_rigid": 0.854
+      "pose_rmsd_vs_rigid": 1.216
     },
     "blind_challenge_239": {
       "run": "runs/flex_Y150_D129",
@@ -3329,7 +3338,7 @@
       "rigid_run": "runs/zika_v1_std_s56",
       "rigid_energy": -7.752,
       "delta_vs_rigid": -0.772,
-      "pose_rmsd_vs_rigid": 1.085
+      "pose_rmsd_vs_rigid": 1.249
     },
     "blind_challenge_240": {
       "run": "runs/flex_Y150_D129",
@@ -3343,7 +3352,7 @@
       "rigid_run": "runs/zika_v1_std_s60",
       "rigid_energy": -7.14,
       "delta_vs_rigid": -1.218,
-      "pose_rmsd_vs_rigid": 0.862
+      "pose_rmsd_vs_rigid": 1.009
     },
     "blind_challenge_241": {
       "run": "runs/flex_Y150_D129",
@@ -3357,7 +3366,7 @@
       "rigid_run": "runs/zika_v1_std_s57",
       "rigid_energy": -7.645,
       "delta_vs_rigid": -1.106,
-      "pose_rmsd_vs_rigid": 1.833
+      "pose_rmsd_vs_rigid": 2.763
     },
     "blind_challenge_242": {
       "run": "runs/flex_Y150_D129",
@@ -3371,7 +3380,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -7.471,
       "delta_vs_rigid": -1.187,
-      "pose_rmsd_vs_rigid": 0.169
+      "pose_rmsd_vs_rigid": 0.441
     },
     "blind_challenge_243": {
       "run": "runs/flex_Y150_D129",
@@ -3385,7 +3394,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -6.745,
       "delta_vs_rigid": -0.955,
-      "pose_rmsd_vs_rigid": 0.038
+      "pose_rmsd_vs_rigid": 0.054
     },
     "blind_challenge_244": {
       "run": "runs/flex_Y150_D129",
@@ -3399,7 +3408,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.346,
       "delta_vs_rigid": -1.23,
-      "pose_rmsd_vs_rigid": 2.243
+      "pose_rmsd_vs_rigid": 12.1
     },
     "blind_challenge_245": {
       "run": "runs/flex_Y150_D129",
@@ -3413,7 +3422,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.404,
       "delta_vs_rigid": -0.955,
-      "pose_rmsd_vs_rigid": 1.167
+      "pose_rmsd_vs_rigid": 7.236
     },
     "blind_challenge_246": {
       "run": "runs/flex_Y150_D129",
@@ -3427,7 +3436,7 @@
       "rigid_run": "runs/zika_v1_std_s61",
       "rigid_energy": -7.273,
       "delta_vs_rigid": -1.486,
-      "pose_rmsd_vs_rigid": 0.984
+      "pose_rmsd_vs_rigid": 1.515
     },
     "blind_challenge_247": {
       "run": "runs/flex_Y150_D129",
@@ -3441,7 +3450,7 @@
       "rigid_run": "runs/zika_v1_std_s52",
       "rigid_energy": -7.219,
       "delta_vs_rigid": -1.248,
-      "pose_rmsd_vs_rigid": 0.311
+      "pose_rmsd_vs_rigid": 0.376
     },
     "blind_challenge_248": {
       "run": "runs/flex_Y150_D129",
@@ -3455,7 +3464,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.943,
       "delta_vs_rigid": -0.781,
-      "pose_rmsd_vs_rigid": 0.232
+      "pose_rmsd_vs_rigid": 0.35
     },
     "blind_challenge_249": {
       "run": "runs/flex_Y150_D129",
@@ -3469,7 +3478,7 @@
       "rigid_run": "runs/zika_v1_std_s48",
       "rigid_energy": -6.156,
       "delta_vs_rigid": -1.0,
-      "pose_rmsd_vs_rigid": 0.518
+      "pose_rmsd_vs_rigid": 0.798
     },
     "blind_challenge_250": {
       "run": "runs/flex_Y150_D129",
@@ -3483,7 +3492,7 @@
       "rigid_run": "runs/zika_v1_std_s54",
       "rigid_energy": -6.971,
       "delta_vs_rigid": -0.915,
-      "pose_rmsd_vs_rigid": 0.023
+      "pose_rmsd_vs_rigid": 0.182
     },
     "blind_challenge_251": {
       "run": "runs/flex_Y150_D129",
@@ -3497,7 +3506,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.492,
       "delta_vs_rigid": -1.024,
-      "pose_rmsd_vs_rigid": 1.03
+      "pose_rmsd_vs_rigid": 8.658
     },
     "blind_challenge_252": {
       "run": "runs/flex_Y150_D129",
@@ -3511,7 +3520,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.159,
       "delta_vs_rigid": -1.212,
-      "pose_rmsd_vs_rigid": 0.219
+      "pose_rmsd_vs_rigid": 0.527
     },
     "blind_challenge_253": {
       "run": "runs/flex_Y150_D129",
@@ -3525,7 +3534,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.354,
       "delta_vs_rigid": -0.72,
-      "pose_rmsd_vs_rigid": 0.911
+      "pose_rmsd_vs_rigid": 0.993
     },
     "blind_challenge_254": {
       "run": "runs/flex_Y150_D129",
@@ -3539,7 +3548,7 @@
       "rigid_run": "runs/zika_v1_std_s58",
       "rigid_energy": -6.45,
       "delta_vs_rigid": -0.683,
-      "pose_rmsd_vs_rigid": 1.819
+      "pose_rmsd_vs_rigid": 7.288
     },
     "blind_challenge_255": {
       "run": "runs/flex_Y150_D129",
@@ -3553,7 +3562,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.442,
       "delta_vs_rigid": -0.938,
-      "pose_rmsd_vs_rigid": 0.031
+      "pose_rmsd_vs_rigid": 0.081
     },
     "blind_challenge_256": {
       "run": "runs/flex_Y150_D129",
@@ -3567,7 +3576,7 @@
       "rigid_run": "runs/zika_v1_std_s60",
       "rigid_energy": -6.859,
       "delta_vs_rigid": -0.658,
-      "pose_rmsd_vs_rigid": 1.446
+      "pose_rmsd_vs_rigid": 13.529
     },
     "blind_challenge_257": {
       "run": "runs/flex_Y150_D129",
@@ -3581,7 +3590,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.559,
       "delta_vs_rigid": -0.79,
-      "pose_rmsd_vs_rigid": 0.956
+      "pose_rmsd_vs_rigid": 1.109
     },
     "blind_challenge_258": {
       "run": "runs/flex_Y150_D129",
@@ -3595,7 +3604,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.407,
       "delta_vs_rigid": -0.893,
-      "pose_rmsd_vs_rigid": 0.022
+      "pose_rmsd_vs_rigid": 0.031
     },
     "blind_challenge_259": {
       "run": "runs/flex_Y150_D129",
@@ -3609,7 +3618,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.527,
       "delta_vs_rigid": -0.599,
-      "pose_rmsd_vs_rigid": 1.627
+      "pose_rmsd_vs_rigid": 14.347
     },
     "blind_challenge_260": {
       "run": "runs/flex_Y150_D129",
@@ -3623,7 +3632,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -7.085,
       "delta_vs_rigid": -0.946,
-      "pose_rmsd_vs_rigid": 0.049
+      "pose_rmsd_vs_rigid": 0.205
     },
     "blind_challenge_261": {
       "run": "runs/flex_Y150_D129",
@@ -3637,7 +3646,7 @@
       "rigid_run": "runs/zika_v1_std_s52",
       "rigid_energy": -6.696,
       "delta_vs_rigid": -0.859,
-      "pose_rmsd_vs_rigid": 0.72
+      "pose_rmsd_vs_rigid": 0.811
     },
     "blind_challenge_262": {
       "run": "runs/flex_Y150_D129",
@@ -3651,7 +3660,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.889,
       "delta_vs_rigid": -0.7,
-      "pose_rmsd_vs_rigid": 0.677
+      "pose_rmsd_vs_rigid": 0.809
     },
     "blind_challenge_263": {
       "run": "runs/flex_Y150_D129",
@@ -3665,7 +3674,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.404,
       "delta_vs_rigid": -1.534,
-      "pose_rmsd_vs_rigid": 0.136
+      "pose_rmsd_vs_rigid": 0.441
     },
     "blind_challenge_264": {
       "run": "runs/flex_Y150_D129",
@@ -3679,7 +3688,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -5.984,
       "delta_vs_rigid": -0.747,
-      "pose_rmsd_vs_rigid": 0.973
+      "pose_rmsd_vs_rigid": 14.37
     },
     "blind_challenge_265": {
       "run": "runs/flex_Y150_D129",
@@ -3693,7 +3702,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -6.988,
       "delta_vs_rigid": -0.737,
-      "pose_rmsd_vs_rigid": 0.909
+      "pose_rmsd_vs_rigid": 1.528
     },
     "blind_challenge_266": {
       "run": "runs/flex_Y150_D129",
@@ -3707,7 +3716,7 @@
       "rigid_run": "runs/zika_v1_std_s57",
       "rigid_energy": -6.915,
       "delta_vs_rigid": -1.176,
-      "pose_rmsd_vs_rigid": 0.158
+      "pose_rmsd_vs_rigid": 0.481
     },
     "blind_challenge_267": {
       "run": "runs/zika_v1_std_s48",
@@ -3717,7 +3726,8 @@
       "global_min_run": "runs/zika_v1_std_s48",
       "global_min_energy": -7.147,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_268": {
       "run": "runs/flex_Y150_D129",
@@ -3731,7 +3741,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.742,
       "delta_vs_rigid": -0.535,
-      "pose_rmsd_vs_rigid": 0.897
+      "pose_rmsd_vs_rigid": 8.073
     },
     "blind_challenge_269": {
       "run": "runs/flex_Y150_D129",
@@ -3745,7 +3755,7 @@
       "rigid_run": "runs/zika_v1_std_s48",
       "rigid_energy": -6.302,
       "delta_vs_rigid": -0.799,
-      "pose_rmsd_vs_rigid": 0.984
+      "pose_rmsd_vs_rigid": 1.243
     },
     "blind_challenge_270": {
       "run": "runs/flex_Y150_D129",
@@ -3759,7 +3769,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.728,
       "delta_vs_rigid": -0.403,
-      "pose_rmsd_vs_rigid": 0.516
+      "pose_rmsd_vs_rigid": 1.468
     },
     "blind_challenge_271": {
       "run": "runs/flex_Y150_D129",
@@ -3773,7 +3783,7 @@
       "rigid_run": "runs/zika_v1_std_s50",
       "rigid_energy": -6.355,
       "delta_vs_rigid": -0.929,
-      "pose_rmsd_vs_rigid": 0.342
+      "pose_rmsd_vs_rigid": 0.509
     },
     "blind_challenge_272": {
       "run": "runs/flex_Y150_D129",
@@ -3787,7 +3797,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -6.222,
       "delta_vs_rigid": -0.585,
-      "pose_rmsd_vs_rigid": 0.811
+      "pose_rmsd_vs_rigid": 7.069
     },
     "blind_challenge_273": {
       "run": "runs/flex_Y150_D129",
@@ -3801,7 +3811,7 @@
       "rigid_run": "runs/zika_v1_std_s48",
       "rigid_energy": -6.564,
       "delta_vs_rigid": -0.49,
-      "pose_rmsd_vs_rigid": 1.473
+      "pose_rmsd_vs_rigid": 4.284
     },
     "blind_challenge_274": {
       "run": "runs/flex_Y150_D129",
@@ -3815,7 +3825,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -7.004,
       "delta_vs_rigid": -0.993,
-      "pose_rmsd_vs_rigid": 1.35
+      "pose_rmsd_vs_rigid": 5.656
     },
     "blind_challenge_275": {
       "run": "runs/flex_Y150_D129",
@@ -3829,7 +3839,7 @@
       "rigid_run": "runs/zika_v1_std_s50",
       "rigid_energy": -7.112,
       "delta_vs_rigid": -0.944,
-      "pose_rmsd_vs_rigid": 1.619
+      "pose_rmsd_vs_rigid": 2.284
     },
     "blind_challenge_276": {
       "run": "runs/flex_Y150_D129",
@@ -3843,7 +3853,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -7.92,
       "delta_vs_rigid": -0.882,
-      "pose_rmsd_vs_rigid": 0.043
+      "pose_rmsd_vs_rigid": 0.085
     },
     "blind_challenge_277": {
       "run": "runs/flex_Y150_D129",
@@ -3857,7 +3867,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -7.001,
       "delta_vs_rigid": -0.133,
-      "pose_rmsd_vs_rigid": 0.949
+      "pose_rmsd_vs_rigid": 2.82
     },
     "blind_challenge_278": {
       "run": "runs/flex_Y150_D129",
@@ -3871,7 +3881,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.81,
       "delta_vs_rigid": -0.945,
-      "pose_rmsd_vs_rigid": 0.962
+      "pose_rmsd_vs_rigid": 1.059
     },
     "blind_challenge_279": {
       "run": "runs/flex_Y150_D129",
@@ -3885,7 +3895,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -5.853,
       "delta_vs_rigid": -1.402,
-      "pose_rmsd_vs_rigid": 0.103
+      "pose_rmsd_vs_rigid": 8.349
     },
     "blind_challenge_280": {
       "run": "runs/flex_Y150_D129",
@@ -3899,7 +3909,7 @@
       "rigid_run": "runs/zika_v1_std_s51",
       "rigid_energy": -6.271,
       "delta_vs_rigid": -1.6,
-      "pose_rmsd_vs_rigid": 1.703
+      "pose_rmsd_vs_rigid": 2.79
     },
     "blind_challenge_281": {
       "run": "runs/flex_Y150_D129",
@@ -3913,7 +3923,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.675,
       "delta_vs_rigid": -0.753,
-      "pose_rmsd_vs_rigid": 0.082
+      "pose_rmsd_vs_rigid": 0.157
     },
     "blind_challenge_282": {
       "run": "runs/flex_Y150_D129",
@@ -3927,7 +3937,7 @@
       "rigid_run": "runs/zika_v1_std_s60",
       "rigid_energy": -7.108,
       "delta_vs_rigid": -0.847,
-      "pose_rmsd_vs_rigid": 2.312
+      "pose_rmsd_vs_rigid": 3.419
     },
     "blind_challenge_283": {
       "run": "runs/flex_Y150_D129",
@@ -3941,7 +3951,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.943,
       "delta_vs_rigid": -0.749,
-      "pose_rmsd_vs_rigid": 0.211
+      "pose_rmsd_vs_rigid": 0.246
     },
     "blind_challenge_284": {
       "run": "runs/zika_v1_std_s57",
@@ -3951,7 +3961,8 @@
       "global_min_run": "runs/zika_v1_std_s57",
       "global_min_energy": -7.36,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_285": {
       "run": "runs/flex_Y150_D129",
@@ -3965,7 +3976,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.97,
       "delta_vs_rigid": -0.812,
-      "pose_rmsd_vs_rigid": 0.155
+      "pose_rmsd_vs_rigid": 0.185
     },
     "blind_challenge_286": {
       "run": "runs/flex_Y150_D129",
@@ -3979,7 +3990,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.749,
       "delta_vs_rigid": -1.334,
-      "pose_rmsd_vs_rigid": 0.7
+      "pose_rmsd_vs_rigid": 8.338
     },
     "blind_challenge_287": {
       "run": "runs/flex_Y150_D129",
@@ -3993,7 +4004,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -7.292,
       "delta_vs_rigid": -0.916,
-      "pose_rmsd_vs_rigid": 2.62
+      "pose_rmsd_vs_rigid": 7.579
     },
     "blind_challenge_288": {
       "run": "runs/flex_Y150_D129",
@@ -4007,7 +4018,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.338,
       "delta_vs_rigid": -0.438,
-      "pose_rmsd_vs_rigid": 1.435
+      "pose_rmsd_vs_rigid": 1.596
     },
     "blind_challenge_289": {
       "run": "runs/flex_Y150_D129",
@@ -4021,7 +4032,7 @@
       "rigid_run": "runs/zika_v1_std_s48",
       "rigid_energy": -7.302,
       "delta_vs_rigid": -0.61,
-      "pose_rmsd_vs_rigid": 1.438
+      "pose_rmsd_vs_rigid": 7.8
     },
     "blind_challenge_290": {
       "run": "runs/flex_Y150_D129",
@@ -4035,7 +4046,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -6.738,
       "delta_vs_rigid": -0.967,
-      "pose_rmsd_vs_rigid": 0.013
+      "pose_rmsd_vs_rigid": 0.064
     },
     "blind_challenge_291": {
       "run": "runs/flex_Y150_D129",
@@ -4049,7 +4060,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.922,
       "delta_vs_rigid": -0.937,
-      "pose_rmsd_vs_rigid": 0.076
+      "pose_rmsd_vs_rigid": 0.124
     },
     "blind_challenge_292": {
       "run": "runs/flex_Y150_D129",
@@ -4063,7 +4074,7 @@
       "rigid_run": "runs/zika_v1_std_s48",
       "rigid_energy": -5.683,
       "delta_vs_rigid": -1.054,
-      "pose_rmsd_vs_rigid": 0.092
+      "pose_rmsd_vs_rigid": 0.1
     },
     "blind_challenge_293": {
       "run": "runs/flex_Y150_D129",
@@ -4077,7 +4088,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.304,
       "delta_vs_rigid": -0.91,
-      "pose_rmsd_vs_rigid": 0.163
+      "pose_rmsd_vs_rigid": 0.288
     },
     "blind_challenge_294": {
       "run": "runs/flex_Y150_D129",
@@ -4091,7 +4102,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.354,
       "delta_vs_rigid": -1.337,
-      "pose_rmsd_vs_rigid": 0.061
+      "pose_rmsd_vs_rigid": 0.134
     },
     "blind_challenge_295": {
       "run": "runs/flex_Y150_D129",
@@ -4105,7 +4116,7 @@
       "rigid_run": "runs/zika_v1_std_s57",
       "rigid_energy": -6.179,
       "delta_vs_rigid": -1.082,
-      "pose_rmsd_vs_rigid": 1.522
+      "pose_rmsd_vs_rigid": 7.694
     },
     "blind_challenge_296": {
       "run": "runs/flex_Y150_D129",
@@ -4119,7 +4130,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -6.72,
       "delta_vs_rigid": -0.882,
-      "pose_rmsd_vs_rigid": 0.962
+      "pose_rmsd_vs_rigid": 1.149
     },
     "blind_challenge_297": {
       "run": "runs/flex_Y150_D129",
@@ -4133,7 +4144,7 @@
       "rigid_run": "runs/zika_v1_std_s51",
       "rigid_energy": -6.701,
       "delta_vs_rigid": -0.999,
-      "pose_rmsd_vs_rigid": 0.966
+      "pose_rmsd_vs_rigid": 8.399
     },
     "blind_challenge_298": {
       "run": "runs/flex_Y150_D129",
@@ -4147,7 +4158,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.302,
       "delta_vs_rigid": -1.043,
-      "pose_rmsd_vs_rigid": 0.073
+      "pose_rmsd_vs_rigid": 0.779
     },
     "blind_challenge_299": {
       "run": "runs/flex_Y150_D129",
@@ -4161,7 +4172,7 @@
       "rigid_run": "runs/zika_v1_std_s59",
       "rigid_energy": -7.134,
       "delta_vs_rigid": -0.972,
-      "pose_rmsd_vs_rigid": 0.437
+      "pose_rmsd_vs_rigid": 0.659
     },
     "blind_challenge_300": {
       "run": "runs/flex_Y150_D129",
@@ -4175,7 +4186,7 @@
       "rigid_run": "runs/zika_v1_std_s54",
       "rigid_energy": -6.964,
       "delta_vs_rigid": -1.086,
-      "pose_rmsd_vs_rigid": 1.044
+      "pose_rmsd_vs_rigid": 1.405
     },
     "blind_challenge_301": {
       "run": "runs/flex_Y150_D129",
@@ -4189,7 +4200,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -7.196,
       "delta_vs_rigid": -0.819,
-      "pose_rmsd_vs_rigid": 1.799
+      "pose_rmsd_vs_rigid": 2.812
     },
     "blind_challenge_302": {
       "run": "runs/flex_Y150_D129",
@@ -4203,7 +4214,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -7.216,
       "delta_vs_rigid": -1.014,
-      "pose_rmsd_vs_rigid": 0.047
+      "pose_rmsd_vs_rigid": 0.145
     },
     "blind_challenge_303": {
       "run": "runs/flex_Y150_D129",
@@ -4217,7 +4228,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.29,
       "delta_vs_rigid": -0.787,
-      "pose_rmsd_vs_rigid": 0.142
+      "pose_rmsd_vs_rigid": 0.29
     },
     "blind_challenge_304": {
       "run": "runs/flex_Y150_D129",
@@ -4231,7 +4242,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -6.821,
       "delta_vs_rigid": -0.81,
-      "pose_rmsd_vs_rigid": 0.767
+      "pose_rmsd_vs_rigid": 0.947
     },
     "blind_challenge_305": {
       "run": "runs/flex_Y150_D129",
@@ -4245,7 +4256,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.442,
       "delta_vs_rigid": -0.542,
-      "pose_rmsd_vs_rigid": 1.459
+      "pose_rmsd_vs_rigid": 2.773
     },
     "blind_challenge_306": {
       "run": "runs/flex_Y150_D129",
@@ -4259,7 +4270,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -6.578,
       "delta_vs_rigid": -1.199,
-      "pose_rmsd_vs_rigid": 2.072
+      "pose_rmsd_vs_rigid": 2.899
     },
     "blind_challenge_307": {
       "run": "runs/flex_Y150_D129",
@@ -4273,7 +4284,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.324,
       "delta_vs_rigid": -0.841,
-      "pose_rmsd_vs_rigid": 1.741
+      "pose_rmsd_vs_rigid": 7.491
     },
     "blind_challenge_308": {
       "run": "runs/flex_Y150_D129",
@@ -4287,7 +4298,7 @@
       "rigid_run": "runs/zika_v1_std_s58",
       "rigid_energy": -6.744,
       "delta_vs_rigid": -1.222,
-      "pose_rmsd_vs_rigid": 1.808
+      "pose_rmsd_vs_rigid": 2.596
     },
     "blind_challenge_309": {
       "run": "runs/flex_Y150_D129",
@@ -4301,7 +4312,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.659,
       "delta_vs_rigid": -0.964,
-      "pose_rmsd_vs_rigid": 0.047
+      "pose_rmsd_vs_rigid": 0.081
     },
     "blind_challenge_310": {
       "run": "runs/zika_v1_std_s43",
@@ -4311,7 +4322,8 @@
       "global_min_run": "runs/zika_v1_std_s43",
       "global_min_energy": -7.763,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_311": {
       "run": "runs/flex_Y150_D129",
@@ -4325,7 +4337,7 @@
       "rigid_run": "runs/zika_v1_std_s52",
       "rigid_energy": -7.411,
       "delta_vs_rigid": -1.044,
-      "pose_rmsd_vs_rigid": 0.213
+      "pose_rmsd_vs_rigid": 0.901
     },
     "blind_challenge_312": {
       "run": "runs/flex_Y150_D129",
@@ -4339,7 +4351,7 @@
       "rigid_run": "runs/zika_v1_std_s55",
       "rigid_energy": -6.388,
       "delta_vs_rigid": -0.881,
-      "pose_rmsd_vs_rigid": 0.984
+      "pose_rmsd_vs_rigid": 1.122
     },
     "blind_challenge_313": {
       "run": "runs/flex_Y150_D129",
@@ -4353,7 +4365,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.007,
       "delta_vs_rigid": -0.78,
-      "pose_rmsd_vs_rigid": 1.452
+      "pose_rmsd_vs_rigid": 7.341
     },
     "blind_challenge_314": {
       "run": "runs/flex_Y150_D129",
@@ -4367,7 +4379,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -7.094,
       "delta_vs_rigid": -0.811,
-      "pose_rmsd_vs_rigid": 1.14
+      "pose_rmsd_vs_rigid": 2.774
     },
     "blind_challenge_315": {
       "run": "runs/flex_Y150_D129",
@@ -4381,7 +4393,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -6.844,
       "delta_vs_rigid": -1.205,
-      "pose_rmsd_vs_rigid": 0.031
+      "pose_rmsd_vs_rigid": 0.061
     },
     "blind_challenge_316": {
       "run": "runs/flex_Y150_D129",
@@ -4395,7 +4407,7 @@
       "rigid_run": "runs/zika_v1_std_s54",
       "rigid_energy": -6.991,
       "delta_vs_rigid": -1.626,
-      "pose_rmsd_vs_rigid": 1.965
+      "pose_rmsd_vs_rigid": 2.696
     },
     "blind_challenge_317": {
       "run": "runs/flex_Y150_D129",
@@ -4409,7 +4421,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.667,
       "delta_vs_rigid": -0.732,
-      "pose_rmsd_vs_rigid": 0.89
+      "pose_rmsd_vs_rigid": 1.002
     },
     "blind_challenge_318": {
       "run": "runs/flex_Y150_D129",
@@ -4423,7 +4435,7 @@
       "rigid_run": "runs/zika_v1_std_s48",
       "rigid_energy": -4.433,
       "delta_vs_rigid": -1.127,
-      "pose_rmsd_vs_rigid": 0.071
+      "pose_rmsd_vs_rigid": 0.159
     },
     "blind_challenge_319": {
       "run": "runs/flex_Y150_D129",
@@ -4437,7 +4449,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -3.483,
       "delta_vs_rigid": -0.996,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 0.055
     },
     "blind_challenge_320": {
       "run": "runs/flex_Y150_D129",
@@ -4451,7 +4463,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -4.47,
       "delta_vs_rigid": -1.033,
-      "pose_rmsd_vs_rigid": 0.25
+      "pose_rmsd_vs_rigid": 0.254
     },
     "blind_challenge_321": {
       "run": "runs/flex_Y150_D129",
@@ -4465,7 +4477,7 @@
       "rigid_run": "runs/zika_v1_std_s56",
       "rigid_energy": -3.331,
       "delta_vs_rigid": -1.123,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 10.118
     },
     "blind_challenge_322": {
       "run": "runs/flex_Y150_D129",
@@ -4479,7 +4491,7 @@
       "rigid_run": "runs/zika_v1_std_s55",
       "rigid_energy": -5.085,
       "delta_vs_rigid": -1.188,
-      "pose_rmsd_vs_rigid": 0.317
+      "pose_rmsd_vs_rigid": 6.223
     },
     "blind_challenge_323": {
       "run": "runs/flex_Y150_D129",
@@ -4493,7 +4505,7 @@
       "rigid_run": "runs/zika_v1_std_s56",
       "rigid_energy": -5.023,
       "delta_vs_rigid": -0.99,
-      "pose_rmsd_vs_rigid": 0.034
+      "pose_rmsd_vs_rigid": 0.055
     },
     "blind_challenge_324": {
       "run": "runs/flex_Y150_D129",
@@ -4507,7 +4519,7 @@
       "rigid_run": "runs/zika_v1_std_s55",
       "rigid_energy": -5.24,
       "delta_vs_rigid": -0.858,
-      "pose_rmsd_vs_rigid": 1.412
+      "pose_rmsd_vs_rigid": 1.716
     },
     "blind_challenge_325": {
       "run": "runs/flex_Y150_D129",
@@ -4521,7 +4533,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -4.7,
       "delta_vs_rigid": -0.699,
-      "pose_rmsd_vs_rigid": 0.018
+      "pose_rmsd_vs_rigid": 3.887
     },
     "blind_challenge_326": {
       "run": "runs/flex_Y150_D129",
@@ -4535,7 +4547,7 @@
       "rigid_run": "runs/zika_v1_std_s48",
       "rigid_energy": -5.476,
       "delta_vs_rigid": -0.931,
-      "pose_rmsd_vs_rigid": 0.016
+      "pose_rmsd_vs_rigid": 0.062
     },
     "blind_challenge_327": {
       "run": "runs/flex_Y150_D129",
@@ -4549,7 +4561,7 @@
       "rigid_run": "runs/zika_v1_std_s48",
       "rigid_energy": -4.071,
       "delta_vs_rigid": -0.928,
-      "pose_rmsd_vs_rigid": 1.032
+      "pose_rmsd_vs_rigid": 4.378
     },
     "blind_challenge_328": {
       "run": "runs/flex_Y150_D129",
@@ -4563,7 +4575,7 @@
       "rigid_run": "runs/zika_v1_std_s51",
       "rigid_energy": -4.337,
       "delta_vs_rigid": -0.648,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 3.575
     },
     "blind_challenge_329": {
       "run": "runs/flex_Y150_D129",
@@ -4577,7 +4589,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -4.423,
       "delta_vs_rigid": -0.935,
-      "pose_rmsd_vs_rigid": 0.075
+      "pose_rmsd_vs_rigid": 0.416
     },
     "blind_challenge_330": {
       "run": "runs/flex_Y150_D129",
@@ -4591,7 +4603,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -5.828,
       "delta_vs_rigid": -0.621,
-      "pose_rmsd_vs_rigid": 0.353
+      "pose_rmsd_vs_rigid": 1.329
     },
     "blind_challenge_331": {
       "run": "runs/flex_Y150_D129",
@@ -4605,7 +4617,7 @@
       "rigid_run": "runs/zika_v1_std_s54",
       "rigid_energy": -5.446,
       "delta_vs_rigid": -0.791,
-      "pose_rmsd_vs_rigid": 0.047
+      "pose_rmsd_vs_rigid": 0.083
     },
     "blind_challenge_332": {
       "run": "runs/flex_Y150_D129",
@@ -4619,7 +4631,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -4.896,
       "delta_vs_rigid": -1.274,
-      "pose_rmsd_vs_rigid": 0.913
+      "pose_rmsd_vs_rigid": 10.023
     },
     "blind_challenge_333": {
       "run": "runs/flex_Y150_D129",
@@ -4633,7 +4645,7 @@
       "rigid_run": "runs/zika_v1_std_s57",
       "rigid_energy": -5.74,
       "delta_vs_rigid": -0.861,
-      "pose_rmsd_vs_rigid": 1.071
+      "pose_rmsd_vs_rigid": 6.897
     },
     "blind_challenge_334": {
       "run": "runs/flex_Y150_D129",
@@ -4647,7 +4659,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -4.363,
       "delta_vs_rigid": -1.003,
-      "pose_rmsd_vs_rigid": 1.024
+      "pose_rmsd_vs_rigid": 1.977
     },
     "blind_challenge_335": {
       "run": "runs/flex_Y150_D129",
@@ -4661,7 +4673,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -4.687,
       "delta_vs_rigid": -0.874,
-      "pose_rmsd_vs_rigid": 0.043
+      "pose_rmsd_vs_rigid": 0.105
     },
     "blind_challenge_336": {
       "run": "runs/flex_Y150_D129",
@@ -4675,7 +4687,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -4.532,
       "delta_vs_rigid": -1.001,
-      "pose_rmsd_vs_rigid": 0.052
+      "pose_rmsd_vs_rigid": 0.107
     },
     "blind_challenge_337": {
       "run": "runs/flex_Y150_D129",
@@ -4689,7 +4701,7 @@
       "rigid_run": "runs/zika_v1_std_s56",
       "rigid_energy": -4.149,
       "delta_vs_rigid": -1.689,
-      "pose_rmsd_vs_rigid": 0.28
+      "pose_rmsd_vs_rigid": 9.723
     },
     "blind_challenge_338": {
       "run": "runs/flex_Y150_D129",
@@ -4703,7 +4715,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -6.562,
       "delta_vs_rigid": -0.737,
-      "pose_rmsd_vs_rigid": 1.477
+      "pose_rmsd_vs_rigid": 2.483
     },
     "blind_challenge_339": {
       "run": "runs/flex_Y150_D129",
@@ -4717,7 +4729,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.067,
       "delta_vs_rigid": -0.681,
-      "pose_rmsd_vs_rigid": 2.084
+      "pose_rmsd_vs_rigid": 7.628
     },
     "blind_challenge_340": {
       "run": "runs/flex_Y150_D129",
@@ -4731,7 +4743,7 @@
       "rigid_run": "runs/zika_v1_std_s50",
       "rigid_energy": -6.334,
       "delta_vs_rigid": -0.747,
-      "pose_rmsd_vs_rigid": 0.782
+      "pose_rmsd_vs_rigid": 1.19
     },
     "blind_challenge_341": {
       "run": "runs/flex_Y150_D129",
@@ -4745,7 +4757,7 @@
       "rigid_run": "runs/zika_v1_std_s55",
       "rigid_energy": -7.076,
       "delta_vs_rigid": -0.746,
-      "pose_rmsd_vs_rigid": 2.097
+      "pose_rmsd_vs_rigid": 3.962
     },
     "blind_challenge_342": {
       "run": "runs/flex_Y150_D129",
@@ -4759,7 +4771,7 @@
       "rigid_run": "runs/zika_v1_std_s55",
       "rigid_energy": -7.42,
       "delta_vs_rigid": -1.165,
-      "pose_rmsd_vs_rigid": 1.826
+      "pose_rmsd_vs_rigid": 1.955
     },
     "blind_challenge_343": {
       "run": "runs/flex_Y150_D129",
@@ -4773,7 +4785,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.949,
       "delta_vs_rigid": -1.02,
-      "pose_rmsd_vs_rigid": 0.036
+      "pose_rmsd_vs_rigid": 0.137
     },
     "blind_challenge_344": {
       "run": "runs/flex_Y150_D129",
@@ -4787,21 +4799,18 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -4.859,
       "delta_vs_rigid": -0.526,
-      "pose_rmsd_vs_rigid": 0.511
+      "pose_rmsd_vs_rigid": 2.474
     },
     "blind_challenge_345": {
-      "run": "runs/flex_Y150_D129",
-      "energy": -5.051,
+      "run": "runs/zika_v1_std_s54",
+      "energy": -4.02,
       "cluster_size": 10,
       "n_clusters": 4,
       "global_min_run": "runs/zika_v1_std_s54",
       "global_min_energy": -4.02,
       "energy_penalty": 0.0,
-      "source": "flex",
-      "rigid_run": "runs/zika_v1_std_s54",
-      "rigid_energy": -4.02,
-      "delta_vs_rigid": -1.031,
-      "pose_rmsd_vs_rigid": 0.467
+      "source": "rigid",
+      "analog_anchor": true
     },
     "blind_challenge_346": {
       "run": "runs/flex_Y150_D129",
@@ -4815,7 +4824,7 @@
       "rigid_run": "runs/zika_v1_std_s51",
       "rigid_energy": -3.444,
       "delta_vs_rigid": -0.97,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 0.147
     },
     "blind_challenge_347": {
       "run": "runs/flex_Y150_D129",
@@ -4829,7 +4838,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -3.59,
       "delta_vs_rigid": -0.909,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 0.305
     },
     "blind_challenge_348": {
       "run": "runs/flex_Y150_D129",
@@ -4843,7 +4852,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -5.179,
       "delta_vs_rigid": -1.203,
-      "pose_rmsd_vs_rigid": 0.022
+      "pose_rmsd_vs_rigid": 0.178
     },
     "blind_challenge_349": {
       "run": "runs/flex_Y150_D129",
@@ -4857,7 +4866,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -5.287,
       "delta_vs_rigid": -0.74,
-      "pose_rmsd_vs_rigid": 0.013
+      "pose_rmsd_vs_rigid": 0.08
     },
     "blind_challenge_350": {
       "run": "runs/flex_Y150_D129",
@@ -4871,7 +4880,7 @@
       "rigid_run": "runs/zika_v1_std_s49",
       "rigid_energy": -5.164,
       "delta_vs_rigid": -0.863,
-      "pose_rmsd_vs_rigid": 0.169
+      "pose_rmsd_vs_rigid": 0.244
     },
     "blind_challenge_351": {
       "run": "runs/flex_Y150_D129",
@@ -4885,7 +4894,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -5.061,
       "delta_vs_rigid": -1.025,
-      "pose_rmsd_vs_rigid": 0.279
+      "pose_rmsd_vs_rigid": 10.515
     },
     "blind_challenge_352": {
       "run": "runs/flex_Y150_D129",
@@ -4899,7 +4908,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -4.897,
       "delta_vs_rigid": -0.964,
-      "pose_rmsd_vs_rigid": 0.24
+      "pose_rmsd_vs_rigid": 0.536
     },
     "blind_challenge_353": {
       "run": "runs/flex_Y150_D129",
@@ -4913,7 +4922,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -3.761,
       "delta_vs_rigid": -1.12,
-      "pose_rmsd_vs_rigid": 0.097
+      "pose_rmsd_vs_rigid": 0.489
     },
     "blind_challenge_354": {
       "run": "runs/flex_Y150_D129",
@@ -4927,7 +4936,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -5.345,
       "delta_vs_rigid": -0.884,
-      "pose_rmsd_vs_rigid": 0.032
+      "pose_rmsd_vs_rigid": 0.134
     },
     "blind_challenge_355": {
       "run": "runs/flex_Y150_D129",
@@ -4941,7 +4950,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.109,
       "delta_vs_rigid": -1.06,
-      "pose_rmsd_vs_rigid": 0.178
+      "pose_rmsd_vs_rigid": 2.131
     },
     "blind_challenge_356": {
       "run": "runs/flex_Y150_D129",
@@ -4955,7 +4964,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -5.351,
       "delta_vs_rigid": -0.935,
-      "pose_rmsd_vs_rigid": 0.002
+      "pose_rmsd_vs_rigid": 0.036
     },
     "blind_challenge_357": {
       "run": "runs/flex_Y150_D129",
@@ -4969,7 +4978,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -4.224,
       "delta_vs_rigid": -0.792,
-      "pose_rmsd_vs_rigid": 0.798
+      "pose_rmsd_vs_rigid": 3.766
     },
     "blind_challenge_358": {
       "run": "runs/flex_Y150_D129",
@@ -4983,7 +4992,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -4.319,
       "delta_vs_rigid": -0.501,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 2.593
     },
     "blind_challenge_359": {
       "run": "runs/flex_Y150_D129",
@@ -4997,7 +5006,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -4.096,
       "delta_vs_rigid": -0.975,
-      "pose_rmsd_vs_rigid": 0.001
+      "pose_rmsd_vs_rigid": 0.077
     },
     "blind_challenge_360": {
       "run": "runs/flex_Y150_D129",
@@ -5011,7 +5020,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -5.726,
       "delta_vs_rigid": -0.757,
-      "pose_rmsd_vs_rigid": 0.561
+      "pose_rmsd_vs_rigid": 3.658
     },
     "blind_challenge_361": {
       "run": "runs/flex_Y150_D129",
@@ -5025,7 +5034,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -5.423,
       "delta_vs_rigid": -0.869,
-      "pose_rmsd_vs_rigid": 0.465
+      "pose_rmsd_vs_rigid": 0.733
     },
     "blind_challenge_362": {
       "run": "runs/flex_Y150_D129",
@@ -5039,7 +5048,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -4.512,
       "delta_vs_rigid": -0.962,
-      "pose_rmsd_vs_rigid": 0.011
+      "pose_rmsd_vs_rigid": 0.042
     },
     "blind_challenge_363": {
       "run": "runs/flex_Y150_D129",
@@ -5053,7 +5062,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.623,
       "delta_vs_rigid": -0.891,
-      "pose_rmsd_vs_rigid": 0.058
+      "pose_rmsd_vs_rigid": 0.082
     },
     "blind_challenge_364": {
       "run": "runs/flex_Y150_D129",
@@ -5067,7 +5076,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -7.122,
       "delta_vs_rigid": -0.582,
-      "pose_rmsd_vs_rigid": 2.326
+      "pose_rmsd_vs_rigid": 7.706
     },
     "blind_challenge_365": {
       "run": "runs/flex_Y150_D129",
@@ -5081,7 +5090,7 @@
       "rigid_run": "runs/zika_v1_std_s50",
       "rigid_energy": -7.785,
       "delta_vs_rigid": -0.672,
-      "pose_rmsd_vs_rigid": 1.625
+      "pose_rmsd_vs_rigid": 7.145
     },
     "blind_challenge_366": {
       "run": "runs/flex_Y150_D129",
@@ -5095,7 +5104,7 @@
       "rigid_run": "runs/zika_v1_std_s55",
       "rigid_energy": -6.602,
       "delta_vs_rigid": -1.422,
-      "pose_rmsd_vs_rigid": 1.891
+      "pose_rmsd_vs_rigid": 2.702
     },
     "blind_challenge_367": {
       "run": "runs/flex_Y150_D129",
@@ -5109,7 +5118,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -7.379,
       "delta_vs_rigid": -0.916,
-      "pose_rmsd_vs_rigid": 0.032
+      "pose_rmsd_vs_rigid": 0.722
     },
     "blind_challenge_368": {
       "run": "runs/flex_Y150_D129",
@@ -5123,7 +5132,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.408,
       "delta_vs_rigid": -0.971,
-      "pose_rmsd_vs_rigid": 0.044
+      "pose_rmsd_vs_rigid": 0.054
     },
     "blind_challenge_369": {
       "run": "runs/flex_Y150_D129",
@@ -5137,7 +5146,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.15,
       "delta_vs_rigid": -1.102,
-      "pose_rmsd_vs_rigid": 0.717
+      "pose_rmsd_vs_rigid": 0.952
     },
     "blind_challenge_370": {
       "run": "runs/flex_Y150_D129",
@@ -5151,7 +5160,7 @@
       "rigid_run": "runs/zika_v1_std_s61",
       "rigid_energy": -7.436,
       "delta_vs_rigid": -1.567,
-      "pose_rmsd_vs_rigid": 0.52
+      "pose_rmsd_vs_rigid": 0.81
     },
     "blind_challenge_371": {
       "run": "runs/flex_Y150_D129",
@@ -5165,7 +5174,7 @@
       "rigid_run": "runs/zika_v1_std_s61",
       "rigid_energy": -7.317,
       "delta_vs_rigid": -1.02,
-      "pose_rmsd_vs_rigid": 0.049
+      "pose_rmsd_vs_rigid": 0.055
     },
     "blind_challenge_372": {
       "run": "runs/flex_Y150_D129",
@@ -5179,7 +5188,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -7.47,
       "delta_vs_rigid": -0.82,
-      "pose_rmsd_vs_rigid": 0.652
+      "pose_rmsd_vs_rigid": 0.771
     },
     "blind_challenge_373": {
       "run": "runs/flex_Y150_D129",
@@ -5193,7 +5202,7 @@
       "rigid_run": "runs/zika_v1_std_s47",
       "rigid_energy": -7.289,
       "delta_vs_rigid": -0.789,
-      "pose_rmsd_vs_rigid": 0.74
+      "pose_rmsd_vs_rigid": 0.876
     },
     "blind_challenge_374": {
       "run": "runs/flex_Y150_D129",
@@ -5207,7 +5216,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.104,
       "delta_vs_rigid": -1.251,
-      "pose_rmsd_vs_rigid": 1.431
+      "pose_rmsd_vs_rigid": 14.591
     },
     "blind_challenge_375": {
       "run": "runs/flex_Y150_D129",
@@ -5221,7 +5230,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.256,
       "delta_vs_rigid": -0.112,
-      "pose_rmsd_vs_rigid": 1.379
+      "pose_rmsd_vs_rigid": 8.487
     },
     "blind_challenge_376": {
       "run": "runs/flex_Y150_D129",
@@ -5235,7 +5244,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -7.695,
       "delta_vs_rigid": -0.859,
-      "pose_rmsd_vs_rigid": 1.001
+      "pose_rmsd_vs_rigid": 1.164
     },
     "blind_challenge_377": {
       "run": "runs/flex_Y150_D129",
@@ -5249,7 +5258,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -6.462,
       "delta_vs_rigid": -1.007,
-      "pose_rmsd_vs_rigid": 0.022
+      "pose_rmsd_vs_rigid": 0.073
     },
     "blind_challenge_378": {
       "run": "runs/flex_Y150_D129",
@@ -5263,7 +5272,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.704,
       "delta_vs_rigid": -1.301,
-      "pose_rmsd_vs_rigid": 0.433
+      "pose_rmsd_vs_rigid": 0.841
     },
     "blind_challenge_379": {
       "run": "runs/flex_Y150_D129",
@@ -5277,7 +5286,7 @@
       "rigid_run": "runs/zika_v1_std_s42",
       "rigid_energy": -6.605,
       "delta_vs_rigid": -0.331,
-      "pose_rmsd_vs_rigid": 1.072
+      "pose_rmsd_vs_rigid": 4.308
     },
     "blind_challenge_380": {
       "run": "runs/flex_Y150_D129",
@@ -5291,7 +5300,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.4,
       "delta_vs_rigid": -0.792,
-      "pose_rmsd_vs_rigid": 0.894
+      "pose_rmsd_vs_rigid": 1.011
     },
     "blind_challenge_381": {
       "run": "runs/flex_Y150_D129",
@@ -5305,7 +5314,7 @@
       "rigid_run": "runs/zika_v1_std_s55",
       "rigid_energy": -7.405,
       "delta_vs_rigid": -0.039,
-      "pose_rmsd_vs_rigid": 1.155
+      "pose_rmsd_vs_rigid": 7.903
     },
     "blind_challenge_382": {
       "run": "runs/flex_Y150_D129",
@@ -5319,7 +5328,7 @@
       "rigid_run": "runs/zika_v1_std_s45",
       "rigid_energy": -7.797,
       "delta_vs_rigid": -0.966,
-      "pose_rmsd_vs_rigid": 0.131
+      "pose_rmsd_vs_rigid": 0.238
     },
     "blind_challenge_383": {
       "run": "runs/flex_Y150_D129",
@@ -5333,7 +5342,7 @@
       "rigid_run": "runs/zika_v1_std_s51",
       "rigid_energy": -7.244,
       "delta_vs_rigid": -0.936,
-      "pose_rmsd_vs_rigid": 2.008
+      "pose_rmsd_vs_rigid": 2.336
     },
     "blind_challenge_384": {
       "run": "runs/flex_Y150_D129",
@@ -5347,7 +5356,7 @@
       "rigid_run": "runs/zika_v1_std_s55",
       "rigid_energy": -7.5,
       "delta_vs_rigid": -0.883,
-      "pose_rmsd_vs_rigid": 0.069
+      "pose_rmsd_vs_rigid": 0.174
     },
     "blind_challenge_385": {
       "run": "runs/zika_v1_std_s44",
@@ -5357,7 +5366,8 @@
       "global_min_run": "runs/zika_v1_std_s44",
       "global_min_energy": -6.41,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_386": {
       "run": "runs/flex_Y150_D129",
@@ -5371,7 +5381,7 @@
       "rigid_run": "runs/zika_v1_std_s53",
       "rigid_energy": -7.129,
       "delta_vs_rigid": -0.68,
-      "pose_rmsd_vs_rigid": 1.634
+      "pose_rmsd_vs_rigid": 7.447
     },
     "blind_challenge_387": {
       "run": "runs/flex_Y150_D129",
@@ -5385,7 +5395,7 @@
       "rigid_run": "runs/zika_v1_std_s58",
       "rigid_energy": -7.19,
       "delta_vs_rigid": -0.683,
-      "pose_rmsd_vs_rigid": 0.262
+      "pose_rmsd_vs_rigid": 0.684
     },
     "blind_challenge_388": {
       "run": "runs/flex_Y150_D129",
@@ -5399,7 +5409,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.584,
       "delta_vs_rigid": -0.569,
-      "pose_rmsd_vs_rigid": 1.159
+      "pose_rmsd_vs_rigid": 1.307
     },
     "blind_challenge_389": {
       "run": "runs/flex_Y150_D129",
@@ -5413,7 +5423,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -8.587,
       "delta_vs_rigid": -0.791,
-      "pose_rmsd_vs_rigid": 0.163
+      "pose_rmsd_vs_rigid": 0.894
     },
     "blind_challenge_390": {
       "run": "runs/zika_v1_std_s49",
@@ -5423,7 +5433,8 @@
       "global_min_run": "runs/zika_v1_std_s49",
       "global_min_energy": -7.163,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_391": {
       "run": "runs/zika_v1_std_s47",
@@ -5433,7 +5444,8 @@
       "global_min_run": "runs/zika_v1_std_s47",
       "global_min_energy": -7.291,
       "energy_penalty": 0.0,
-      "source": "rigid"
+      "source": "rigid",
+      "analog_anchor": false
     },
     "blind_challenge_392": {
       "run": "runs/flex_Y150_D129",
@@ -5447,7 +5459,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -7.722,
       "delta_vs_rigid": -0.77,
-      "pose_rmsd_vs_rigid": 0.38
+      "pose_rmsd_vs_rigid": 0.79
     },
     "blind_challenge_393": {
       "run": "runs/flex_Y150_D129",
@@ -5461,7 +5473,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -7.644,
       "delta_vs_rigid": -1.455,
-      "pose_rmsd_vs_rigid": 1.305
+      "pose_rmsd_vs_rigid": 1.584
     },
     "blind_challenge_394": {
       "run": "runs/flex_Y150_D129",
@@ -5475,7 +5487,7 @@
       "rigid_run": "runs/zika_v1_std_s50",
       "rigid_energy": -6.531,
       "delta_vs_rigid": -1.196,
-      "pose_rmsd_vs_rigid": 0.101
+      "pose_rmsd_vs_rigid": 0.226
     },
     "blind_challenge_395": {
       "run": "runs/flex_Y150_D129",
@@ -5489,7 +5501,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.802,
       "delta_vs_rigid": -1.184,
-      "pose_rmsd_vs_rigid": 0.478
+      "pose_rmsd_vs_rigid": 8.494
     },
     "blind_challenge_396": {
       "run": "runs/flex_Y150_D129",
@@ -5503,7 +5515,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -6.798,
       "delta_vs_rigid": -1.076,
-      "pose_rmsd_vs_rigid": 0.063
+      "pose_rmsd_vs_rigid": 0.127
     },
     "blind_challenge_397": {
       "run": "runs/flex_Y150_D129",
@@ -5517,7 +5529,7 @@
       "rigid_run": "runs/zika_v1_std_s44",
       "rigid_energy": -7.157,
       "delta_vs_rigid": -1.361,
-      "pose_rmsd_vs_rigid": 2.257
+      "pose_rmsd_vs_rigid": 2.677
     },
     "blind_challenge_398": {
       "run": "runs/flex_Y150_D129",
@@ -5531,7 +5543,7 @@
       "rigid_run": "runs/zika_v1_std_s46",
       "rigid_energy": -6.859,
       "delta_vs_rigid": -1.182,
-      "pose_rmsd_vs_rigid": 0.929
+      "pose_rmsd_vs_rigid": 1.117
     },
     "blind_challenge_399": {
       "run": "runs/flex_Y150_D129",
@@ -5545,7 +5557,7 @@
       "rigid_run": "runs/zika_v1_std_s43",
       "rigid_energy": -5.814,
       "delta_vs_rigid": -0.625,
-      "pose_rmsd_vs_rigid": 0.216
+      "pose_rmsd_vs_rigid": 7.612
     },
     "blind_challenge_400": {
       "run": "runs/flex_Y150_D129",
@@ -5559,10 +5571,14 @@
       "rigid_run": "runs/zika_v1_std_s58",
       "rigid_energy": -6.523,
       "delta_vs_rigid": -0.867,
-      "pose_rmsd_vs_rigid": 0.865
+      "pose_rmsd_vs_rigid": 1.016
     }
   },
   "switched_to_global_min": 68,
   "flex_run": "runs/flex_Y150_D129",
-  "n_flex": 382
+  "analog_anchored": [
+    "blind_challenge_042",
+    "blind_challenge_345"
+  ],
+  "n_flex": 380
 }

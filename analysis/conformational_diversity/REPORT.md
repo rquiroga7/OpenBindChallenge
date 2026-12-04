@@ -266,9 +266,9 @@ major side-chain degree of freedom in the pocket.
 | Flex energy better than rigid | 386/400 (96.5%) |
 | Median / mean energy change | −0.92 / −0.87 kcal/mol |
 | Energy range | −2.29 to +0.53 kcal/mol |
-| Pose RMSD, flex vs rigid | median 0.89 Å, mean 0.92 Å, max 3.62 Å |
-| Poses shifted >1 Å | 177/400 |
-| Poses shifted >2 Å | 39/400 |
+| Pose RMSD, flex vs rigid | median 2.06 Å, mean 3.73 Å, max 20.37 Å |
+| Poses shifted >1 / >2 / >3 Å | 260 / 202 / 160 |
+| Poses shifted >5 / >10 Å | 132 / 33 |
 | Tyr150 side chain moved >1 Å | 241/400 (mean 1.17 Å) |
 | Asp129 side chain moved >1 Å | 366/400 (mean 2.70 Å) |
 | PoseBusters pass, flex | 396/400 |
@@ -290,8 +290,8 @@ heavy atoms within 5 Å of both Tyr150 and Asp129 side chains.
 | Flex energy better | 170/176 |
 | Flex energy worse | 6/176 |
 | Median energy change | −0.87 kcal/mol |
-| Pose RMSD, median / max | 0.91 / 3.62 Å |
-| Pose RMSD >1 / >2 / >3 Å | 83 / 16 / 2 |
+| Pose RMSD, median / max | 1.59 / 14.35 Å |
+| Pose RMSD >1 / >2 / >3 / >5 Å | 114 / 82 / 64 / 50 |
 | Tyr150 contacts: increased / unchanged / decreased / lost | 55 / 86 / 22 / 13 |
 | Asp129 contacts: increased / unchanged / decreased / lost | 26 / 14 / 48 / 88 |
 | PoseBusters pass, flex / rigid | 175/176 / 175/176 |
@@ -311,18 +311,18 @@ the result of moving Asp129 out of contact.
 
 | Ligand | ΔE (kcal/mol) | Pose RMSD | Tyr150 atoms (rigid→flex) | Asp129 atoms (rigid→flex) | Tyr150 SC RMSD | Asp129 SC RMSD | PoseBusters |
 |---|---:|---:|---:|---:|---:|---:|---|
-| `blind_challenge_230` | −2.29 | 2.30 Å | 3 → 3 | 4 → 4 | 1.68 Å | 3.07 Å | pass |
-| `blind_challenge_176` | −1.86 | 2.60 Å | 3 → 3 | 3 → 2 | 1.62 Å | 3.08 Å | pass |
-| `blind_challenge_131` | −1.77 | 1.22 Å | 3 → 5 | 10 → 3 | 1.59 Å | 3.07 Å | pass |
-| `blind_challenge_125` | −1.63 | 1.18 Å | 3 → 4 | 3 → 0 | 1.58 Å | 2.99 Å | pass |
-| `blind_challenge_133` | −1.60 | 0.42 Å | 3 → 3 | 7 → 3 | 1.69 Å | 3.06 Å | pass |
-| `blind_challenge_370` | −1.57 | 0.52 Å | 4 → 3 | 8 → 3 | 0.27 Å | 2.66 Å | pass |
-| `blind_challenge_154` | −1.55 | 0.42 Å | 3 → 3 | 8 → 3 | 0.46 Å | 2.98 Å | pass |
-| `blind_challenge_263` | −1.53 | 0.14 Å | 5 → 5 | 5 → 5 | 0.64 Å | 1.56 Å | pass |
-| `blind_challenge_127` | −1.51 | 1.52 Å | 3 → 3 | 12 → 3 | 1.62 Å | 3.08 Å | pass |
-| `blind_challenge_174` | −1.49 | 0.60 Å | 3 → 3 | 10 → 2 | 1.64 Å | 3.07 Å | pass |
-| `blind_challenge_246` | −1.49 | 0.98 Å | 3 → 3 | 9 → 4 | 0.32 Å | 2.98 Å | pass |
-| `blind_challenge_223` | −1.48 | 0.62 Å | 3 → 3 | 11 → 2 | 1.62 Å | 3.09 Å | pass |
+| `blind_challenge_230` | −2.29 | 4.09 Å | 3 → 3 | 4 → 4 | 1.68 Å | 3.07 Å | pass |
+| `blind_challenge_176` | −1.86 | 4.54 Å | 3 → 3 | 3 → 2 | 1.62 Å | 3.08 Å | pass |
+| `blind_challenge_131` | −1.77 | 1.43 Å | 3 → 5 | 10 → 3 | 1.59 Å | 3.07 Å | pass |
+| `blind_challenge_125` | −1.63 | 1.69 Å | 3 → 4 | 3 → 0 | 1.58 Å | 2.99 Å | pass |
+| `blind_challenge_133` | −1.60 | 1.13 Å | 3 → 3 | 7 → 3 | 1.69 Å | 3.06 Å | pass |
+| `blind_challenge_370` | −1.57 | 0.81 Å | 4 → 3 | 8 → 3 | 0.27 Å | 2.66 Å | pass |
+| `blind_challenge_154` | −1.55 | 1.10 Å | 3 → 3 | 8 → 3 | 0.46 Å | 2.98 Å | pass |
+| `blind_challenge_263` | −1.53 | 0.44 Å | 5 → 5 | 5 → 5 | 0.64 Å | 1.56 Å | pass |
+| `blind_challenge_127` | −1.51 | 10.80 Å | 3 → 3 | 12 → 3 | 1.62 Å | 3.08 Å | pass |
+| `blind_challenge_174` | −1.49 | 1.00 Å | 3 → 3 | 10 → 2 | 1.64 Å | 3.07 Å | pass |
+| `blind_challenge_246` | −1.49 | 1.52 Å | 3 → 3 | 9 → 4 | 0.32 Å | 2.98 Å | pass |
+| `blind_challenge_223` | −1.48 | 1.01 Å | 3 → 3 | 11 → 2 | 1.62 Å | 3.09 Å | pass |
 
 `blind_challenge_118` is the cautionary case in this group: −1.77 kcal/mol,
 Tyr150 0 → 3 and Asp129 0 → 10, but the flex pose fails PoseBusters with an
@@ -330,20 +330,57 @@ internal steric clash. The energy gain and new contacts are not usable
 without fixing the ligand geometry.
 
 The six focus cases where flex is worse should keep the rigid pose:
-`blind_challenge_115` (+0.07, 3.62 Å pose shift, both contacts lost),
-`_267` (+0.53), `_172` (+0.13, Asp129 contacts increase but score worsens),
-`_391` (+0.52), `_284` (+0.29) and `_390` (+0.17, 2.79 Å shift, both
-contacts lost).
+`blind_challenge_115` (+0.07, 13.55 Å pose shift, both contacts lost),
+`_267` (+0.53, 8.53 Å), `_172` (+0.13, 7.02 Å; Asp129 contacts increase but
+score worsens), `_391` (+0.52, 7.96 Å), `_284` (+0.29, 8.08 Å) and `_390`
+(+0.17, 7.24 Å, both contacts lost).
 
 ### `blind_challenge_129`, the three-flexible-residue pose
 
 In the rigid run, `blind_challenge_129` was the only pose contacting three
 of the four flexible residues extensively (Trp50, Tyr150, Val154). With
-Tyr150/Asp129 flexible it moves by 2.53 Å and its score improves only
+Tyr150/Asp129 flexible it moves by **7.79 Å** and its score improves only
 modestly (−7.76 → −8.10, ΔE = −0.34). Tyr150 contacts go 4 → 3 and Asp129
 2 → 1; Tyr150 moves 1.67 Å while Asp129 moves only 0.23 Å. This is a case
-where the flexible run changes the pose without a large energetic reward,
-so the pose remains uncertain.
+where the flexible run changes the pose substantially without a large
+energetic reward, so the pose remains uncertain.
+
+### Comparison with high-Tanimoto experimental analogues
+
+For the nine public-ligand/challenge pairs with Tanimoto ≥0.52, the common
+scaffold was mapped to the experimental pose in the 29HN frame and the
+frame-consistent RMSD and 4 Å contact Jaccard were computed.
+
+| Public ligand | PDB | Challenge | Tanimoto | Rigid RMSD | Flex RMSD | Rigid Jaccard | Flex Jaccard |
+|---|---|---|---:|---:|---:|---:|---:|
+| T6R | 7H1X | `blind_challenge_345` | 0.72 | 2.84 Å | 3.63 Å | 0.89 | 0.89 |
+| US7 | 7H1P | `blind_challenge_330` | 0.69 | 4.45 Å | 4.48 Å | 0.29 | 0.38 |
+| WKY | 7H23 | `blind_challenge_362` | 0.66 | 10.82 Å | 10.80 Å | 0.00 | 0.00 |
+| VWJ | 7H1I | `blind_challenge_042` | 0.65 | **0.26 Å** | **9.86 Å** | **0.80** | **0.06** |
+| 7HQ | 5H4I | `blind_challenge_345` | 0.61 | 1.94 Å | 3.22 Å | 0.75 | 0.56 |
+| U4C | 7H1N | `blind_challenge_098` | 0.61 | 4.73 Å | 4.55 Å | 0.64 | 0.50 |
+| UWD | 7H2O | `blind_challenge_354` | 0.57 | 11.37 Å | 11.45 Å | 0.14 | 0.14 |
+| W3S | 7H1T | `blind_challenge_354` | 0.53 | 12.48 Å | 12.55 Å | 0.07 | 0.07 |
+| JOV | 7H1J | `blind_challenge_099` | 0.52 | 6.52 Å | 6.33 Å | 0.69 | 0.62 |
+
+The comparison does **not** support flexible docking as a general
+improvement:
+
+- `blind_challenge_042` is the strongest rigid analogue match (0.26 Å,
+  Jaccard 0.80). Flex docking moves it **9.86 Å** away and the Jaccard
+  collapses to 0.06.
+- Both analogues of `blind_challenge_345` are worse under flex
+  (1.94 → 3.22 Å and 2.84 → 3.63 Å), and the contact overlap falls.
+- `blind_challenge_098` improves marginally in RMSD (4.73 → 4.55 Å) but
+  loses contact overlap (0.64 → 0.50); `blind_challenge_330` is essentially
+  unchanged in RMSD and improves Jaccard; `blind_challenge_099` improves
+  slightly in both.
+- `blind_challenge_362` and `blind_challenge_354` are unchanged.
+
+The only clear conclusion is that the Vinardo score gain from flexible
+docking is **not** a proxy for better agreement with experimental binding
+modes. It can rescue a poor pose in a few cases, but it can also destroy a
+nearly crystal-perfect pose.
 
 ### Flex/rigid hybrid selection
 
@@ -352,18 +389,24 @@ ligands and worsens six focus cases, a conservative selection was built:
 
 - use the flex pose when it passes PoseBusters and improves the Vinardo
   score (or when the rigid pose fails PoseBusters but flex passes);
+- keep the rigid pose for `blind_challenge_042` and `blind_challenge_345`,
+  where the high-Tanimoto experimental analogues show that flex is much
+  worse;
 - otherwise use the rigid hybrid pose.
 
-`selection/flex_hybrid.json` selects **382 flex poses and 18 rigid poses**.
+`selection/flex_hybrid.json` selects **380 flex poses and 20 rigid poses**.
 `submission/flex_hybrid.zip` passes the official validator **400/400** and
-PoseBusters **400/400**. This combines the score gains (median −0.93 kcal/mol
-for the chosen flex poses) with full physical validity.
+PoseBusters **400/400**. The chosen flex poses still change the ligand
+position substantially: median 1.70 Å, with 143/380 shifted >3 Å and
+115/380 >5 Å. The flex hybrid is therefore an **exploratory alternative**;
+the rigid `hybrid.zip` remains the primary submission because there is no
+evidence that the large flex pose changes improve experimental agreement.
 
 ### Interpretation
 
 - Flexible Tyr150/Asp129 docking consistently lowers the Vinardo score
-  (≈0.9 kcal/mol median) and usually leaves the ligand pose close to the
-  rigid pose (median 0.9 Å).
+  (≈0.9 kcal/mol median) but **often changes the ligand pose substantially**:
+  median 2.06 Å, 160/400 shifted >3 Å, 33/400 >10 Å.
 - The dominant mechanism is **Asp129 remodeling**: it moves by ~2.7 Å on
   average and loses ligand contacts in most of the focus subset. The crystal
   ensemble does show Asp129 rotamer diversity (five rotamers, 70% dominant,
@@ -373,13 +416,15 @@ for the chosen flex poses) with full physical validity.
   ligand pose.
 - **Tyr150 remains a stable anchor**; its contacts are preserved or
   increased in most focus ligands even when its side chain moves ~1.2 Å.
-- The largest pose shifts (>2 Å in 39/400, >3 Å in 2/400) identify ligands
-  whose binding mode is sensitive to receptor flexibility. These should be
-  treated as hypotheses, not automatically preferred over rigid poses.
-- The flex/rigid hybrid is the best physical-validity option (400/400
-  PoseBusters) and is a reasonable conservative submission candidate. It
-  does not prove that the flex poses are more accurate: the challenge's
-  actual metrics are BiSyRMSD/lDDT-PLI, which need the withheld references.
+- The high-Tanimoto analogue comparison is the decisive caution: the best
+  rigid match (`blind_challenge_042`, 0.26 Å) is moved 9.86 Å away by flex
+  docking, and both `blind_challenge_345` analogues get worse. The score
+  gain is not a proxy for pose accuracy.
+- The flex/rigid hybrid has full physical validity (400/400 PoseBusters)
+  and is a useful exploratory archive, but it changes 143/380 chosen poses
+  by >3 Å. The rigid `hybrid.zip` remains the primary submission; the flex
+  archive should only be used after external validation or a more
+  conservative, analogue-anchored rule.
 
 ## Caveats
 
@@ -406,7 +451,9 @@ for the chosen flex poses) with full physical validity.
   extensive rigid contacts to both Tyr150 and Asp129.
 - `analysis/flexible_docking/posebusters_flex.csv` and
   `posebusters_flex_hybrid.csv` — PoseBusters results.
-- `selection/flex_hybrid.json` — 382 flex / 18 rigid selection;
+- `analysis/flexible_docking/analog_flex_vs_rigid.csv` — high-Tanimoto
+  analogue comparison (rigid/flex RMSD and contact Jaccard).
+- `selection/flex_hybrid.json` — 380 flex / 20 rigid selection;
   `submission/flex_hybrid.zip` is the validated archive (gitignored).
 - `structure_summary.csv` — 201 structures with resolution, chain pair,
   alignment RMSD, NS2B closure distance, ligands and cluster labels.

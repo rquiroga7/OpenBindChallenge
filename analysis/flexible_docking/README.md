@@ -25,6 +25,8 @@ Outputs in this folder:
   Tyr150 and Asp129 (≥3 ligand atoms within 5 Å of each).
 - `posebusters_flex.csv`, `posebusters_flex_hybrid.csv` — PoseBusters
   results for the flexible and flex/rigid hybrid selections.
+- `analog_flex_vs_rigid.csv` — rigid vs flex scaffold RMSD and contact
+  Jaccard for the nine high-Tanimoto public-ligand/challenge pairs.
 
 The full interpretation is in
 `analysis/conformational_diversity/REPORT.md`.

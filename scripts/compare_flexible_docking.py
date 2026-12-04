@@ -160,10 +160,9 @@ def main() -> int:
         flex_contacts = contact_counts(flex_points, flex_atoms, args.cutoff)
 
         pose_rmsd = None
-        rigid_mol = read_ligand(rigid_pose, smiles[name])
-        flex_mol = read_ligand(flex_pose, smiles[name])
-        if rigid_mol is not None and flex_mol is not None:
-            pose_rmsd = float(rdMolAlign.GetBestRMS(flex_mol, rigid_mol))
+        if rigid_points.shape == flex_points.shape:
+            pose_rmsd = float(np.sqrt(np.mean(
+                np.sum((rigid_points - flex_points) ** 2, axis=1))))
 
         side_rmsd = {}
         side_chi = {}
