@@ -166,7 +166,9 @@ moves the ligand substantially (median 2.06 Å; 160/400 >3 Å) and the gain is
 driven mainly by Asp129 remodeling. The high-Tanimoto analogue comparison
 shows the risk: the best rigid match (`blind_challenge_042`, 0.26 Å to the
 VWJ crystal pose) is moved 9.86 Å away by flex docking, while both
-`blind_challenge_345` analogues get worse. The flex/rigid hybrid
+`blind_challenge_345` analogues get worse. Runs n’ Poses-style SuCOS
+confirms it independently: 80.7 (rigid) vs 0.0 (flex) for `042`, and
+39.4/41.8 (rigid) vs 33.6/30.2 (flex) for the two `345` analogues. The flex/rigid hybrid
 (`selection/flex_hybrid.json`, `submission/flex_hybrid.zip`) passes
 PoseBusters 400/400 and the official validator 400/400, but it is an
 **exploratory alternative**; the rigid `hybrid.zip` remains primary. See

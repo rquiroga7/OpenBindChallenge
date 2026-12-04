@@ -27,6 +27,8 @@ Outputs in this folder:
   results for the flexible and flex/rigid hybrid selections.
 - `analog_flex_vs_rigid.csv` — rigid vs flex scaffold RMSD and contact
   Jaccard for the nine high-Tanimoto public-ligand/challenge pairs.
+- `analog_sucos.csv` — Runs n’ Poses-style SuCOS (protein-frame and
+  shape-aligned) for the same pairs.
 
 The full interpretation is in
 `analysis/conformational_diversity/REPORT.md`.

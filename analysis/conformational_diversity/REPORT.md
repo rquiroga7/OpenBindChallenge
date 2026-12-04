@@ -382,6 +382,41 @@ docking is **not** a proxy for better agreement with experimental binding
 modes. It can rescue a poor pose in a few cases, but it can also destroy a
 nearly crystal-perfect pose.
 
+#### SuCOS comparison
+
+The same nine pairs were scored with SuCOS, using the Runs n’ Poses
+implementation (`similarity_scoring.py`): 0.5 × pharmacophore feature-map
+overlap + 0.5 × (1 − shape protrusion distance). Scores are 0–100.
+`sucos_protein` places both ligands in the 29HN frame without ligand
+alignment, so it measures pose overlap in the binding site; `aligned`
+applies Crippen O3A + shape alignment first and is shown only as a
+chemical/shape-compatibility control.
+
+| Public | Challenge | Tanimoto | Rigid RMSD | Flex RMSD | Rigid SuCOS | Flex SuCOS | Rigid aligned | Flex aligned |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| T6R | `blind_challenge_345` | 0.72 | 2.84 Å | 3.63 Å | **39.4** | 33.6 | 82.8 | 90.7 |
+| US7 | `blind_challenge_330` | 0.69 | 4.45 Å | 4.48 Å | 7.9 | 8.2 | 83.8 | 83.2 |
+| WKY | `blind_challenge_362` | 0.66 | 10.82 Å | 10.80 Å | 0.0 | 0.0 | 78.7 | 78.3 |
+| VWJ | `blind_challenge_042` | 0.65 | 0.26 Å | 9.86 Å | **80.7** | **0.0** | 81.4 | 81.2 |
+| 7HQ | `blind_challenge_345` | 0.61 | 1.94 Å | 3.22 Å | **41.8** | 30.2 | 88.8 | 87.3 |
+| U4C | `blind_challenge_098` | 0.61 | 4.73 Å | 4.55 Å | 29.3 | 26.5 | 49.6 | 49.6 |
+| UWD | `blind_challenge_354` | 0.57 | 11.37 Å | 11.45 Å | 0.0 | 0.0 | 82.7 | 83.2 |
+| W3S | `blind_challenge_354` | 0.53 | 12.48 Å | 12.55 Å | 0.0 | 0.0 | 85.8 | 86.2 |
+| JOV | `blind_challenge_099` | 0.52 | 6.52 Å | 6.33 Å | 44.0 | **52.9** | 56.0 | 58.3 |
+
+SuCOS agrees with the RMSD conclusion:
+
+- `blind_challenge_042` has the best rigid SuCOS (80.7); flex collapses it
+  to **0.0**, even though the shape-aligned control remains ~81. The flex
+  pose has the right molecular shape but is in the wrong place.
+- Both `blind_challenge_345` analogues favour rigid (39.4/41.8 vs 33.6/30.2).
+- `blind_challenge_098` slightly favours rigid in SuCOS (29.3 vs 26.5),
+  despite the small flex RMSD improvement.
+- `blind_challenge_099` is the one case where flex is clearly better in
+  SuCOS (52.9 vs 44.0).
+- `blind_challenge_330` is a near-tie and both scores are very low (<10);
+  `blind_challenge_362` and `blind_challenge_354` are 0.0 for both.
+
 ### Flex/rigid hybrid selection
 
 Because flex improves the score consistently but fails PoseBusters for four
@@ -453,6 +488,8 @@ evidence that the large flex pose changes improve experimental agreement.
   `posebusters_flex_hybrid.csv` — PoseBusters results.
 - `analysis/flexible_docking/analog_flex_vs_rigid.csv` — high-Tanimoto
   analogue comparison (rigid/flex RMSD and contact Jaccard).
+- `analysis/flexible_docking/analog_sucos.csv` — Runs n’ Poses-style SuCOS
+  (protein-frame and shape-aligned) for the same pairs.
 - `selection/flex_hybrid.json` — 380 flex / 20 rigid selection;
   `submission/flex_hybrid.zip` is the validated archive (gitignored).
 - `structure_summary.csv` — 201 structures with resolution, chain pair,
