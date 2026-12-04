@@ -148,6 +148,14 @@ the best poses), and minimization stays in the same basin. The box contains
 100% of every crystal ligand, so the analogue differences are chemical, not
 box/search/scoring failures.
 
+`analysis/conformational_diversity/REPORT.md` compares backbone and
+side-chain conformations across the 201 well-aligned closed holo structures.
+Backbone variation is small (per-residue Cα RMSD median 0.20 Å), and the
+catalytic triad/S1 residues are essentially single-conformer. The main
+side-chain flexibility in the pocket is at Asp129, Tyr150, Asn158, Val154,
+Ser160, Lys54 and Trp50; these are the residues most likely to benefit from
+flexible side-chain docking or multiple receptor conformations.
+
 ## Submissions (not uploaded)
 
 | File | Description |
@@ -176,6 +184,7 @@ setup.sh           clone skill, install PLIP + validation environment
 data/              inputs (CSV, SMILES, 29HN receptor, autobox reference)
 analysis/pdb_holo/ public PDB cross-check (report, ligand contacts, analogues)
 analysis/pose_diagnostics/ crystal-pose score/minimize/redock diagnostics
+analysis/conformational_diversity/ backbone/side-chain/rotamer diversity
 selection/         hybrid.json, consensus.json, global_min.json (ligand -> run)
 scripts/           run_ensemble.sh, build_submission.py, select_poses.py,
                    validate_submission.py, scan_pdb_holo.py
