@@ -79,6 +79,17 @@ The 235 ligand/receptor-state pairs give the same picture: 122/235 top-energy
 | 19–25 | 3 | 3 (100%) | 3 (100%) |
 | >25 | 6 | 3 (50%) | 4 (67%) |
 
+For the realistic drug-like subset the target is essentially met:
+
+| Heavy atoms | n | Top-1 <2 Å |
+|---|---:|---:|
+| ≥15 | 27 | 18 (67%) |
+| ≥19 | 9 | 6 (67%) |
+
+The full-set 54% is driven by small fragments (≤12 heavy atoms, 36/76 of the
+set), where the scoring landscape is flat and a translated pose is often
+preferred. The five previously validated analogues are all ≥13 heavy atoms.
+
 ### The previously validated analogues still redock
 
 The five ligands used in `analysis/pose_diagnostics/REPORT.md` all reproduce
@@ -192,6 +203,8 @@ the relevant one.
 - `analysis/redock_native/metrics/` — per-run model energies and RMSDs.
 - `scripts/redock_public_native.py` — native-frame, altloc-separated redocking.
 - `scripts/build_source_altloc_receptors.py` — altloc-separated source
-  receptors in the 29HN frame (for cross-docking).
+  receptors in the 29HN frame (for cross-docking); 205 states for the 63
+  public source PDBs. The manifest is
+  `analysis/receptor_ensemble/source_altloc_receptors/source_altloc_ensemble.json`.
 - `scripts/evaluate_redock_native.py` — top-1/oracle/ceiling/consensus.
 - `scripts/analyze_redock_selection.py` — blind selection-rule comparison.
