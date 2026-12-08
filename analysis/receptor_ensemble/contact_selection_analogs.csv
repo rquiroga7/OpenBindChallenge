@@ -1,0 +1,10 @@
+public,pdb,challenge,tanimoto,contact_jac_best,contact_sel_receptor,contact_sel_rmsd,contact_sel_sucos,oracle_receptor,oracle_rmsd,oracle_sucos
+T6R,7H1X,blind_challenge_345,0.72,1.0,6KK5,3.07,44.9,5H6V,2.77,39.8
+US7,7H1P,blind_challenge_330,0.69,0.73,7H26,2.46,31.1,7HOO,2.27,33.2
+WKY,7H23,blind_challenge_362,0.66,0.67,7H26,4.69,24.1,7H26,4.69,24.1
+VWJ,7H1I,blind_challenge_042,0.65,0.8,9QSP,4.07,44.0,7ZYS,0.55,68.1
+7HQ,5H4I,blind_challenge_345,0.61,0.75,5H6V,1.88,43.6,5H6V,1.88,43.6
+U4C,7H1N,blind_challenge_098,0.61,0.5,9QSP,5.07,20.4,5H6V,4.57,23.1
+UWD,7H2O,blind_challenge_354,0.57,0.6,7IAS,3.44,27.6,7IAS,3.44,27.6
+W3S,7H1T,blind_challenge_354,0.53,0.56,7HOO,3.22,50.4,9QSP,3.12,49.4
+JOV,7H1J,blind_challenge_099,0.52,0.67,6KK5,5.66,16.4,7IAS,5.5,21.5

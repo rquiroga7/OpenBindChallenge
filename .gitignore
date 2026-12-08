@@ -37,3 +37,10 @@ analysis/baselines/ligands/
 analysis/baselines/vina/
 analysis/baselines/gnina/
 analysis/baselines/vinardock_26_10_dock/
+
+# Receptor-ensemble cross-docking runs (report/CSVs/receptors are tracked)
+runs/crossdock/
+runs/crossdock_source/
+analysis/receptor_ensemble/public/
+analysis/receptor_ensemble/public_supported/
+analysis/receptor_ensemble/challenge/
