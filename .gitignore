@@ -47,3 +47,9 @@ analysis/receptor_ensemble/challenge/
 
 # Altloc cross-docking runs (receptors/reports are tracked)
 runs/crossdock_altloc/
+
+# Native-frame redocking: keep CSVs/metrics/report, regenerate receptors and runs
+analysis/redock_native/receptors/
+analysis/redock_native/runs/
+analysis/receptor_ensemble/source_altloc_receptors/*.pdb
+analysis/receptor_ensemble/source_altloc_receptors/*.pdbt
