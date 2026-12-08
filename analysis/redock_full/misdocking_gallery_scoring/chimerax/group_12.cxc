@@ -1,0 +1,96 @@
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/12/lig_005.pdb
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/12/lig_051.pdb
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/12/lig_053.pdb
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/12/lig_109.pdb
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/12/lig_062.pdb
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/12/lig_091.pdb
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/12/lig_024.pdb
+color #1/A,B gray
+color #1/C green
+color #1/D magenta
+hide #1/A,B
+select zone #1/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #1/C,D
+style #1/C,D stick
+size #1/C,D stickRadius 0.35
+color #2/A,B gray
+color #2/C green
+color #2/D magenta
+hide #2/A,B
+select zone #2/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #2/C,D
+style #2/C,D stick
+size #2/C,D stickRadius 0.35
+color #3/A,B gray
+color #3/C green
+color #3/D magenta
+hide #3/A,B
+select zone #3/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #3/C,D
+style #3/C,D stick
+size #3/C,D stickRadius 0.35
+color #4/A,B gray
+color #4/C green
+color #4/D magenta
+hide #4/A,B
+select zone #4/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #4/C,D
+style #4/C,D stick
+size #4/C,D stickRadius 0.35
+color #5/A,B gray
+color #5/C green
+color #5/D magenta
+hide #5/A,B
+select zone #5/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #5/C,D
+style #5/C,D stick
+size #5/C,D stickRadius 0.35
+color #6/A,B gray
+color #6/C green
+color #6/D magenta
+hide #6/A,B
+select zone #6/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #6/C,D
+style #6/C,D stick
+size #6/C,D stickRadius 0.35
+color #7/A,B gray
+color #7/C green
+color #7/D magenta
+hide #7/A,B
+select zone #7/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #7/C,D
+style #7/C,D stick
+size #7/C,D stickRadius 0.35
+2dlabels create title text "12 heavy atoms | 7 scoring failures | in-frame obrms (A)" color black xpos 0.02 ypos 0.96
+2dlabels create legend text "green = crystal ligand | magenta = big-box vinardock pose | tan = pocket side chains" color black xpos 0.02 ypos 0.92
+2dlabels create lig_005 text "lig_005 5RHH 9.30" color black xpos 0.040 ypos 0.840
+2dlabels create lig_051 text "lig_051 7G9X 8.67" color black xpos 0.270 ypos 0.840
+2dlabels create lig_053 text "lig_053 7G9Z 6.85" color black xpos 0.500 ypos 0.840
+2dlabels create lig_109 text "lig_109 7H2O 4.64" color black xpos 0.730 ypos 0.840
+2dlabels create lig_062 text "lig_062 7H1H 4.58" color black xpos 0.040 ypos 0.460
+2dlabels create lig_091 text "lig_091 7H28 3.74" color black xpos 0.270 ypos 0.460
+2dlabels create lig_024 text "lig_024 5ZMS 2.36" color black xpos 0.500 ypos 0.460
+view
+save /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/sessions/group_12.cxs
+quit

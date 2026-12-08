@@ -1,0 +1,135 @@
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/13-18/lig_207.pdb
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/13-18/lig_102.pdb
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/13-18/lig_230.pdb
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/13-18/lig_011.pdb
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/13-18/lig_058.pdb
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/13-18/lig_061.pdb
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/13-18/lig_108.pdb
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/13-18/lig_104.pdb
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/13-18/lig_105.pdb
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/group_pdbs/13-18/lig_115.pdb
+color #1/A,B gray
+color #1/C green
+color #1/D magenta
+hide #1/A,B
+select zone #1/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #1/C,D
+style #1/C,D stick
+size #1/C,D stickRadius 0.35
+color #2/A,B gray
+color #2/C green
+color #2/D magenta
+hide #2/A,B
+select zone #2/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #2/C,D
+style #2/C,D stick
+size #2/C,D stickRadius 0.35
+color #3/A,B gray
+color #3/C green
+color #3/D magenta
+hide #3/A,B
+select zone #3/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #3/C,D
+style #3/C,D stick
+size #3/C,D stickRadius 0.35
+color #4/A,B gray
+color #4/C green
+color #4/D magenta
+hide #4/A,B
+select zone #4/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #4/C,D
+style #4/C,D stick
+size #4/C,D stickRadius 0.35
+color #5/A,B gray
+color #5/C green
+color #5/D magenta
+hide #5/A,B
+select zone #5/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #5/C,D
+style #5/C,D stick
+size #5/C,D stickRadius 0.35
+color #6/A,B gray
+color #6/C green
+color #6/D magenta
+hide #6/A,B
+select zone #6/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #6/C,D
+style #6/C,D stick
+size #6/C,D stickRadius 0.35
+color #7/A,B gray
+color #7/C green
+color #7/D magenta
+hide #7/A,B
+select zone #7/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #7/C,D
+style #7/C,D stick
+size #7/C,D stickRadius 0.35
+color #8/A,B gray
+color #8/C green
+color #8/D magenta
+hide #8/A,B
+select zone #8/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #8/C,D
+style #8/C,D stick
+size #8/C,D stickRadius 0.35
+color #9/A,B gray
+color #9/C green
+color #9/D magenta
+hide #9/A,B
+select zone #9/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #9/C,D
+style #9/C,D stick
+size #9/C,D stickRadius 0.35
+color #10/A,B gray
+color #10/C green
+color #10/D magenta
+hide #10/A,B
+select zone #10/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+show #10/C,D
+style #10/C,D stick
+size #10/C,D stickRadius 0.35
+2dlabels create title text "13-18 heavy atoms | 10 scoring failures | in-frame obrms (A)" color black xpos 0.02 ypos 0.96
+2dlabels create legend text "green = crystal ligand | magenta = big-box vinardock pose | tan = pocket side chains" color black xpos 0.02 ypos 0.92
+2dlabels create lig_207 text "lig_207 7IB5 12.13" color black xpos 0.040 ypos 0.840
+2dlabels create lig_102 text "lig_102 7H2I 8.73" color black xpos 0.270 ypos 0.840
+2dlabels create lig_230 text "lig_230 7ZVV 8.51" color black xpos 0.500 ypos 0.840
+2dlabels create lig_011 text "lig_011 5RHO 8.19" color black xpos 0.730 ypos 0.840
+2dlabels create lig_058 text "lig_058 7GA4 7.31" color black xpos 0.040 ypos 0.587
+2dlabels create lig_061 text "lig_061 7GA7 6.72" color black xpos 0.270 ypos 0.587
+2dlabels create lig_108 text "lig_108 7H2N 5.26" color black xpos 0.500 ypos 0.587
+2dlabels create lig_104 text "lig_104 7H2K 4.73" color black xpos 0.730 ypos 0.587
+2dlabels create lig_105 text "lig_105 7H2K 4.67" color black xpos 0.040 ypos 0.333
+2dlabels create lig_115 text "lig_115 7HOK 4.57" color black xpos 0.270 ypos 0.333
+view
+save /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/sessions/group_13-18.cxs
+quit
