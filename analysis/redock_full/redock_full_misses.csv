@@ -1,0 +1,117 @@
+pub,pdb,resname,heavy_atoms,score,obrms_inframe,obrms_aligned,centroid_displacement,best_sampled,kind
+lig_130,7HPD,A1B,24,-4.226,9.71,1.32,2.22,2.65,translation
+lig_242,9RGG,A1J,24,-7.754,9.26,1.14,0.86,0.88,translation
+lig_128,7HPB,A1B,25,-2.528,8.96,0.74,2.14,3.35,translation
+lig_211,7M1V,YO1,42,-4.68,8.43,2.77,0.61,4.89,conformation + placement
+lig_227,7ZLD,IY3,42,-8.166,8.43,5.0,1.87,5.04,conformation + placement
+lig_226,7ZLC,IXU,32,-7.372,7.9,2.63,1.54,1.81,conformation + placement
+lig_123,7HP5,A1B,44,-4.625,7.73,0.9,1.15,2.11,translation
+lig_164,7I9Z,A1B,26,-5.679,7.68,0.86,0.92,0.92,translation
+lig_152,7I9N,A1B,26,-7.344,7.61,1.99,1.68,1.73,translation
+lig_175,7IAA,A1B,30,-6.008,6.62,3.11,0.75,4.49,conformation + placement
+lig_061,7GA7,ZW5,16,-3.622,6.58,0.83,1.89,1.45,translation
+lig_058,7GA4,ZVK,15,-2.589,6.57,0.63,1.57,2.66,translation
+lig_102,7H2I,T1J,18,-4.78,6.33,1.54,0.86,1.54,translation
+lig_115,7HOK,O2J,15,-3.497,6.21,1.3,1.49,2.46,translation
+lig_106,7H2L,TT3,14,-4.685,6.01,0.68,0.67,0.77,translation
+lig_230,7ZVV,4CF,13,-4.308,5.82,0.89,1.07,1.9,translation
+lig_127,7HPA,A1B,27,-6.87,5.78,2.51,0.78,2.12,conformation + placement
+lig_207,7IB5,A1C,14,-3.197,5.4,0.71,0.83,2.08,translation
+lig_233,8AQK,4J5,10,-4.529,5.35,1.01,1.03,1.65,translation
+lig_163,7I9Y,A1B,35,-6.197,5.33,3.41,1.19,3.6,conformation + placement
+lig_228,7ZMI,IXJ,40,-7.343,5.31,3.44,0.71,2.33,conformation + placement
+lig_108,7H2N,A1A,14,-4.594,5.25,0.42,1.01,0.63,translation
+lig_079,7H1W,A1A,13,-3.87,5.25,0.43,0.46,1.71,translation
+lig_092,7H29,Z2F,13,-3.612,5.14,0.59,1.18,1.43,translation
+lig_104,7H2K,A1A,14,-3.991,5.13,0.62,0.41,1.44,translation
+lig_141,7I1Q,A1B,36,-4.491,4.91,1.57,2.19,2.36,translation
+lig_105,7H2K,A1A,14,-4.037,4.9,1.47,1.44,1.67,translation
+lig_046,7G9S,ZUW,14,-2.594,4.87,0.0,0.58,2.08,translation
+lig_090,7H27,A1A,10,-3.741,4.77,0.42,0.81,1.66,translation
+lig_074,7H1R,A1A,11,-4.337,4.72,0.45,0.72,0.88,translation
+lig_023,5ZMS,DLY,9,-4.214,4.7,1.33,0.18,2.29,translation
+lig_109,7H2O,UWD,12,-4.824,4.59,0.35,1.44,1.67,translation
+lig_062,7H1H,NZ1,12,-4.315,4.58,0.07,0.31,0.82,translation
+lig_098,7H2F,A1A,11,-4.549,4.55,1.13,0.37,1.7,translation
+lig_091,7H28,A1A,12,-4.461,4.54,0.02,0.4,2.67,translation
+lig_181,7IAG,A1B,27,-6.917,4.47,2.58,0.98,2.49,conformation + placement
+lig_019,5RHW,GV1,14,-5.034,4.47,0.51,1.94,1.02,translation
+lig_080,7H1X,T6R,11,-3.717,4.46,0.3,0.44,0.91,translation
+lig_011,5RHO,UQV,14,-4.406,4.44,1.03,1.69,1.48,translation
+lig_029,6JPW,C0F,19,-4.477,4.35,1.3,1.98,3.01,translation
+lig_026,5ZOB,00S,11,-2.65,4.28,0.37,0.71,1.67,translation
+lig_111,7H2Q,A1A,11,-4.535,4.27,0.0,0.79,0.52,translation
+lig_232,8AQA,LDO,9,-3.339,4.21,1.17,0.95,2.84,translation
+lig_137,7I1M,A1B,14,-5.297,4.2,0.0,0.21,1.87,translation
+lig_103,7H2J,K07,15,-3.715,4.2,1.12,1.28,2.21,translation
+lig_012,5RHP,7ZC,15,-3.481,3.96,0.98,2.16,1.1,translation
+lig_191,7IAQ,A1C,13,-4.599,3.91,0.47,1.21,2.51,translation
+lig_084,7H21,A1A,9,-3.724,3.9,0.54,0.34,2.2,translation
+lig_215,8AQA,V8N,11,-2.646,3.68,0.68,2.34,2.51,translation
+lig_075,7H1S,A1A,16,-5.275,3.67,0.43,1.02,0.72,translation
+lig_016,5RHT,LV4,15,-3.95,3.67,1.11,1.66,1.33,translation
+lig_005,5RHH,UQJ,12,-2.612,3.66,1.06,1.37,3.04,translation
+lig_235,8RS7,A1H,39,-7.666,3.53,3.21,1.17,1.57,conformation + placement
+lig_056,7GA2,YEK,14,-3.956,3.52,1.21,0.46,1.49,translation
+lig_025,5ZMS,2UE,14,-4.452,3.5,1.23,2.96,2.85,translation
+lig_083,7H20,A1A,9,-3.275,3.49,0.21,1.02,0.47,translation
+lig_126,7HP9,A1B,24,-5.276,3.43,2.02,2.0,0.88,conformation + placement
+lig_093,7H2A,Z2Z,14,-3.872,3.4,0.98,0.99,1.42,translation
+lig_010,5RHM,UQS,14,-3.293,3.37,0.7,1.57,1.34,translation
+lig_139,7I1O,A1B,24,-4.7,3.33,0.0,0.44,1.56,translation
+lig_210,7IB7,A1C,11,-3.346,3.27,0.54,0.87,1.76,translation
+lig_146,7I20,A1B,44,-7.603,3.25,1.82,0.34,0.59,translation
+lig_035,7A3O,FUC,10,-1.608,3.24,0.0,1.67,2.21,translation
+lig_082,7H1Z,A1A,7,-3.029,3.24,0.59,0.21,1.43,translation
+lig_172,7IA7,A1B,23,-8.622,3.16,1.46,0.65,0.36,translation
+lig_003,5KVF,PCA,8,-2.188,3.12,0.43,2.04,2.1,translation
+lig_066,7H1L,A1A,16,-4.013,3.1,0.81,1.09,1.95,translation
+lig_034,7A3O,NAG,14,-2.08,3.0,0.33,1.54,1.95,translation
+lig_045,7G9R,LL0,14,-2.77,2.96,1.03,1.38,2.39,translation
+lig_014,5RHR,UQY,10,-3.424,2.93,0.24,0.26,2.91,translation
+lig_027,6ADX,ADP,27,-7.893,2.92,1.69,1.81,1.45,translation
+lig_051,7G9X,ZV5,12,-3.107,2.9,0.0,1.41,0.79,translation
+lig_147,7I22,A1B,24,-7.049,2.82,0.64,0.4,2.99,translation
+lig_154,7I9P,A1B,23,-7.04,2.78,2.18,0.77,1.12,conformation + placement
+lig_060,7GA6,YFR,15,-5.406,2.75,0.0,0.45,0.33,translation
+lig_238,9QS2,A1I,16,-4.219,2.73,1.0,1.89,1.42,translation
+lig_243,9RM6,A1J,22,-7.432,2.73,1.52,0.64,1.73,translation
+lig_209,7IB7,A1C,11,-3.846,2.72,0.32,0.69,0.8,translation
+lig_028,6ADY,ADP,27,-8.01,2.71,1.85,1.53,1.07,translation
+lig_184,7IAJ,A1B,22,-7.363,2.7,1.51,0.76,1.07,translation
+lig_007,5RHJ,T6J,14,-3.476,2.69,0.47,0.65,2.69,translation
+lig_077,7H1U,A1A,10,-4.216,2.65,0.0,1.25,2.16,translation
+lig_117,7HOO,A1B,23,-5.868,2.6,2.07,1.18,2.6,conformation + placement
+lig_094,7H2B,A1A,30,-3.813,2.6,0.18,0.76,2.6,translation
+lig_159,7I9U,A1B,28,-8.046,2.6,2.52,0.47,2.61,conformation + placement
+lig_037,7DOC,HHC,22,-5.391,2.57,1.34,1.25,2.57,translation
+lig_133,7HPG,A1B,23,-6.457,2.56,1.82,1.44,1.83,translation
+lig_087,7H24,A1A,10,-4.384,2.54,0.98,0.41,1.18,translation
+lig_162,7I9X,A1B,22,-7.233,2.53,1.55,0.29,2.53,translation
+lig_114,7HOJ,A1B,8,-3.71,2.49,0.0,0.72,0.6,translation
+lig_240,9RGA,A1J,17,-3.573,2.46,1.54,0.8,2.24,translation
+lig_186,7IAL,A1B,35,-7.871,2.43,1.69,1.1,2.43,translation
+lig_122,7HP3,A1B,44,-6.499,2.43,1.9,0.6,0.66,translation
+lig_048,7G9U,ZV2,17,-3.322,2.41,1.5,1.87,1.72,translation
+lig_149,7I9K,A1B,30,-7.295,2.4,1.81,0.65,2.5,translation
+lig_006,5RHI,K2M,16,-3.861,2.4,0.15,1.28,0.87,translation
+lig_032,6L50,E60,7,-4.137,2.39,0.0,1.15,0.55,translation
+lig_112,7H2R,GWA,16,-4.524,2.38,0.71,1.52,1.73,translation
+lig_022,5ZMQ,PAC,9,-1.738,2.38,0.51,2.0,2.16,translation
+lig_053,7G9Z,ZVB,12,-3.311,2.31,0.41,1.44,0.97,translation
+lig_030,6JPW,C0F,19,-4.729,2.29,1.25,1.1,2.29,translation
+lig_050,7G9W,8C2,15,-4.752,2.27,0.91,1.76,1.88,translation
+lig_036,7A3T,BMA,11,-0.01,2.24,0.38,1.6,2.0,translation
+lig_015,5RHS,NZ4,18,-4.508,2.23,1.48,0.59,1.84,translation
+lig_101,7H2I,T1J,18,-5.278,2.14,0.99,1.37,1.87,translation
+lig_125,7HP8,A1B,42,-5.512,2.14,1.11,0.81,2.14,translation
+lig_024,5ZMS,DAR,12,-6.21,2.13,1.09,1.54,2.23,translation
+lig_223,7VXY,DAR,11,-2.236,2.12,1.57,0.83,1.92,translation
+lig_206,7IB4,A1C,13,-3.363,2.1,0.5,0.65,2.1,translation
+lig_017,5RHU,UR7,13,-4.432,2.08,1.2,0.31,1.26,translation
+lig_118,7HOS,A1B,40,-4.733,2.08,1.46,1.15,0.92,translation
+lig_216,7PFQ,DNE,8,-2.273,2.08,0.67,1.69,1.59,translation
+lig_129,7HPC,A1B,22,-6.132,2.07,1.84,0.71,2.07,translation
+lig_213,7ZWK,DPN,11,-3.433,2.05,0.91,1.62,2.05,translation
+lig_200,7IAY,A1E,10,-3.18,2.03,0.47,0.68,2.13,translation
+lig_138,7I1N,A1B,34,-4.476,2.02,0.36,1.39,2.02,translation

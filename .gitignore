@@ -53,3 +53,8 @@ analysis/redock_native/receptors/
 analysis/redock_native/runs/
 analysis/receptor_ensemble/source_altloc_receptors/*.pdb
 analysis/receptor_ensemble/source_altloc_receptors/*.pdbt
+
+# Full public-ligand redock and minimization run directories (CSVs/reports tracked)
+analysis/redock_full/runs/
+analysis/redock_full/bigbox/
+analysis/minimize_full/*/
