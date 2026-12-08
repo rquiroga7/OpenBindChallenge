@@ -31,9 +31,11 @@ all:
   the ligand slide);
 - docking: `--exhaustiveness dock`, `--conformations 20`, seed 42, one
   ligand per run, `--calc_lig_rmsd`;
-- RMSD: heavy-atom, atom-name-matched, **no superposition** (in-frame).
-  Vinardock's `REMARK 990` value is identical to the independent calculation
-  for every pose checked.
+- RMSD: Open Babel **`obrms` default** — symmetry-corrected, **no
+  alignment** (the `-m` flag is the aligned variant). Cross-checked against
+  the atom-name-matched calculation and vinardock's `REMARK 990`; the
+  `obrms` and name-based values agree for all but a few symmetry/connectivity
+  edge cases.
 
 Run with:
 
@@ -61,23 +63,24 @@ Run with:
 
 | Selection | Median | <2 Å | <1.5 Å |
 |---|---:|---:|---:|
-| **Top-1 (global best energy)** | **1.83 Å** | **41/76 (54%)** | 32/76 |
-| Best altloc state (oracle over A/B/C/D) | 1.83 Å | 41/76 | 32/76 |
-| Blind consensus (largest pose cluster) | 1.70 Å | 41/76 | 33/76 |
-| **Best sampled pose (sampling ceiling)** | **1.31 Å** | **67/76 (88%)** | 53/76 |
-| **Top-1 ligand-aligned (`obrms`-style)** | **0.78 Å** | **73/76 (96%)** | 69/76 |
+| **Top-1, `obrms` default (symmetry-corrected, no alignment)** | **1.58 Å** | **44/76 (58%)** | 36/76 |
+| Top-1, atom-name in-frame (cross-check) | 1.83 Å | 41/76 (54%) | 32/76 |
+| Best altloc state (oracle over A/B/C/D, name-based) | 1.83 Å | 41/76 | 32/76 |
+| Blind consensus (largest pose cluster, name-based) | 1.70 Å | 41/76 | 33/76 |
+| **Best sampled pose (sampling ceiling, name-based)** | **1.31 Å** | **67/76 (88%)** | 53/76 |
+| **Top-1 `obrms -m` (symmetry-corrected + aligned)** | **0.76 Å** | **71/76 (93%)** | 69/76 |
 
 The 235 ligand/receptor-state pairs give the same picture: 122/235 top-energy
 <2 Å and 204/235 best-sampled <2 Å.
 
 ### By ligand size
 
-| Heavy atoms | n | Top-1 <2 Å | Best sampled <2 Å |
+| Heavy atoms | n | `obrms` top-1 <2 Å | `obrms -m` <2 Å |
 |---|---:|---:|---:|
-| ≤12 | 36 | 18 (50%) | 31 (86%) |
-| 13–18 | 31 | 17 (55%) | 29 (94%) |
+| ≤12 | 36 | 18 (50%) | 36 (100%) |
+| 13–18 | 31 | 20 (65%) | 31 (100%) |
 | 19–25 | 3 | 3 (100%) | 3 (100%) |
-| >25 | 6 | 3 (50%) | 4 (67%) |
+| >25 | 6 | 3 (50%) | 1 (17%) |
 
 For the realistic drug-like subset the target is essentially met:
 
@@ -86,22 +89,23 @@ For the realistic drug-like subset the target is essentially met:
 | ≥15 | 27 | 18 (67%) |
 | ≥19 | 9 | 6 (67%) |
 
-The full-set 54% is driven by small fragments (≤12 heavy atoms, 36/76 of the
-set), where the scoring landscape is flat and a translated pose is often
-preferred. The five previously validated analogues are all ≥13 heavy atoms.
+The full-set rate is 58% by `obrms` default (54% by atom-name matching); it is
+driven down by small fragments (≤12 heavy atoms, 36/76 of the set), where the
+scoring landscape is flat and a translated pose is often preferred. The five
+previously validated analogues are all ≥13 heavy atoms.
 
 ### The previously validated analogues still redock
 
 The five ligands used in `analysis/pose_diagnostics/REPORT.md` all reproduce
 their crystal poses in this independent native-frame benchmark:
 
-| Ligand | Public | Source | In-frame RMSD |
-|---|---|---|---:|
-| U4C | pub_010 | 7H1N | 0.20 Å |
-| W3S | pub_017 | 7H1T | 0.14 Å |
-| US7 | pub_013 | 7H1P | 1.00 Å |
-| WKY | pub_027 | 7H23 | 1.20 Å |
-| JOV | pub_007 | 7H1J | 1.68 Å |
+| Ligand | Public | Source | `obrms` default | `obrms -m` |
+|---|---|---|---:|---:|
+| U4C | pub_010 | 7H1N | 0.19 Å | 0.00 Å |
+| W3S | pub_017 | 7H1T | 0.14 Å | 0.00 Å |
+| US7 | pub_013 | 7H1P | 1.00 Å | 0.82 Å |
+| WKY | pub_027 | 7H23 | 1.20 Å | 0.59 Å |
+| JOV | pub_007 | 7H1J | 1.48 Å | 1.43 Å |
 
 The lower overall rate is therefore not a regression of the validated
 protocol; it comes from the wider 76-ligand set, especially small fragments
@@ -163,27 +167,33 @@ crystallographic mode from the translated lower-energy mode.
 
 ## The `obrms` question
 
-`obrms` superimposes the two ligands before computing RMSD (and applies
-symmetry matching). That is the **96% <2 Å** row above: the docked poses have
-the right internal conformation. It does **not** measure whether the ligand is
-in the correct pocket, so a pose translated 5 Å within the groove still scores
-<1 Å after superposition.
+`obrms` has two modes:
 
-The challenge metric is **BiSyRMSD** (OpenStructure `SCRMSDScorer`), which
-superposes the binding site and then computes the ligand RMSD. For redocking
-into the same protein that is effectively the in-frame value, not the
-ligand-aligned value. The in-frame number (54% top-1, 88% sampled) is therefore
-the relevant one.
+- **default (no flag)** — graph-isomorphism symmetry matching, **no
+  alignment**: the RMSD is measured in the receptor frame. This is the
+  in-frame/BiSyRMSD-like metric and gives **44/76 (58%) <2 Å**.
+- **`-m` / `--minimize`** — the same symmetry matching **plus a rigid-body
+  superposition** of the test molecule onto the reference. This gives
+  **71/76 (93%) <2 Å**, but a pose translated 5 Å within the groove can still
+  score <1 Å because the translation is removed by the fit.
+
+The earlier text in this report conflated the two; the correction is that the
+default `obrms` mode is the correct pose metric. The challenge metric is
+**BiSyRMSD** (OpenStructure `SCRMSDScorer`), which superposes the binding site
+and then computes the ligand RMSD; for redocking into the same protein that is
+effectively the default `obrms` value, not the `-m` value. The relevant
+numbers are therefore 58% top-1 and 88% at the sampling ceiling.
 
 ## Conclusion
 
 1. **Receptor alignment is correct.** Native-frame redocking, fresh-transform
    checks and ligand–receptor distances all agree; the 29HN reconstruction is
    not the source of the high RMSDs.
-2. **The metric matters.** `obrms`-style aligned RMSD is 96% <2 Å; in-frame
-   BiSyRMSD-like RMSD is 54% top-1 and 88% at the sampling ceiling.
+2. **The metric matters.** `obrms` default (no alignment) is 58% <2 Å;
+   `obrms -m` (aligned) is 93%. The no-alignment value is the pose metric.
 3. **The validated protocol is intact.** U4C, W3S, US7, WKY and JOV redock at
-   0.14–1.68 Å; the previously reported analogue results are reproduced.
+   0.14–1.48 Å by `obrms` default; the previously reported analogue results
+   are reproduced.
 4. **The remaining gap is scoring/selection, not search.** The crystal pose is
    sampled for 88% of ligands, but 2vinardo prefers a translated pose for 35
    of them. More seeds and all tested blind features make it worse.
@@ -191,7 +201,7 @@ the relevant one.
    binding mode. The legitimate route under the "vinardock-only" constraint is
    the closest public analogue's crystal pose (box centre and pose selection),
    which is exactly the high-Tanimoto analogue case. For compounds without a
-   close analogue, the ensemble/consensus ceiling remains ~54% top-1.
+   close analogue, the ensemble/consensus ceiling remains ~58% top-1.
 
 ## Files
 
