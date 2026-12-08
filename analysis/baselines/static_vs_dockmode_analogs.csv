@@ -1,0 +1,10 @@
+public,pdb,challenge,tanimoto,static_rmsd,dockmode_rmsd,static_sucos,dockmode_sucos
+T6R,7H1X,blind_challenge_345,0.72,2.84,2.85,39.4,39.4
+US7,7H1P,blind_challenge_330,0.69,4.45,4.47,7.9,7.7
+WKY,7H23,blind_challenge_362,0.66,10.82,10.82,0.0,0.0
+VWJ,7H1I,blind_challenge_042,0.65,0.26,0.27,80.7,80.4
+7HQ,5H4I,blind_challenge_345,0.61,1.94,1.96,41.8,41.5
+U4C,7H1N,blind_challenge_098,0.61,4.73,4.73,29.3,29.2
+UWD,7H2O,blind_challenge_354,0.57,11.37,10.3,0.0,0.1
+W3S,7H1T,blind_challenge_354,0.53,12.48,11.29,0.0,0.0
+JOV,7H1J,blind_challenge_099,0.52,6.52,5.67,44.0,37.6

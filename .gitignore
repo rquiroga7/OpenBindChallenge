@@ -31,3 +31,9 @@ analysis/pose_diagnostics/*_score/
 analysis/pose_diagnostics/*_min/
 analysis/pose_diagnostics/*_dock_s*/
 analysis/pose_diagnostics/*.log
+
+# Baseline docking run data (reports/summary CSVs at this level are tracked)
+analysis/baselines/ligands/
+analysis/baselines/vina/
+analysis/baselines/gnina/
+analysis/baselines/vinardock_26_10_dock/
