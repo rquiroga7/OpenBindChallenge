@@ -24,11 +24,18 @@ OUT = ROOT / "analysis/redock_full/misdocking_gallery_scoring"
 CHIMERAX = Path.home() / ".local/bin/chimerax"
 
 CANDIDATES = {
-    "12": ["lig_109", "lig_062", "lig_091", "lig_005", "lig_051"],
-    "13-18": ["lig_061", "lig_108", "lig_025", "lig_102", "lig_230", "lig_207"],
-    "19-25": ["lig_242", "lig_029", "lig_126", "lig_139", "lig_037", "lig_133"],
-    ">=25": ["lig_211", "lig_227", "lig_123", "lig_152", "lig_127", "lig_163",
-             "lig_228"],
+    # all seven scoring failures at exactly 12 heavy atoms
+    "12": ["lig_109", "lig_062", "lig_091", "lig_005", "lig_051", "lig_053",
+           "lig_024"],
+    "13-18": ["lig_061", "lig_058", "lig_102", "lig_115", "lig_106", "lig_230",
+              "lig_207", "lig_108", "lig_079", "lig_092", "lig_104", "lig_105",
+              "lig_019", "lig_011"],
+    "19-25": ["lig_242", "lig_029", "lig_126", "lig_139", "lig_172", "lig_147",
+              "lig_154", "lig_184", "lig_117", "lig_037", "lig_133", "lig_030",
+              "lig_129"],
+    ">=25": ["lig_227", "lig_211", "lig_123", "lig_152", "lig_127", "lig_163",
+             "lig_228", "lig_235", "lig_146", "lig_027", "lig_028", "lig_186",
+             "lig_122", "lig_149", "lig_125", "lig_118"],
 }
 
 
@@ -115,7 +122,7 @@ def main() -> int:
     selected = []
     for bin_name in CANDIDATES:
         subset = sorted([r for r in screened if r["bin"] == bin_name],
-                        key=lambda r: -r["big_box_obrms"])[:4]
+                        key=lambda r: -r["big_box_obrms"])[:10]
         selected.extend(subset)
         print(f"{bin_name}: selected {len(subset)}")
 
@@ -163,6 +170,9 @@ def main() -> int:
         "crystal pose ends above the docked pose, and the large-box pose is still",
         ">2 A from the crystal (`obrms` default, no alignment). Correct big-box",
         "docks are excluded.",
+        "",
+        "Up to ten examples are shown per heavy-atom bin. The 12-heavy bin",
+        "contains all seven scoring failures at that exact size.",
         "",
         "Open with `chimerax sessions/<case>.cxs` or `chimerax chimerax/<case>.cxc`.",
         "Green = crystal ligand, magenta = big-box vinardock pose, tan = pocket",

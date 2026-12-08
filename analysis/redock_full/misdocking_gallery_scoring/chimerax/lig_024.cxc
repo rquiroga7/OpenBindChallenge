@@ -1,0 +1,21 @@
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/pdbs/lig_024_complex.pdb
+set bgColor white
+lighting full
+color #1/A,B gray
+color #1/C green
+color #1/D magenta
+style #1/A,B stick
+style #1/C,D stick
+size #1/C,D stickRadius 0.32
+select zone #1/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+2dlabels create rmsd text "scoring failure | big box obrms 2.36 A | obrms -m 1.26 A | tight box 2.13 A" color black xpos 0.02 ypos 0.94
+2dlabels create case text "lig_024 / 5ZMS / DAR / 12 heavy atoms" color black xpos 0.02 ypos 0.90
+2dlabels create diag text "minimized crystal pose is +1.54 kcal/mol above the docked pose" color black xpos 0.02 ypos 0.86
+2dlabels create legend text "green = crystal ligand | magenta = big-box vinardock pose | tan = pocket side chains" color black xpos 0.02 ypos 0.82
+view #1/C
+zoom 1.5
+save /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery_scoring/sessions/lig_024.cxs
+quit
