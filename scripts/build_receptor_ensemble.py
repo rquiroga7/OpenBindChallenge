@@ -54,6 +54,17 @@ def parse_pdb(path: Path):
     return atoms, ca
 
 
+def reference_fields(path: Path):
+    fields = {}
+    for line in path.read_text(errors="replace").splitlines():
+        if not line.startswith("ATOM  "):
+            continue
+        key = (line[21], int(line[22:26]), line[26], line[17:20].strip(),
+               line[12:16].strip())
+        fields[key] = {"name_field": line[12:16], "element": line[76:78]}
+    return fields
+
+
 def kabsch(mobile, reference):
     mc = mobile.mean(0)
     rc = reference.mean(0)
@@ -115,6 +126,7 @@ def main() -> int:
     (args.out / "receptors").mkdir(exist_ok=True)
 
     ref_atoms, ref_ca = parse_pdb(REF)
+    ref_fields = reference_fields(REF)
     diversity = list(csv.DictReader(
         (ROOT / "analysis/conformational_diversity/structure_summary.csv").open()))
     entries = []
@@ -218,14 +230,15 @@ def main() -> int:
                 mobile_key = (mobile_chain, resseq, icode, resname)
                 if mobile_key not in entry["atoms"]:
                     continue
-                for name, xyz in sorted(entry["atoms"][mobile_key].items()):
-                    if name.startswith("H"):
+                for name, ref_xyz in ref_atoms[ref_key].items():
+                    if name.startswith("H") or name not in entry["atoms"][mobile_key]:
                         continue
-                    element = name[0] if name[0].isalpha() else "C"
+                    xyz = entry["atoms"][mobile_key][name]
+                    field = ref_fields[(ref_chain, resseq, icode, resname, name)]
                     lines.append(
-                        f"ATOM  {len(lines)+1:5d} {name:<4s} {resname:>3s} "
+                        f"ATOM  {len(lines)+1:5d} {field['name_field']} {resname:>3s} "
                         f"{chain}{resseq:4d}    {xyz[0]:8.3f}{xyz[1]:8.3f}{xyz[2]:8.3f}"
-                        f"  1.00  0.00          {element:>2s}")
+                        f"  1.00  0.00          {field['element']}")
             lines.append("TER")
         lines.append("END")
         out_pdb = args.out / "receptors" / f"{pdb}.pdb"

@@ -19,6 +19,7 @@ def write_receptor(pdb: str, out_dir: Path):
     if not path.is_file():
         raise FileNotFoundError(path)
     ref_atoms, ref_ca = ens.parse_pdb(ens.REF)
+    ref_fields = ens.reference_fields(ens.REF)
     atoms, ca = ens.parse_pdb(path)
     selected = ens.best_pair(ref_ca, ca)
     if selected is None:
@@ -37,14 +38,15 @@ def write_receptor(pdb: str, out_dir: Path):
             mobile_key = (mobile_chain, resseq, icode, resname)
             if mobile_key not in transformed:
                 continue
-            for name, xyz in sorted(transformed[mobile_key].items()):
-                if name.startswith("H"):
+            for name, ref_xyz in ref_atoms[ref_key].items():
+                if name.startswith("H") or name not in transformed[mobile_key]:
                     continue
-                element = name[0] if name[0].isalpha() else "C"
+                xyz = transformed[mobile_key][name]
+                field = ref_fields[(ref_chain, resseq, icode, resname, name)]
                 lines.append(
-                    f"ATOM  {len(lines)+1:5d} {name:<4s} {resname:>3s} "
+                    f"ATOM  {len(lines)+1:5d} {field['name_field']} {resname:>3s} "
                     f"{chain}{resseq:4d}    {xyz[0]:8.3f}{xyz[1]:8.3f}{xyz[2]:8.3f}"
-                    f"  1.00  0.00          {element:>2s}")
+                    f"  1.00  0.00          {field['element']}")
         lines.append("TER")
     lines.append("END")
     out_dir.mkdir(parents=True, exist_ok=True)

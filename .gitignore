@@ -44,3 +44,6 @@ runs/crossdock_source/
 analysis/receptor_ensemble/public/
 analysis/receptor_ensemble/public_supported/
 analysis/receptor_ensemble/challenge/
+
+# Altloc cross-docking runs (receptors/reports are tracked)
+runs/crossdock_altloc/

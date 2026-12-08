@@ -1,0 +1,134 @@
+[
+  {
+    "pdb": "29HN",
+    "letter": "A",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/29HN_A.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/29HN_A.pdbt"
+  },
+  {
+    "pdb": "29HN",
+    "letter": "B",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/29HN_B.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/29HN_B.pdbt"
+  },
+  {
+    "pdb": "5H6V",
+    "letter": " ",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/5H6V_A.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/5H6V_A.pdbt"
+  },
+  {
+    "pdb": "6KK5",
+    "letter": " ",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/6KK5_A.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/6KK5_A.pdbt"
+  },
+  {
+    "pdb": "7H26",
+    "letter": "A",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7H26_A.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7H26_A.pdbt"
+  },
+  {
+    "pdb": "7H26",
+    "letter": "B",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7H26_B.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7H26_B.pdbt"
+  },
+  {
+    "pdb": "7H26",
+    "letter": "C",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7H26_C.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7H26_C.pdbt"
+  },
+  {
+    "pdb": "7H26",
+    "letter": "D",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7H26_D.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7H26_D.pdbt"
+  },
+  {
+    "pdb": "7H2R",
+    "letter": "A",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7H2R_A.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7H2R_A.pdbt"
+  },
+  {
+    "pdb": "7H2R",
+    "letter": "B",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7H2R_B.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7H2R_B.pdbt"
+  },
+  {
+    "pdb": "7H2R",
+    "letter": "C",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7H2R_C.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7H2R_C.pdbt"
+  },
+  {
+    "pdb": "7H2R",
+    "letter": "D",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7H2R_D.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7H2R_D.pdbt"
+  },
+  {
+    "pdb": "7HOO",
+    "letter": "A",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7HOO_A.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7HOO_A.pdbt"
+  },
+  {
+    "pdb": "7HOO",
+    "letter": "B",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7HOO_B.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7HOO_B.pdbt"
+  },
+  {
+    "pdb": "7HOO",
+    "letter": "C",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7HOO_C.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7HOO_C.pdbt"
+  },
+  {
+    "pdb": "7HOO",
+    "letter": "D",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7HOO_D.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7HOO_D.pdbt"
+  },
+  {
+    "pdb": "7IAS",
+    "letter": "A",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7IAS_A.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7IAS_A.pdbt"
+  },
+  {
+    "pdb": "7IAS",
+    "letter": "B",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7IAS_B.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7IAS_B.pdbt"
+  },
+  {
+    "pdb": "7ZYS",
+    "letter": "A",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7ZYS_A.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7ZYS_A.pdbt"
+  },
+  {
+    "pdb": "7ZYS",
+    "letter": "B",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7ZYS_B.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/7ZYS_B.pdbt"
+  },
+  {
+    "pdb": "9QSP",
+    "letter": "A",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/9QSP_A.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/9QSP_A.pdbt"
+  },
+  {
+    "pdb": "9QSP",
+    "letter": "B",
+    "pdb_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/9QSP_B.pdb",
+    "pdbt_path": "/home/rquiroga/github/OpenBindChallenge/analysis/receptor_ensemble/altloc_receptors/9QSP_B.pdbt"
+  }
+]

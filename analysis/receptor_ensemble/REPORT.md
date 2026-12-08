@@ -1,5 +1,29 @@
 # Receptor-ensemble cross-docking vs single-receptor docking
 
+## Important correction
+
+The first version of this analysis produced implausibly high RMSDs because of a
+receptor-preparation bug:
+
+- The receptor PDB writer sorted atoms alphabetically and used non-standard
+  atom-name alignment. Open Babel therefore assigned different PDBT atom types
+  and charges (e.g. `Ns` instead of `Nf`), and the resulting receptor grids
+  were not equivalent to the production receptor.
+- The writer also kept only altloc A, discarding the B/C/D pocket states.
+
+After fixing the writer to preserve the 29HN atom-name/element fields and
+building altloc-separated receptors, the same self-docking test gives:
+
+| Receptor | `blind_challenge_042` RMSD to VWJ |
+|---|---:|
+| 29HN altloc A | 4.30 Å |
+| **29HN altloc B** | **0.27 Å** |
+| production receptor (both altlocs) | 0.27 Å |
+
+The corrected results are in `public_crossdock_metrics_altloc.csv` and
+`challenge_analog_metrics_altloc.csv`. The older files without `_altloc` are
+pre-correction and should not be used.
+
 ## Ensemble construction
 
 We clustered the 201 well-aligned Zika holo structures on the side-chain atoms
@@ -7,9 +31,7 @@ of the flexible pocket residues:
 
 - B:TRP50, B:LYS54, B:ASP129, B:TYR150, B:VAL154, B:ASN158, B:SER160.
 
-Each structure was superposed on `29HN` and mapped to the 29HN chain/residue
-numbering.  Hierarchical clustering (average linkage) on the pocket-side-chain
-distance matrix gave the main states:
+The main pocket states and medoids were:
 
 | Cluster | Size | Medoid |
 |---|---:|---|
@@ -22,130 +44,118 @@ distance matrix gave the main states:
 | 7 | 1 | 7H26 |
 | 8 | 1 | 5H6V |
 
-The medoids plus clean `29HN` were prepared as receptor PDB/PDBT files and
-used for cross-docking with `vinardock-26-10-4 --exhaustiveness dock`.
+We then built **one receptor per altloc letter** (A/B/C/D where present) for
+29HN and each medoid, giving **22 receptor states**. All receptor PDBTs were
+generated from PDBs with the standard 29HN atom-name/element fields.
 
 ## Inputs
 
-- **Public ligands**: 155 active-site ligands from 142 PDB entries.  The new
-  binary asserts on boron atom types, so the 79 boron-containing ligands
+- **Public ligands**: 155 active-site ligands from 142 PDB entries. The new
+  binary asserts on boron atom types, so 79 boron-containing ligands
   (A1B/A1J/JQI) were excluded, leaving **76** dockable public ligands.
-- **Challenge analogues**: the 7 unique compounds used by the 9 high-Tanimoto
-  pairs (`042`, `098`, `099`, `330`, `345`, `354`, `362`).
-- **Poses**: each ligand docked on `29HN_clean` and the 8 medoids, one
-  `--exhaustiveness dock` run each, seed 42.
+- **Challenge analogues**: the 7 unique compounds in the 9 high-Tanimoto pairs
+  (`042`, `098`, `099`, `330`, `345`, `354`, `362`).
+- Each ligand was docked on all 22 altloc receptors with
+  `vinardock-26-10-4 --exhaustiveness dock`, seed 42.
 
 ## Public-ligand cross-docking (76 ligands)
 
-Direct atom-name RMSD to the experimental crystal pose (the same prepared
-molecule, so no superposition and no symmetry ambiguity):
+Direct atom-name RMSD to the experimental crystal pose:
 
 | Selection | Median RMSD | <2 Å | <1.5 Å |
 |---|---:|---:|---:|
-| Single `29HN_clean` | 5.49 Å | 13/76 | 10/76 |
-| Ensemble, lowest docking energy | 6.79 Å | 6/76 | 5/76 |
-| Ensemble, largest pose cluster | 7.06 Å | 9/76 | 8/76 |
-| Ensemble oracle (best receptor per ligand) | 3.59 Å | 22/76 | 19/76 |
+| Single `29HN_A` | 5.49 Å | 13/76 | 10/76 |
+| Single `29HN_B` | 6.65 Å | 10/76 | 8/76 |
+| Best docking energy | 8.83 Å | 13/76 | 8/76 |
+| Largest pose cluster | 4.62 Å | 16/76 | 12/76 |
+| **Ensemble oracle** | **2.22 Å** | **37/76** | **29/76** |
 
-**The ensemble contains better receptors, but both selection rules are worse
-than the single receptor.**  The oracle is the upper bound if the correct
-receptor could be chosen without the crystal pose.
+The corrected ensemble is a real improvement: the oracle is much better than
+any single receptor, and consensus selection improves to 16/76. Energy-only
+selection remains poor.
 
 ## The 9 high-Tanimoto analogue pairs
 
 Frame-consistent scaffold RMSD to the experimental analogue:
 
-| Public | Challenge | Tan | Single | Best energy | Consensus | Oracle | SuCOS-selected |
+| Public | Challenge | Tan | Single A | Single B | Best energy | Oracle | SuCOS-selected |
 |---|---|---|---:|---:|---:|---:|---:|
-| T6R | `blind_challenge_345` | 0.72 | 2.85 Å | 4.07 Å | 2.77 Å | 2.77 Å (5H6V) | 4.07 Å (7HOO) |
-| US7 | `blind_challenge_330` | 0.69 | 4.47 Å | 4.59 Å | 2.46 Å | 2.27 Å (7HOO) | 2.27 Å |
-| WKY | `blind_challenge_362` | 0.66 | 10.81 Å | 11.36 Å | 11.36 Å | 4.69 Å (7H26) | 4.69 Å |
-| VWJ | `blind_challenge_042` | 0.65 | 4.30 Å | 4.07 Å | 9.04 Å | 0.55 Å (7ZYS) | **0.55 Å** |
-| 7HQ | `blind_challenge_345` | 0.61 | 1.95 Å | 3.16 Å | 1.88 Å | 1.88 Å (5H6V) | **1.88 Å** |
-| U4C | `blind_challenge_098` | 0.61 | 4.73 Å | 10.70 Å | 10.70 Å | 4.57 Å (5H6V) | 4.70 Å |
-| UWD | `blind_challenge_354` | 0.57 | 11.35 Å | 11.63 Å | 3.58 Å | 3.44 Å (7IAS) | 3.58 Å |
-| W3S | `blind_challenge_354` | 0.53 | 12.46 Å | 12.74 Å | 3.22 Å | 3.12 Å (9QSP) | 3.22 Å |
-| JOV | `blind_challenge_099` | 0.52 | 6.57 Å | 5.66 Å | 5.70 Å | 5.50 Å (7IAS) | 5.50 Å |
+| T6R | `blind_challenge_345` | 0.72 | 2.85 | 2.85 | 4.08 | 2.63 (7H2R_A) | 3.68 (7ZYS_A) |
+| US7 | `blind_challenge_330` | 0.69 | 4.47 | 4.47 | 8.30 | 4.47 (29HN_A) | 7.40 (6KK5_A) |
+| WKY | `blind_challenge_362` | 0.66 | 10.81 | 11.24 | 13.44 | 4.24 (9QSP_B) | 4.73 (7H26_A) |
+| VWJ | `blind_challenge_042` | 0.65 | 4.30 | **0.27** | 15.70 | **0.27 (29HN_B)** | **0.27 (29HN_B)** |
+| 7HQ | `blind_challenge_345` | 0.61 | 1.95 | 1.96 | 3.19 | 1.90 (5H6V_A) | 2.29 (7H2R_A) |
+| U4C | `blind_challenge_098` | 0.61 | 4.73 | 10.32 | 4.65 | 4.64 (7ZYS_A) | 4.77 (9QSP_B) |
+| UWD | `blind_challenge_354` | 0.57 | 11.35 | 11.55 | 11.64 | **0.66 (7HOO_A)** | **0.66 (7HOO_A)** |
+| W3S | `blind_challenge_354` | 0.53 | 12.46 | 12.67 | 12.75 | 2.81 (7HOO_A) | 3.13 (9QSP_B) |
+| JOV | `blind_challenge_099` | 0.52 | 6.57 | 5.67 | 2.81 | 2.81 (7H2R_C) | 2.81 (7H2R_C) |
 
 Success rates (<2 Å):
 
 | Method | <2 Å |
 |---|---:|
-| Single `29HN_clean` | 1/9 |
-| Ensemble lowest energy | 0/9 |
-| Ensemble consensus | 1/9 |
-| Ensemble oracle | 2/9 |
+| Single `29HN_A` | 1/9 |
+| Single `29HN_B` | 2/9 |
+| Ensemble best energy | 0/9 |
+| Ensemble oracle | 3/9 |
 | SuCOS to closest public analogue | 2/9 |
+
+Key corrected cases:
+
+- **`042`** is fixed by altloc B: 0.27 Å and SuCOS 0.80. The old production
+  receptor with both altlocs also gives 0.27 Å; clean altloc A gives 4.30 Å.
+- **`354/UWD`** is recovered by 7HOO_A at **0.66 Å**, a dramatic improvement
+  over the 11.35 Å single-receptor pose.
+- **`354/W3S`** improves to 2.81 Å (oracle) / 3.13 Å (SuCOS selection).
+- **`099/JOV`** improves to 2.81 Å with 7H2R.
+- **`362/WKY`** improves from 10.8 Å to 4.24 Å with 9QSP_B.
+- **`345`** improves to 1.90–2.63 Å; **`330`** and **`098`** remain around
+  4.5–4.7 Å and are not rescued by the current receptor states.
 
 ## What this means
 
-1. **Protein flexibility is not the main bottleneck.**  The ensemble does
-   contain the right pocket for many ligands, but the global backbone and
-   most side chains are highly conserved.  The gains come from a few pocket
-   side-chain states, not from a large conformational transition.
+1. **The high RMSDs were mostly a receptor-preparation bug, not biology.**
+   The atom-name/element formatting produced wrong PDBT atom types/charges;
+   altloc A-only receptors also discarded the correct pocket state.
+2. **Altloc/pocket states matter.** 29HN altloc B is the correct state for
+   `042`; the difference from altloc A is 4.0 Å.
+3. **The corrected ensemble is useful.** The oracle for public cross-docking
+   is 37/76 <2 Å (vs 13/76 for single A), and the oracle for the 9 analogues
+   is 3/9.
+4. **Selection is still the bottleneck.** Best-energy is the worst rule;
+   consensus improves the public set but not all analogues; SuCOS-to-analogue
+   picks `042` and `354/UWD` but misses `7HQ/345` and `330`.
+5. **Public analogue coverage is limited.** Only 10/400 challenge compounds
+   have max Tanimoto ≥0.5 to the current 47 public components (24/400 ≥0.4;
+   median 0.23), so template/SuCOS selection can only help a small fraction
+   until the public ligand set is expanded.
 
-2. **Lowest-energy selection is wrong.**  In the public cross-docking it is
-   worse than the single receptor (6/76 vs 13/76 <2 Å).  For `042` it picks
-   a 4.07 Å pose while the correct 7ZYS pose (0.55 Å) has a slightly worse
-   score.  The proposed "dock on several receptors and take the most negative
-   energy" rule should be abandoned.
+## Next steps
 
-3. **Consensus/contact selection is also insufficient.**  The largest pose
-   cluster is 9/76 on the public set.  Contact-fingerprint selection picks
-   the oracle for several analogues but misses `042`.
-
-4. **SuCOS to the closest public analogue is the best selection signal
-   tested.**  It picks the correct 7ZYS pose for `042` (0.55 Å, SuCOS 68.1)
-   and the 5H6V pose for `7HQ/345` (1.88 Å).  It is near-oracle for `330`,
-   `362`, `098`, `354` and `099`.  It fails for `T6R/345`, where the
-   higher-SuCOS 7HOO pose (4.07 Å) beats the lower-SuCOS 5H6V pose (2.77 Å).
-
-5. **Public analogue coverage is the limiting factor.**  Against the current
-   47 public chemical components, only **10/400** challenge compounds have
-   maximum Tanimoto ≥0.5, 24/400 ≥0.4, and the median maximum is 0.23.
-   SuCOS/template selection can only help a small fraction of the challenge
-   set unless the public ligand set is expanded.
-
-6. **Source-receptor docking is not enough.**  Docking each challenge
-   compound on the receptor of its closest public analogue gave 0/9 <2 Å;
-   the ligand differs too much from the public template for the receptor
-   alone to recover the pose.
-
-## Suggested next steps
-
-1. **Expand the public PDB ligand set.**  Extract all non-water, non-ion
-   ligands from all 267 Zika NS2B–NS3 entries (not just the 155 active-site
-   6–45-heavy-atom subset).  The top entry used ~264 unique ligands; our 47
-   components are too narrow for broad series/template selection.
+1. **Use the corrected altloc ensemble for all 400 challenge compounds** and
+   select with a combination of consensus support + SuCOS-to-analogue where
+   available; fall back to the static 20-seed pose otherwise.
 2. **Build a selection model from the 76 public cross-docking results.**
-   Features available without the crystal pose: docking score, cluster
-   support, contact fingerprint, SuCOS to the closest public analogue,
-   pocket-side-chain similarity, PoseBusters, ligand size/rotors.  Validate
-   leave-one-out.  The oracle gap (22/76 vs 13/76) is the target.
-3. **Apply the ensemble to all 400** and select with the learned rule; fall
-   back to the static 20-seed pose for compounds with no close public
-   analogue.  Build and validate a candidate submission.
-4. **Treat altloc states as separate receptors.**  The old production
-   receptor (both altloc copies) gave `042` 0.27 Å, while clean 29HN altloc A
-   gave 4.30 Å.  Altloc B of TRP50 (or another pocket state) may be the
-   correct state; build 29HN altloc A and B as separate receptors rather than
-   duplicating atoms in one file.
-5. **Boron handling.**  The new binary cannot parse B atom types.  For public
-   cross-docking, either use the old static vinardock or exclude those
-   ligands; the challenge compounds themselves do not contain boron.
+   Features: score, cluster support, SuCOS to the closest public analogue,
+   contacts, receptor pocket state, PoseBusters, ligand size/rotors. Validate
+   leave-one-out; target the oracle gap (13 → 37/76).
+3. **Expand the public PDB ligand set** to all non-water/non-ion ligands from
+   all 267 Zika entries, to raise analogue coverage above 10/400.
+4. **Keep altloc A/B/C/D separate**; never merge them into one receptor with
+   duplicate atoms.
+5. **Boron handling**: use the old static binary or exclude boron ligands from
+   the public benchmark; challenge compounds do not contain boron.
 
 ## Files
 
-- `analysis/receptor_ensemble/clusters.csv` — pocket-side-chain clustering.
-- `analysis/receptor_ensemble/ensemble.json` / `receptors/` — medoid
-  receptor PDB/PDBT files.
-- `analysis/receptor_ensemble/public_ligand_map_supported.csv` — 76
-  dockable public ligands.
-- `analysis/receptor_ensemble/public_crossdock_metrics.csv` — single,
-  best-energy, consensus and oracle per public ligand.
-- `analysis/receptor_ensemble/challenge_analog_metrics.csv` — the 9 pairs
-  with single, best-energy, consensus, oracle and source-receptor values.
-- `analysis/receptor_ensemble/sucos_selection_analogs.csv` — SuCOS-based
-  selection for the 9 pairs.
-- `analysis/receptor_ensemble/contact_selection_analogs.csv` — contact-based
-  selection for the 9 pairs.
+- `analysis/receptor_ensemble/altloc_receptors/altloc_ensemble.json` — the
+  22 receptor states.
+- `analysis/receptor_ensemble/public_crossdock_metrics_altloc.csv` — corrected
+  public cross-docking metrics.
+- `analysis/receptor_ensemble/challenge_analog_metrics_altloc.csv` — corrected
+  9-pair metrics.
+- `analysis/receptor_ensemble/public_ligand_map_supported.csv` — 76 dockable
+  public ligands.
+- `scripts/build_receptor_ensemble.py`, `build_altloc_receptors.py`,
+  `run_crossdock_altloc.py`, `evaluate_altloc_ensemble.py` — reproducible
+  pipeline.
