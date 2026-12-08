@@ -1,0 +1,21 @@
+open /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery/pdbs/lig_211_complex.pdb
+set bgColor white
+lighting full
+color #1/A,B gray
+color #1/C green
+color #1/D magenta
+style #1/A,B stick
+style #1/C,D stick
+size #1/C,D stickRadius 0.32
+select zone #1/C 5
+show sel & sidechain
+style sel & sidechain stick
+color sel & sidechain tan
+2dlabels create rmsd text "big box obrms 10.95 A | obrms -m 2.69 A | tight box 8.43 A" color black xpos 0.02 ypos 0.94
+2dlabels create case text "lig_211 / 7M1V / YO1" color black xpos 0.02 ypos 0.90
+2dlabels create diag text "scoring failure (gap +1.18 kcal/mol)" color black xpos 0.02 ypos 0.86
+2dlabels create legend text "green = crystal ligand | magenta = big-box vinardock pose | tan = pocket side chains" color black xpos 0.02 ypos 0.82
+view #1/C
+zoom 1.5
+save /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/misdocking_gallery/sessions/lig_211.cxs
+quit

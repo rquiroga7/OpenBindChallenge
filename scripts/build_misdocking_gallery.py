@@ -173,6 +173,7 @@ def chimerax_script(case, name, rmsd, aligned, note, session_dir):
         "view #1/C",
         "zoom 1.5",
         f"save {session_dir / (case + '.cxs')}",
+        "quit",
     ]
     return "\n".join(lines) + "\n"
 
@@ -225,9 +226,13 @@ def main() -> int:
         script = chimerax_script(case, pdb, rmsd, aligned, note, sessions)
         (scripts / f"{case}.cxc").write_text(script)
         if not args.no_sessions and CHIMERAX.is_file():
-            result = subprocess.run([str(CHIMERAX), "--nogui", "--script",
-                                     str(scripts / f"{case}.cxc")],
-                                    capture_output=True, text=True)
+            try:
+                result = subprocess.run([str(CHIMERAX), "--nogui", "--exit", "--script",
+                                         str(scripts / f"{case}.cxc")],
+                                        capture_output=True, text=True, timeout=180)
+            except subprocess.TimeoutExpired:
+                print(f"  chimerax timeout for {case}")
+                result = None
             if result.returncode != 0:
                 print(f"  chimerax failed for {case}: {result.stderr[-200:]}")
         # provenance
