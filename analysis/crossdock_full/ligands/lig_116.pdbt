@@ -1,0 +1,33 @@
+REMARK  Name = /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/runs/lig_116_7HOM_A_pad1.2/crystal.pdb
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C4_2  and  C3_13
+REMARK    2  A    between atoms: C9_8  and  C2_11
+REMARK    3  A    between atoms: N_14  and  C_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  A1B B 202      -7.554   6.408 -16.581  0.00  0.00    +0.000 Np
+ATOM      2  C2  A1B B 202      -8.611   6.108 -15.758  0.00  0.00    +0.000 A0
+ATOM      3  C1  A1B B 202      -9.586   5.473 -16.476  0.00  0.00    +0.000 A0
+ATOM      4  C3  A1B B 202      -7.888   5.965 -17.772  0.00  0.00    +0.000 A0
+ATOM      5  N   A1B B 202      -9.121   5.394 -17.761  0.00  0.00    +0.000 Nu
+ATOM      6  C   A1B B 202      -9.863   4.831 -18.888  0.00  0.00    +0.000 C3
+ENDROOT
+BRANCH   4   7
+ATOM      7  C4  A1B B 202      -7.020   6.072 -18.982  0.00  0.00    +0.000 C1
+ATOM      8  C5  A1B B 202      -6.970   7.511 -19.512  0.00  0.00    +0.000 C2
+ATOM      9  C6  A1B B 202      -6.012   7.651 -20.697  0.00  0.00    +0.000 C2
+ATOM     10  C7  A1B B 202      -4.637   7.090 -20.346  0.00  0.00    +0.000 C2
+ATOM     11  C8  A1B B 202      -5.598   5.603 -18.649  0.00  0.00    +0.000 C2
+ATOM     12  N2  A1B B 202      -4.735   5.698 -19.837  0.00  0.00    +0.000 Ni
+ATOM     13  H   A1B B 202      -3.801   5.371 -19.592  0.00  0.00    +0.000 HD
+ATOM     14  H   A1B B 202      -5.147   5.123 -20.572  0.00  0.00    +0.000 HD
+ENDBRANCH   4   7
+BRANCH   2  16
+ATOM     15  F2  A1B B 202      -8.495   7.783 -14.123  0.00  0.00    +0.000 F 
+ATOM     16  C9  A1B B 202      -8.600   6.484 -14.307  0.00  0.00    +0.000 C1
+ATOM     17  F   A1B B 202      -7.584   5.968 -13.657  0.00  0.00    +0.000 F 
+ATOM     18  F1  A1B B 202      -9.690   6.086 -13.687  0.00  0.00    +0.000 F 
+ENDBRANCH   2  16
+TORSDOF 2

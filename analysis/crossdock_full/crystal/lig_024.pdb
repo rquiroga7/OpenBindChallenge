@@ -1,0 +1,13 @@
+HETATM    1 N    DAR F   4      12.082  15.000  14.952  1.00  0.00           N
+HETATM    2 CA   DAR F   4      11.043  15.838  15.564  1.00  0.00           C
+HETATM    3 CB   DAR F   4      11.620  16.695  16.709  1.00  0.00           C
+HETATM    4 CG   DAR F   4      12.049  15.839  17.903  1.00  0.00           C
+HETATM    5 CD   DAR F   4      13.523  15.465  17.801  1.00  0.00           C
+HETATM    6 NE   DAR F   4      14.157  15.733  19.097  1.00  0.00           N
+HETATM    7 CZ   DAR F   4      15.312  16.386  19.225  1.00  0.00           C
+HETATM    8 NH1  DAR F   4      15.835  16.603  20.437  1.00  0.00           N
+HETATM    9 NH2  DAR F   4      15.948  16.815  18.131  1.00  0.00           N
+HETATM   10 C    DAR F   4       9.948  14.882  16.066  1.00  0.00           C
+HETATM   11 O    DAR F   4       9.792  13.827  15.416  1.00  0.00           O
+HETATM   12 OXT  DAR F   4       9.272  15.222  17.061  1.00  0.00           O
+END

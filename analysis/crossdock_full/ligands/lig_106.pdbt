@@ -1,0 +1,33 @@
+REMARK  Name = /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/runs/lig_106_7H2L_A_pad1.2/crystal.pdb
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C4_1  and  O1_14
+REMARK    2  A    between atoms: N_6  and  C_7
+REMARK    3  A    between atoms: N_6  and  C1_9
+REMARK    4  A    between atoms: C2_10  and  C3_11
+REMARK    5  A    between atoms: C3_11  and  O1_14
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C4  TT3 B 203      -7.378   5.407 -18.572  0.00  0.00    +0.000 A0
+ATOM      2  C5  TT3 B 203      -8.298   4.894 -19.469  0.00  0.00    +0.000 A0
+ATOM      3  C6  TT3 B 203      -9.590   4.622 -19.049  0.00  0.00    +0.000 A0
+ATOM      4  C7  TT3 B 203      -9.952   4.814 -17.735  0.00  0.00    +0.000 A0
+ATOM      5  C8  TT3 B 203      -9.005   5.274 -16.869  0.00  0.00    +0.000 A0
+ATOM      6  C9  TT3 B 203      -7.725   5.613 -17.247  0.00  0.00    +0.000 A0
+ATOM      7  F   TT3 B 203      -9.315   5.315 -15.545  0.00  0.00    +0.000 F 
+ENDROOT
+BRANCH   1   8
+ATOM      8  O1  TT3 B 203      -6.084   5.692 -18.949  0.00  0.00    +0.000 Op
+BRANCH   8   9
+ATOM      9  C3  TT3 B 203      -5.742   5.777 -20.340  0.00  0.00    +0.000 C2
+BRANCH   9  14
+ATOM     10  N   TT3 B 203      -3.811   5.310 -21.796  0.00  0.00    +0.000 Nu
+ATOM     11  C   TT3 B 203      -4.547   5.086 -23.043  0.00  0.00    +0.000 C3
+ATOM     12  O   TT3 B 203      -3.761   4.664 -19.650  0.00  0.00    +0.000 Of
+ATOM     13  C1  TT3 B 203      -2.423   5.719 -21.955  0.00  0.00    +0.000 C3
+ATOM     14  C2  TT3 B 203      -4.359   5.194 -20.573  0.00  0.00    +0.000 A1
+ENDBRANCH   9  14
+ENDBRANCH   8   9
+ENDBRANCH   1   8
+TORSDOF 3

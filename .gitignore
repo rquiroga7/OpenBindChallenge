@@ -58,3 +58,6 @@ analysis/receptor_ensemble/source_altloc_receptors/*.pdbt
 analysis/redock_full/runs/
 analysis/redock_full/bigbox/
 analysis/minimize_full/*/
+
+# Full ensemble cross-docking runs (ligands/mapping/scripts tracked)
+analysis/crossdock_full/runs/

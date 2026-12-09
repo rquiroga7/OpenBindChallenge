@@ -1,0 +1,20 @@
+REMARK  Name = /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/runs/lig_076_7H1T_A_pad1.2/crystal.pdb
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  W3S B 202      -5.789   5.773 -18.660  0.00  0.00    +0.000 Nq
+ATOM      2  N3  W3S B 202      -7.995   5.468 -18.507  0.00  0.00    +0.000 Nu
+ATOM      3  C4  W3S B 202     -10.160   5.110 -17.637  0.00  0.00    +0.000 A0
+ATOM      4  C5  W3S B 202      -9.347   5.264 -18.707  0.00  0.00    +0.000 A0
+ATOM      5  N   W3S B 202      -7.033   5.616 -20.685  0.00  0.00    +0.000 Nd
+ATOM      6  C   W3S B 202      -6.910   5.636 -19.356  0.00  0.00    +0.000 A0
+ATOM      7  C1  W3S B 202      -7.434   5.519 -17.231  0.00  0.00    +0.000 A0
+ATOM      8  N2  W3S B 202      -6.123   5.702 -17.304  0.00  0.00    +0.000 Nq
+ATOM      9  C3  W3S B 202      -9.626   5.151 -16.326  0.00  0.00    +0.000 A0
+ATOM     10  C2  W3S B 202      -8.292   5.346 -16.117  0.00  0.00    +0.000 A0
+ATOM     11  H   W3S B 202      -6.240   5.739 -21.255  0.00  0.00    +0.000 HD
+ATOM     12  H   W3S B 202      -7.917   5.478 -21.096  0.00  0.00    +0.000 HD
+ENDROOT
+TORSDOF 0

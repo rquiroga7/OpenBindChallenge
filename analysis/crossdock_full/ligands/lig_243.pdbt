@@ -1,0 +1,40 @@
+REMARK  Name = /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/runs/lig_243_9RM6_A_pad1.2/crystal.pdb
+REMARK  2 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C10_15
+REMARK    2  A    between atoms: N1_5  and  C2_6
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C1  A1J B 301      -8.218   5.466 -14.166  0.00  0.00    +0.000 A1
+ATOM      2  O1  A1J B 301      -7.362   6.192 -13.669  0.00  0.00    +0.000 Of
+ATOM      3  N1  A1J B 301      -9.042   4.752 -13.394  0.00  0.00    +0.000 Nf
+ATOM      4  H   A1J B 301      -9.684   4.160 -13.848  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   1   7
+ATOM      5  N3  A1J B 301      -6.061   5.732 -18.367  0.00  0.00    +0.000 Nb
+ATOM      6  C12 A1J B 301      -9.606   4.968 -17.737  0.00  0.00    +0.000 A0
+ATOM      7  C10 A1J B 301      -8.348   5.318 -15.669  0.00  0.00    +0.000 A0
+ATOM      8  C11 A1J B 301      -9.543   5.018 -16.333  0.00  0.00    +0.000 A0
+ATOM      9 CL1  A1J B 301     -11.152   4.582 -18.451  0.00  0.00    +0.000 Cl
+ATOM     10  C13 A1J B 301      -8.488   5.184 -18.520  0.00  0.00    +0.000 A0
+ATOM     11  C14 A1J B 301      -7.291   5.483 -17.881  0.00  0.00    +0.000 A0
+ATOM     12  N4  A1J B 301      -5.149   5.943 -17.384  0.00  0.00    +0.000 Nq
+ATOM     13  C15 A1J B 301      -5.825   5.850 -16.239  0.00  0.00    +0.000 A0
+ATOM     14  C16 A1J B 301      -7.189   5.549 -16.472  0.00  0.00    +0.000 A0
+ATOM     15  H   A1J B 301      -5.847   5.758 -19.328  0.00  0.00    +0.000 HD
+ENDBRANCH   1   7
+BRANCH   3  16
+ATOM     16  C2  A1J B 301      -9.071   4.775 -11.948  0.00  0.00    +0.000 A0
+ATOM     17  C3  A1J B 301      -8.883   5.949 -11.217  0.00  0.00    +0.000 A0
+ATOM     18  C4  A1J B 301      -8.894   5.944  -9.837  0.00  0.00    +0.000 A0
+ATOM     19  C5  A1J B 301      -9.030   4.746  -9.165  0.00  0.00    +0.000 A0
+ATOM     20  C6  A1J B 301      -9.200   3.563  -9.874  0.00  0.00    +0.000 A0
+ATOM     21  C7  A1J B 301      -9.240   3.571 -11.267  0.00  0.00    +0.000 A0
+ATOM     22  C8  A1J B 301      -9.433   2.409  -8.949  0.00  0.00    +0.000 C2
+ATOM     23  N2  A1J B 301      -9.101   2.982  -7.613  0.00  0.00    +0.000 Ni
+ATOM     24  C9  A1J B 301      -9.039   4.486  -7.686  0.00  0.00    +0.000 C2
+ATOM     25  H   A1J B 301      -8.196   2.623  -7.309  0.00  0.00    +0.000 HD
+ATOM     26  H   A1J B 301      -9.827   2.713  -6.948  0.00  0.00    +0.000 HD
+ENDBRANCH   3  16
+TORSDOF 2

@@ -1,0 +1,28 @@
+REMARK  Name = /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/runs/lig_063_7H1I_A_pad1.2/crystal.pdb
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C2_10
+REMARK    2  A    between atoms: C1_9  and  C2_10
+REMARK    3  A    between atoms: C2_10  and  C3_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  VWJ B 203      -4.833   5.464 -19.795  0.00  0.00    +0.000 Ne
+ATOM      2  N3  VWJ B 203      -6.098   5.257 -17.810  0.00  0.00    +0.000 Nb
+ATOM      3  C4  VWJ B 203      -6.010   5.287 -19.130  0.00  0.00    +0.000 A0
+ATOM      4  C5  VWJ B 203      -8.136   4.856 -18.744  0.00  0.00    +0.000 A0
+ATOM      5  C6  VWJ B 203      -9.482   4.518 -18.774  0.00  0.00    +0.000 C2
+ATOM      6  C7  VWJ B 203     -10.126   4.302 -17.561  0.00  0.00    +0.000 A0
+ATOM      7  C8  VWJ B 203      -9.446   4.444 -16.359  0.00  0.00    +0.000 A0
+ATOM      8  C10 VWJ B 203      -7.440   4.986 -17.545  0.00  0.00    +0.000 A0
+ATOM      9  N2  VWJ B 203      -7.194   5.067 -19.750  0.00  0.00    +0.000 Np
+ATOM     10  C9  VWJ B 203      -8.104   4.790 -16.334  0.00  0.00    +0.000 A0
+ATOM     11  H   VWJ B 203      -4.857   5.518 -20.778  0.00  0.00    +0.000 HD
+ATOM     12  H   VWJ B 203      -5.374   5.396 -17.157  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   1  14
+ATOM     13  C1  VWJ B 203      -2.576   4.542 -19.680  0.00  0.00    +0.000 C3
+ATOM     14  C2  VWJ B 203      -3.533   5.579 -19.127  0.00  0.00    +0.000 C1
+ATOM     15  C3  VWJ B 203      -3.001   6.984 -19.306  0.00  0.00    +0.000 C3
+ENDBRANCH   1  14
+TORSDOF 1

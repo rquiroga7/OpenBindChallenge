@@ -1,0 +1,33 @@
+REMARK  Name = /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/runs/lig_095_7H2C_A_pad1.2/crystal.pdb
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C5_4  and  C6_5
+REMARK    2  A    between atoms: C5_4  and  N2_14
+REMARK    3  A    between atoms: C1_8  and  S1_9
+REMARK    4  A    between atoms: S1_9  and  C2_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  J4Q B 203      -4.611   8.193 -18.394  0.00  0.00    +0.000 Np
+ATOM      2  C4  J4Q B 203      -6.741   8.022 -19.076  0.00  0.00    +0.000 A0
+ATOM      3  C2  J4Q B 203      -5.022   6.954 -18.203  0.00  0.00    +0.000 A0
+ATOM      4  C3  J4Q B 203      -5.684   8.854 -18.944  0.00  0.00    +0.000 A0
+ATOM      5  N2  J4Q B 203      -6.327   6.802 -18.595  0.00  0.00    +0.000 Nu
+ENDROOT
+BRANCH   3   7
+ATOM      6  C1  J4Q B 203      -3.431   4.760 -18.992  0.00  0.00    +0.000 C3
+ATOM      7  S1  J4Q B 203      -3.883   5.728 -17.601  0.00  0.00    +0.000 S3
+ATOM      8  O1  J4Q B 203      -4.597   4.900 -16.670  0.00  0.00    +0.000 Oi
+ATOM      9  O2  J4Q B 203      -2.720   6.427 -17.134  0.00  0.00    +0.000 Oi
+ENDBRANCH   3   7
+BRANCH   5  10
+ATOM     10  C5  J4Q B 203      -6.921   5.516 -18.943  0.00  0.00    +0.000 C2
+BRANCH  10  12
+ATOM     11  N3  J4Q B 203      -8.387   5.232 -16.924  0.00  0.00    +0.000 Np
+ATOM     12  C6  J4Q B 203      -8.258   5.314 -18.301  0.00  0.00    +0.000 A0
+ATOM     13  C7  J4Q B 203      -9.399   5.114 -18.997  0.00  0.00    +0.000 A0
+ATOM     14  C8  J4Q B 203      -9.618   4.948 -16.622  0.00  0.00    +0.000 A0
+ATOM     15  S2  J4Q B 203     -10.690   4.797 -17.945  0.00  0.00    +0.000 S2
+ENDBRANCH  10  12
+ENDBRANCH   5  10
+TORSDOF 3

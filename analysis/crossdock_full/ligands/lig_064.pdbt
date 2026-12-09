@@ -1,0 +1,36 @@
+REMARK  Name = /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/runs/lig_064_7H1J_A_pad1.2/crystal.pdb
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C01_3  and  C02_4
+REMARK    2  A    between atoms: C02_4  and  C03_5
+REMARK    3  A    between atoms: C02_4  and  C04_6
+REMARK    4  A    between atoms: C02_4  and  N06_8
+REMARK    5  A    between atoms: C07_9  and  C09_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N06 JOV B 202      -5.797   4.984 -19.787  0.00  0.00    +0.000 Nf
+ATOM      2  C07 JOV B 202      -5.782   5.080 -18.443  0.00  0.00    +0.000 A1
+ATOM      3  O08 JOV B 202      -4.789   5.464 -17.831  0.00  0.00    +0.000 Of
+ATOM      4  H   JOV B 202      -6.629   4.667 -20.208  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   2   7
+ATOM      5  C10 JOV B 202      -7.007   4.704 -16.320  0.00  0.00    +0.000 A0
+ATOM      6  C13 JOV B 202      -9.285   3.893 -17.626  0.00  0.00    +0.000 A0
+ATOM      7  C09 JOV B 202      -7.031   4.694 -17.711  0.00  0.00    +0.000 A0
+ATOM      8  C11 JOV B 202      -8.119   4.308 -15.595  0.00  0.00    +0.000 A0
+ATOM      9  C12 JOV B 202      -9.267   3.893 -16.248  0.00  0.00    +0.000 A0
+ATOM     10  C14 JOV B 202      -8.188   4.285 -18.369  0.00  0.00    +0.000 A0
+ATOM     11 CL15 JOV B 202     -10.748   3.437 -18.457  0.00  0.00    +0.000 Cl
+ENDBRANCH   2   7
+BRANCH   1  13
+ATOM     12  C01 JOV B 202      -4.477   6.836 -20.719  0.00  0.00    +0.000 C3
+ATOM     13  C02 JOV B 202      -4.664   5.316 -20.684  0.00  0.00    +0.000 C1
+ATOM     14  C03 JOV B 202      -3.377   4.663 -20.195  0.00  0.00    +0.000 C3
+BRANCH  13  15
+ATOM     15  C04 JOV B 202      -4.891   4.717 -22.063  0.00  0.00    +0.000 C2
+ATOM     16  O05 JOV B 202      -5.768   5.473 -22.881  0.00  0.00    +0.000 Ob
+ATOM     17  H   JOV B 202      -5.386   6.350 -23.040  0.00  0.00    +0.000 HD
+ENDBRANCH  13  15
+ENDBRANCH   1  13
+TORSDOF 3

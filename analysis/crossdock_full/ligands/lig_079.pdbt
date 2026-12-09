@@ -1,0 +1,32 @@
+REMARK  Name = /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/runs/lig_079_7H1W_A_pad1.2/crystal.pdb
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N1_1  and  C1_9
+REMARK    2  A    between atoms: C2_8  and  C1_9
+REMARK    3  A    between atoms: C1_9  and  C_10
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  A1A B 202      -5.565   5.785 -17.539  0.00  0.00    +0.000 Ni
+ATOM      2  C4  A1A B 202      -7.151   6.021 -15.660  0.00  0.00    +0.000 C2
+ATOM      3  C5  A1A B 202      -8.161   5.574 -16.676  0.00  0.00    +0.000 A0
+ATOM      4  C6  A1A B 202     -10.139   4.835 -17.947  0.00  0.00    +0.000 A0
+ATOM      5  C7  A1A B 202      -9.091   5.121 -18.749  0.00  0.00    +0.000 A0
+ATOM      6  C8  A1A B 202      -7.943   5.538 -18.017  0.00  0.00    +0.000 A0
+ATOM      7  C9  A1A B 202      -6.589   5.845 -18.605  0.00  0.00    +0.000 C2
+ATOM      8  S   A1A B 202      -9.760   5.066 -16.294  0.00  0.00    +0.000 S2
+ATOM      9  C3  A1A B 202      -5.961   6.624 -16.397  0.00  0.00    +0.000 C2
+ATOM     10  H   A1A B 202      -5.538   4.870 -17.090  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   1  11
+ATOM     11  C1  A1A B 202      -4.160   5.571 -17.961  0.00  0.00    +0.000 C1
+ATOM     12  C   A1A B 202      -3.666   6.505 -19.053  0.00  0.00    +0.000 C3
+BRANCH  11  14
+ATOM     13  N   A1A B 202      -3.464   4.540 -15.811  0.00  0.00    +0.000 Ni
+ATOM     14  C2  A1A B 202      -3.171   5.592 -16.783  0.00  0.00    +0.000 C2
+ATOM     15  H   A1A B 202      -2.790   4.585 -15.047  0.00  0.00    +0.000 HD
+ATOM     16  H   A1A B 202      -3.401   3.629 -16.266  0.00  0.00    +0.000 HD
+ATOM     17  H   A1A B 202      -4.406   4.671 -15.442  0.00  0.00    +0.000 HD
+ENDBRANCH  11  14
+ENDBRANCH   1  11
+TORSDOF 2

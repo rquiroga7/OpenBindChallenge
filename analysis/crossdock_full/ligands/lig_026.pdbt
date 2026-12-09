@@ -1,0 +1,32 @@
+REMARK  Name = /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/runs/lig_026_5ZOB_A_pad1.2/crystal.pdb
+REMARK  2 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C16_2  and  C17_3
+REMARK    2  A    between atoms: C24_6  and  C27_7
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C17 00S I   5      13.641  15.109  40.456  0.00  0.00    +0.000 A0
+ATOM      2  C22 00S I   5      14.766  15.921  40.375  0.00  0.00    +0.000 A0
+ATOM      3  C21 00S I   5      16.034  15.351  40.369  0.00  0.00    +0.000 A0
+ATOM      4  C24 00S I   5      16.174  13.970  40.446  0.00  0.00    +0.000 A0
+ATOM      5  C19 00S I   5      15.050  13.159  40.529  0.00  0.00    +0.000 A0
+ATOM      6  C18 00S I   5      13.782  13.729  40.535  0.00  0.00    +0.000 A0
+ENDROOT
+BRANCH   4   7
+ATOM      7  C27 00S I   5      17.442  13.402  40.441  0.00  0.00    +0.000 A1
+ATOM      8  N35 00S I   5      18.496  14.210  40.377  0.00  0.00    +0.000 Ng
+ATOM      9  N34 00S I   5      17.540  12.077  40.511  0.00  0.00    +0.000 Ng
+ATOM     10  H   00S I   5      18.367  15.185  40.327  0.00  0.00    +0.000 HD
+ATOM     11  H   00S I   5      19.406  13.834  40.380  0.00  0.00    +0.000 HD
+ATOM     12  H   00S I   5      18.426  11.648  40.509  0.00  0.00    +0.000 HD
+ATOM     13  H   00S I   5      16.726  11.525  40.565  0.00  0.00    +0.000 HD
+ENDBRANCH   4   7
+BRANCH   1  15
+ATOM     14  N23 00S I   5      12.457  16.963  41.184  0.00  0.00    +0.000 Ni
+ATOM     15  C16 00S I   5      12.378  15.685  40.465  0.00  0.00    +0.000 C2
+ATOM     16  H   00S I   5      11.536  17.401  41.201  0.00  0.00    +0.000 HD
+ATOM     17  H   00S I   5      13.118  17.579  40.711  0.00  0.00    +0.000 HD
+ATOM     18  H   00S I   5      12.772  16.796  42.140  0.00  0.00    +0.000 HD
+ENDBRANCH   1  15
+TORSDOF 2

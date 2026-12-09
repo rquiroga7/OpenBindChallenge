@@ -1,0 +1,129 @@
+REMARK  Name = /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/runs/lig_228_7ZMI_A_pad1.2/crystal.pdb
+REMARK  22 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C7_2  and  C8_3
+REMARK    2  A    between atoms: C7_2  and  N2_4
+REMARK    3  A    between atoms: C7_2  and  C12_22
+REMARK    4  A    between atoms: C8_3  and  C9_5
+REMARK    5  A    between atoms: C9_5  and  C10_20
+REMARK    6  A    between atoms: C1_7  and  C6_9
+REMARK    7  A    between atoms: C1_7  and  C2_15
+REMARK    8  A    between atoms: C1_7  and  N_17
+REMARK    9  A    between atoms: C5_8  and  C4_11
+REMARK   10  A    between atoms: C4_11  and  C3_13
+REMARK   11  A    between atoms: C3_13  and  C2_15
+REMARK   12  A    between atoms: N4_16  and  C12_22
+REMARK   13  A    between atoms: N4_16  and  C13_23
+REMARK   14  A    between atoms: C_18  and  C20_30
+REMARK   15  A    between atoms: C10_20  and  C11_21
+REMARK   16  A    between atoms: C13_23  and  C14_24
+REMARK   17  A    between atoms: C14_24  and  C15_25
+REMARK   18  A    between atoms: C15_25  and  C16_26
+REMARK   19  A    between atoms: C16_26  and  C17_27
+REMARK   20  A    between atoms: C17_27  and  C19_29
+REMARK   21  A    between atoms: C17_27  and  N5_37
+REMARK   22  A    between atoms: C20_30  and  C21_31
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C7  IXJ B 201      -8.329   4.390 -13.642  0.00  0.00    +0.000 C1
+ENDROOT
+BRANCH   1   2
+ATOM      2  N2  IXJ B 201      -6.899   4.159 -13.773  0.00  0.00    +0.000 Nf
+ATOM      3  C6  IXJ B 201      -6.371   2.927 -13.821  0.00  0.00    +0.000 A1
+ATOM      4  O4  IXJ B 201      -7.043   1.910 -13.997  0.00  0.00    +0.000 Of
+ATOM      5  H   IXJ B 201      -6.296   4.936 -13.828  0.00  0.00    +0.000 HD
+BRANCH   3   6
+ATOM      6  C1  IXJ B 201      -4.856   2.830 -13.640  0.00  0.00    +0.000 C1
+BRANCH   6   7
+ATOM      7  N   IXJ B 201      -4.228   4.141 -13.655  0.00  0.00    +0.000 Nf
+ATOM      8  C   IXJ B 201      -3.759   4.710 -14.772  0.00  0.00    +0.000 A1
+ATOM      9  O   IXJ B 201      -3.871   4.193 -15.881  0.00  0.00    +0.000 Of
+ATOM     10  H   IXJ B 201      -4.144   4.632 -12.806  0.00  0.00    +0.000 HD
+BRANCH   8  11
+ATOM     11  C20 IXJ B 201      -3.082   6.053 -14.582  0.00  0.00    +0.000 C2
+BRANCH  11  12
+ATOM     12  C21 IXJ B 201      -1.680   6.092 -15.148  0.00  0.00    +0.000 A0
+ATOM     13  C22 IXJ B 201      -0.668   5.311 -14.608  0.00  0.00    +0.000 A0
+ATOM     14  C23 IXJ B 201       0.613   5.361 -15.128  0.00  0.00    +0.000 A0
+ATOM     15  C24 IXJ B 201       0.896   6.194 -16.198  0.00  0.00    +0.000 A0
+ATOM     16  C25 IXJ B 201      -0.096   6.985 -16.758  0.00  0.00    +0.000 A0
+ATOM     17  C29 IXJ B 201      -1.378   6.925 -16.222  0.00  0.00    +0.000 A0
+ENDBRANCH  11  12
+ENDBRANCH   8  11
+ENDBRANCH   6   7
+BRANCH   6  18
+ATOM     18  C2  IXJ B 201      -4.546   2.096 -12.334  0.00  0.00    +0.000 C2
+BRANCH  18  19
+ATOM     19  C3  IXJ B 201      -3.116   1.582 -12.239  0.00  0.00    +0.000 C2
+BRANCH  19  20
+ATOM     20  C4  IXJ B 201      -2.785   1.003 -10.877  0.00  0.00    +0.000 C2
+BRANCH  20  22
+ATOM     21  N1  IXJ B 201      -0.999   0.066  -9.433  0.00  0.00    +0.000 Ni
+ATOM     22  C5  IXJ B 201      -1.331   0.589 -10.764  0.00  0.00    +0.000 C2
+ATOM     23  H   IXJ B 201      -0.014  -0.198  -9.407  0.00  0.00    +0.000 HD
+ATOM     24  H   IXJ B 201      -1.575  -0.752  -9.236  0.00  0.00    +0.000 HD
+ATOM     25  H   IXJ B 201      -1.177   0.785  -8.731  0.00  0.00    +0.000 HD
+ENDBRANCH  20  22
+ENDBRANCH  19  20
+ENDBRANCH  18  19
+ENDBRANCH   6  18
+ENDBRANCH   3   6
+ENDBRANCH   1   2
+BRANCH   1  27
+ATOM     26  O3  IXJ B 201      -8.518   6.377 -14.967  0.00  0.00    +0.000 Oh
+ATOM     27  C12 IXJ B 201      -8.867   5.211 -14.816  0.00  0.00    +0.000 A1
+BRANCH  27  28
+ATOM     28  N4  IXJ B 201      -9.748   4.608 -15.622  0.00  0.00    +0.000 Nf
+ATOM     29  H   IXJ B 201     -10.708   4.745 -15.451  0.00  0.00    +0.000 HD
+ATOM     30  H   IXJ B 201      -8.934   4.156 -15.302  0.00  0.00    +0.000 HD
+BRANCH  28  31
+ATOM     31  C13 IXJ B 201      -9.359   3.759 -16.741  0.00  0.00    +0.000 C2
+BRANCH  31  32
+ATOM     32  C14 IXJ B 201      -9.029   4.522 -18.020  0.00  0.00    +0.000 C2
+BRANCH  32  33
+ATOM     33  C15 IXJ B 201      -7.690   5.237 -17.948  0.00  0.00    +0.000 C2
+BRANCH  33  34
+ATOM     34  C16 IXJ B 201      -6.775   4.934 -19.123  0.00  0.00    +0.000 C2
+BRANCH  34  35
+ATOM     35  C17 IXJ B 201      -5.342   5.423 -18.905  0.00  0.00    +0.000 C1
+BRANCH  35  37
+ATOM     36  C18 IXJ B 201      -3.142   4.791 -19.751  0.00  0.00    +0.000 A1
+ATOM     37  N5  IXJ B 201      -4.473   4.949 -19.970  0.00  0.00    +0.000 Na
+ATOM     38  N6  IXJ B 201      -2.712   5.154 -18.463  0.00  0.00    +0.000 Na
+ATOM     39  N7  IXJ B 201      -2.375   4.333 -20.720  0.00  0.00    +0.000 Na
+ATOM     40  H   IXJ B 201      -4.852   4.741 -20.855  0.00  0.00    +0.000 HD
+ATOM     41  H   IXJ B 201      -1.762   5.071 -18.220  0.00  0.00    +0.000 HD
+ATOM     42  H   IXJ B 201      -3.361   5.491 -17.804  0.00  0.00    +0.000 HD
+ATOM     43  H   IXJ B 201      -2.769   4.104 -21.593  0.00  0.00    +0.000 HD
+ATOM     44  H   IXJ B 201      -1.408   4.220 -20.571  0.00  0.00    +0.000 HD
+ENDBRANCH  35  37
+BRANCH  35  46
+ATOM     45  O1  IXJ B 201      -5.577   7.552 -19.912  0.00  0.00    +0.000 Oc
+ATOM     46  C19 IXJ B 201      -5.299   6.940 -18.784  0.00  0.00    +0.000 A1
+ATOM     47  O2  IXJ B 201      -5.032   7.509 -17.743  0.00  0.00    +0.000 Oc
+ENDBRANCH  35  46
+ENDBRANCH  34  35
+ENDBRANCH  33  34
+ENDBRANCH  32  33
+ENDBRANCH  31  32
+ENDBRANCH  28  31
+ENDBRANCH  27  28
+ENDBRANCH   1  27
+BRANCH   1  48
+ATOM     48  C8  IXJ B 201      -8.633   5.125 -12.336  0.00  0.00    +0.000 C2
+BRANCH  48  49
+ATOM     49  C9  IXJ B 201      -7.994   4.502 -11.096  0.00  0.00    +0.000 C2
+BRANCH  49  50
+ATOM     50  C10 IXJ B 201      -8.726   3.277 -10.558  0.00  0.00    +0.000 C2
+BRANCH  50  52
+ATOM     51  N3  IXJ B 201      -8.829   1.737  -8.579  0.00  0.00    +0.000 Ni
+ATOM     52  C11 IXJ B 201      -8.023   2.696  -9.345  0.00  0.00    +0.000 C2
+ATOM     53  H   IXJ B 201      -8.287   1.395  -7.785  0.00  0.00    +0.000 HD
+ATOM     54  H   IXJ B 201      -9.085   0.953  -9.179  0.00  0.00    +0.000 HD
+ATOM     55  H   IXJ B 201      -9.674   2.197  -8.241  0.00  0.00    +0.000 HD
+ENDBRANCH  50  52
+ENDBRANCH  49  50
+ENDBRANCH  48  49
+ENDBRANCH   1  48
+TORSDOF 22

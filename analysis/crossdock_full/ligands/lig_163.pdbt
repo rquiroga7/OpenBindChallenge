@@ -1,0 +1,78 @@
+REMARK  Name = /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/runs/lig_163_7I9Y_A_pad1.2/crystal.pdb
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: N3_2  and  C10_8
+REMARK    2  A    between atoms: N3_2  and  C9_25
+REMARK    3  A    between atoms: C4_3  and  C3_20
+REMARK    4  A    between atoms: C6_5  and  C7_6
+REMARK    5  A    between atoms: C7_6  and  N2_23
+REMARK    6  A    between atoms: C8_7  and  C9_25
+REMARK    7  A    between atoms: C22_14  and  C23_34
+REMARK    8  A    between atoms: C1_17  and  C2_18
+REMARK    9  A    between atoms: C2_18  and  O1_19
+REMARK   10  A    between atoms: O1_19  and  C3_20
+REMARK   11  A    between atoms: C9_25  and  C18_31
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C9  A1B B 202      -7.989   4.779 -13.606  0.00  0.00    +0.000 C1
+ENDROOT
+BRANCH   1   6
+ATOM      2  C20 A1B B 202      -9.160   5.143 -17.275  0.00  0.00    +0.000 A0
+ATOM      3  C21 A1B B 202      -8.169   5.998 -17.715  0.00  0.00    +0.000 A0
+ATOM      4  C22 A1B B 202      -7.180   6.435 -16.842  0.00  0.00    +0.000 A0
+ATOM      5  C26 A1B B 202      -7.232   6.014 -15.525  0.00  0.00    +0.000 A0
+ATOM      6  C18 A1B B 202      -8.211   5.160 -15.064  0.00  0.00    +0.000 A0
+ATOM      7  C19 A1B B 202      -9.200   4.730 -15.948  0.00  0.00    +0.000 A0
+ATOM      8 CL1  A1B B 202     -10.427   4.693 -18.408  0.00  0.00    +0.000 Cl
+BRANCH   4  10
+ATOM      9  C24 A1B B 202      -5.798   8.559 -16.260  0.00  0.00    +0.000 C2
+ATOM     10  C23 A1B B 202      -6.085   7.394 -17.167  0.00  0.00    +0.000 C1
+ATOM     11  C25 A1B B 202      -4.820   7.469 -16.353  0.00  0.00    +0.000 C2
+ENDBRANCH   4  10
+ENDBRANCH   1   6
+BRANCH   1  12
+ATOM     12  C8  A1B B 202      -7.360   3.385 -13.491  0.00  0.00    +0.000 A1
+ATOM     13  N2  A1B B 202      -6.283   3.365 -12.710  0.00  0.00    +0.000 Nf
+ATOM     14  O4  A1B B 202      -7.765   2.418 -14.128  0.00  0.00    +0.000 Of
+ATOM     15  H   A1B B 202      -6.323   3.813 -11.834  0.00  0.00    +0.000 HD
+BRANCH  13  16
+ATOM     16  C7  A1B B 202      -5.049   2.705 -13.104  0.00  0.00    +0.000 C2
+BRANCH  16  20
+ATOM     17  N1  A1B B 202      -2.862   4.859 -15.146  0.00  0.00    +0.000 Np
+ATOM     18  C4  A1B B 202      -3.174   4.339 -13.892  0.00  0.00    +0.000 A0
+ATOM     19  C5  A1B B 202      -3.657   4.321 -15.990  0.00  0.00    +0.000 A0
+ATOM     20  C6  A1B B 202      -4.243   3.516 -14.050  0.00  0.00    +0.000 A0
+ATOM     21  O3  A1B B 202      -4.563   3.510 -15.379  0.00  0.00    +0.000 Op
+BRANCH  18  22
+ATOM     22  C3  A1B B 202      -2.458   4.800 -12.693  0.00  0.00    +0.000 A1
+ATOM     23  O2  A1B B 202      -2.378   4.167 -11.661  0.00  0.00    +0.000 Og
+BRANCH  22  24
+ATOM     24  O1  A1B B 202      -1.962   6.031 -12.859  0.00  0.00    +0.000 Oo
+BRANCH  24  26
+ATOM     25  C1  A1B B 202      -3.293   7.367 -11.366  0.00  0.00    +0.000 C3
+ATOM     26  C2  A1B B 202      -1.917   6.893 -11.676  0.00  0.00    +0.000 C2
+ENDBRANCH  24  26
+ENDBRANCH  22  24
+ENDBRANCH  18  22
+ENDBRANCH  16  20
+ENDBRANCH  13  16
+ENDBRANCH   1  12
+BRANCH   1  27
+ATOM     27  N3  A1B B 202      -9.104   5.062 -12.743  0.00  0.00    +0.000 Ne
+ATOM     28  H   A1B B 202      -9.954   5.364 -13.137  0.00  0.00    +0.000 HD
+BRANCH  27  29
+ATOM     29  C10 A1B B 202      -9.007   4.919 -11.365  0.00  0.00    +0.000 A0
+ATOM     30  C13 A1B B 202      -9.099   4.679  -8.606  0.00  0.00    +0.000 A0
+ATOM     31  C15 A1B B 202      -9.313   3.680 -10.795  0.00  0.00    +0.000 A0
+ATOM     32  C17 A1B B 202      -9.272   4.304  -7.159  0.00  0.00    +0.000 C2
+ATOM     33  C11 A1B B 202      -8.807   6.047 -10.553  0.00  0.00    +0.000 A0
+ATOM     34  C12 A1B B 202      -8.863   5.928  -9.172  0.00  0.00    +0.000 A0
+ATOM     35  C14 A1B B 202      -9.364   3.576  -9.411  0.00  0.00    +0.000 A0
+ATOM     36  C16 A1B B 202      -9.641   2.369  -8.561  0.00  0.00    +0.000 C2
+ATOM     37  N4  A1B B 202      -9.237   2.831  -7.217  0.00  0.00    +0.000 Ni
+ATOM     38  H   A1B B 202      -8.290   2.507  -7.019  0.00  0.00    +0.000 HD
+ATOM     39  H   A1B B 202      -9.883   2.453  -6.524  0.00  0.00    +0.000 HD
+ENDBRANCH  27  29
+ENDBRANCH   1  27
+TORSDOF 10

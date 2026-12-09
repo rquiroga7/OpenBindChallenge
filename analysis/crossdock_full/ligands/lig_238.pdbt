@@ -1,0 +1,35 @@
+REMARK  Name = /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/runs/lig_238_9QS2_A_pad1.2/crystal.pdb
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C4_1  and  C7_3
+REMARK    2  A    between atoms: C10_4  and  C11_8
+REMARK    3  A    between atoms: C10_4  and  N9_15
+REMARK    4  A    between atoms: C1_7  and  N2_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C7  A1I B 201      14.768  13.258  20.256  0.00  0.00    +0.000 A1
+ATOM      2  N9  A1I B 201      14.982  13.574  21.535  0.00  0.00    +0.000 Nf
+ATOM      3  O8  A1I B 201      15.650  12.803  19.527  0.00  0.00    +0.000 Of
+ATOM      4  H   A1I B 201      14.238  13.933  22.071  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   1   5
+ATOM      5  C4  A1I B 201      13.386  13.489  19.726  0.00  0.00    +0.000 A0
+ATOM      6  C5  A1I B 201      12.908  13.238  18.429  0.00  0.00    +0.000 A0
+ATOM      7  C1  A1I B 201       9.937  14.593  19.727  0.00  0.00    +0.000 C3
+ATOM      8  C3  A1I B 201      12.300  14.036  20.389  0.00  0.00    +0.000 A0
+ATOM      9  N2  A1I B 201      11.288  14.073  19.506  0.00  0.00    +0.000 Nu
+ATOM     10  N6  A1I B 201      11.638  13.590  18.295  0.00  0.00    +0.000 Nq
+ENDBRANCH   1   5
+BRANCH   2  11
+ATOM     11  C10 A1I B 201      16.286  13.403  22.160  0.00  0.00    +0.000 C2
+BRANCH  11  14
+ATOM     12  C13 A1I B 201      17.201   9.823  22.965  0.00  0.00    +0.000 A0
+ATOM     13  C15 A1I B 201      16.045  10.841  24.753  0.00  0.00    +0.000 A0
+ATOM     14  C11 A1I B 201      16.443  12.078  22.862  0.00  0.00    +0.000 A0
+ATOM     15  C12 A1I B 201      17.091  11.008  22.261  0.00  0.00    +0.000 A0
+ATOM     16  C14 A1I B 201      16.674   9.729  24.229  0.00  0.00    +0.000 A0
+ATOM     17  N16 A1I B 201      15.922  12.003  24.096  0.00  0.00    +0.000 Np
+ENDBRANCH  11  14
+ENDBRANCH   2  11
+TORSDOF 3

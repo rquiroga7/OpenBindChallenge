@@ -1,0 +1,31 @@
+REMARK  Name = /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/runs/lig_215_8AQA_A_pad1.2/crystal.pdb
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C20_3
+REMARK    2  A    between atoms: C20_3  and  C21_4
+REMARK    3  A    between atoms: C23_6  and  C24_7
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C21 V8N C   3       7.066 -11.369   0.808  0.00  0.00    +0.000 A0
+ATOM      2  C22 V8N C   3       7.856 -12.471   1.133  0.00  0.00    +0.000 A0
+ATOM      3  C23 V8N C   3       9.236 -12.361   1.253  0.00  0.00    +0.000 A0
+ATOM      4  C31 V8N C   3       9.830 -11.120   1.052  0.00  0.00    +0.000 A0
+ATOM      5  C32 V8N C   3       9.056 -10.014   0.724  0.00  0.00    +0.000 A0
+ATOM      6  C33 V8N C   3       7.680 -10.142   0.599  0.00  0.00    +0.000 A0
+ENDROOT
+BRANCH   3   7
+ATOM      7  C24 V8N C   3      10.054 -13.578   1.617  0.00  0.00    +0.000 C2
+ATOM      8  N   V8N C   3       9.586 -14.146   2.876  0.00  0.00    +0.000 Ni
+ATOM      9  H   V8N C   3       9.683 -13.453   3.618  0.00  0.00    +0.000 HD
+ATOM     10  H   V8N C   3      10.142 -14.970   3.105  0.00  0.00    +0.000 HD
+ATOM     11  H   V8N C   3       8.606 -14.412   2.785  0.00  0.00    +0.000 HD
+ENDBRANCH   3   7
+BRANCH   1  12
+ATOM     12  C20 V8N C   3       5.568 -11.530   0.676  0.00  0.00    +0.000 C2
+BRANCH  12  14
+ATOM     13  O   V8N C   3       5.282 -10.925   2.997  0.00  0.00    +0.000 Oh
+ATOM     14  C   V8N C   3       4.762 -11.118   1.891  0.00  0.00    +0.000 A1
+ENDBRANCH  12  14
+ENDBRANCH   1  12
+TORSDOF 3

@@ -1,0 +1,35 @@
+REMARK  Name = /home/rquiroga/github/OpenBindChallenge/analysis/redock_full/runs/lig_102_7H2I_A_pad1.2/crystal.pdb
+REMARK  2 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C07_10  and  C08_11
+REMARK    2  A    between atoms: C08_11  and  N09_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C10 T1J B 204      -7.314   9.495 -26.478  0.00  0.00    +0.000 A0
+ATOM      2  C13 T1J B 204      -9.276   7.171 -28.345  0.00  0.00    +0.000 A0
+ATOM      3  C15 T1J B 204     -11.372   8.324 -28.010  0.00  0.00    +0.000 A0
+ATOM      4  C17 T1J B 204      -9.363   9.260 -27.106  0.00  0.00    +0.000 A0
+ATOM      5  C12 T1J B 204      -8.653   8.178 -27.622  0.00  0.00    +0.000 C1
+ATOM      6  C14 T1J B 204     -10.648   7.260 -28.535  0.00  0.00    +0.000 A0
+ATOM      7  C16 T1J B 204     -10.740   9.338 -27.303  0.00  0.00    +0.000 A0
+ATOM      8  N09 T1J B 204      -6.194   9.906 -25.872  0.00  0.00    +0.000 Ne
+ATOM      9  N11 T1J B 204      -7.346   8.358 -27.210  0.00  0.00    +0.000 Ne
+ATOM     10  N18 T1J B 204      -8.495  10.088 -26.393  0.00  0.00    +0.000 Np
+ATOM     11  H   T1J B 204      -5.342   9.824 -26.359  0.00  0.00    +0.000 HD
+ATOM     12  H   T1J B 204      -6.583   7.770 -27.411  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   8  13
+ATOM     13  C08 T1J B 204      -6.170  10.469 -24.529  0.00  0.00    +0.000 C2
+BRANCH  13  19
+ATOM     14  C02 T1J B 204      -6.051   8.132 -23.581  0.00  0.00    +0.000 A0
+ATOM     15  C03 T1J B 204      -5.669   7.233 -22.592  0.00  0.00    +0.000 A0
+ATOM     16  C04 T1J B 204      -4.950   7.673 -21.496  0.00  0.00    +0.000 A0
+ATOM     17  C05 T1J B 204      -4.610   8.999 -21.383  0.00  0.00    +0.000 A0
+ATOM     18  C06 T1J B 204      -4.993   9.901 -22.361  0.00  0.00    +0.000 A0
+ATOM     19  C07 T1J B 204      -5.722   9.486 -23.473  0.00  0.00    +0.000 A0
+ATOM     20  O01 T1J B 204      -6.734   7.685 -24.664  0.00  0.00    +0.000 Oa
+ATOM     21  H   T1J B 204      -6.995   8.286 -25.334  0.00  0.00    +0.000 HD
+ENDBRANCH  13  19
+ENDBRANCH   8  13
+TORSDOF 2
