@@ -10,6 +10,7 @@ re-docking run for a matched comparison.
 from __future__ import annotations
 
 import argparse
+import csv
 import json
 import os
 import subprocess
@@ -27,6 +28,7 @@ import redock_public_native as base  # noqa: E402
 OUT = ROOT / "analysis/crossdock_full"
 RUNS = OUT / "runs"
 OBRMS = Path("/tmp/opencode/obrms")
+OBABEL = ROOT / "vinardock-skill/bin/obabel-vinardock"
 ENV = dict(os.environ, LD_LIBRARY_PATH="/usr/local/lib:/usr/lib/x86_64-linux-gnu")
 ENSEMBLE = ROOT / "analysis/receptor_ensemble/altloc_receptors/altloc_ensemble.json"
 
@@ -54,24 +56,35 @@ def direct_name_rmsd(a, b):
 
 
 def obrms_value(crystal: Path, pose: Path):
-    result = subprocess.run([str(OBRMS), str(crystal), str(pose)],
-                            capture_output=True, text=True, env=ENV)
-    for line in result.stdout.splitlines():
-        if line.startswith("RMSD"):
-            try:
-                value = float(line.rsplit(None, 1)[-1])
-            except ValueError:
-                return None
-            return value if value != float("inf") else None
-    return None
+    def run(reference: Path, test: Path):
+        result = subprocess.run([str(OBRMS), str(reference), str(test)],
+                                capture_output=True, text=True, env=ENV)
+        for line in result.stdout.splitlines():
+            if line.startswith("RMSD"):
+                try:
+                    value = float(line.rsplit(None, 1)[-1])
+                except ValueError:
+                    return None
+                return value if value != float("inf") else None
+        return None
+
+    value = run(crystal, pose)
+    if value is None:
+        clean = pose.with_suffix(".clean.pdb")
+        subprocess.run([str(OBABEL), "-ipdb", str(pose), "-O", str(clean), "-d"],
+                       capture_output=True)
+        if clean.is_file():
+            value = run(crystal, clean)
+    return value
 
 
 def scores(receptor: str):
     path = RUNS / receptor / "DOCK/log.csv"
     if not path.is_file():
         return {}
-    return {row["Ligand"]: float(row["vinardo score (kcal/mol)"])
-            for row in pd.read_csv(path).to_dict("records")}
+    with path.open() as stream:
+        return {row["Ligand"]: float(row["vinardo score (kcal/mol)"])
+                for row in csv.DictReader(stream)}
 
 
 def cluster_select(poses, cutoff=2.0):
@@ -102,7 +115,9 @@ def main() -> int:
     # RMSD of every available pose to the 29HN-frame crystal
     tasks = []
     for _, row in ligands.iterrows():
-        crystal = ROOT / row.crystal_pdb
+        crystal = OUT / "crystal_redock" / f"{row.pub}.pdb"
+        if not crystal.is_file():
+            crystal = ROOT / row.crystal_pdb
         for receptor in recs:
             pose = RUNS / receptor / "poses" / f"{row.pub}.pdb"
             if pose.is_file() and crystal.is_file():
