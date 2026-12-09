@@ -1,0 +1,1 @@
+{"pub": "lig_007", "pdb": "5RHJ", "resname": "T6J", "chain": "A", "resseq": 705, "heavy_atoms": 14, "smiles": "CS(=O)(=O)C[C@@H]1N=c2c(=N1)cccc2", "score": -3.476, "n_models": 6, "name_inframe": 2.6907148412908524, "name_best_sampled": 2.6907148412908524, "obrms_inframe": 2.69071, "obrms_aligned": 0.465187, "obrms_fallback": false}

@@ -1,0 +1,1 @@
+{"pub": "lig_038", "pdb": "7G9K", "resname": "S7A", "chain": "A", "resseq": 705, "heavy_atoms": 13, "smiles": "O=C(N1CCNCC1)CC(F)(F)F", "score": -3.167, "n_models": 6, "name_inframe": 1.1603529303952844, "name_best_sampled": 1.1603529303952844, "obrms_inframe": 0.383567, "obrms_aligned": 0.183675, "obrms_fallback": false}

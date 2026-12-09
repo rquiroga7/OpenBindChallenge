@@ -1,0 +1,1 @@
+{"pub": "lig_018", "pdb": "5RHV", "resname": "UR4", "chain": "A", "resseq": 705, "heavy_atoms": 17, "smiles": "COCC(=O)Nc1scc(n1)c1ccccc1", "score": -3.824, "n_models": 6, "name_inframe": 1.2780832615793902, "name_best_sampled": 1.2780832615793902, "obrms_inframe": 1.27808, "obrms_aligned": 0.382019, "obrms_fallback": false}

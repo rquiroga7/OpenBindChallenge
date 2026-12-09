@@ -1,0 +1,1 @@
+{"pub": "lig_214", "pdb": "7OC2", "resname": "DLE", "chain": "D", "resseq": 2, "heavy_atoms": 8, "smiles": "O=C[C@@H](CC(C)C)N", "score": -3.891, "n_models": 4, "name_inframe": 1.8720985884829888, "name_best_sampled": 1.8720985884829888, "obrms_inframe": 1.61737, "obrms_aligned": 0.672503, "obrms_fallback": false}

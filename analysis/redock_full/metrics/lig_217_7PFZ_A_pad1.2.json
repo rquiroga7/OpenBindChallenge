@@ -1,0 +1,1 @@
+{"pub": "lig_217", "pdb": "7PFZ", "resname": "ZAL", "chain": "C", "resseq": 5, "heavy_atoms": 19, "smiles": "CCC[C@H](CC[C@@H]([C@@H](C(C)C)C)CC)C.NCC=O", "score": -3.383, "n_models": 4, "name_inframe": 2.057475306380039, "name_best_sampled": 2.057475306380039, "obrms_inframe": 1.56943, "obrms_aligned": 0.737016, "obrms_fallback": false}

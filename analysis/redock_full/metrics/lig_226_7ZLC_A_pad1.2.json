@@ -1,0 +1,1 @@
+{"pub": "lig_226", "pdb": "7ZLC", "resname": "IXU", "chain": "B", "resseq": 201, "heavy_atoms": 32, "smiles": "NCCCC[C@@H](C(=O)NCCCCCN=C(N)N)NC(=O)[C@@H](NC(=O)CC)CCCCN", "score": -7.372, "n_models": 20, "name_inframe": 7.914674189835612, "name_best_sampled": 1.8061048990161117, "obrms_inframe": 7.89505, "obrms_aligned": 2.63138, "obrms_fallback": false}

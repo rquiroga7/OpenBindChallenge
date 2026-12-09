@@ -1,0 +1,1 @@
+{"pub": "lig_224", "pdb": "8Y9V", "resname": "ORN", "chain": "E", "resseq": 3, "heavy_atoms": 8, "smiles": "N[C@H](C=O)CCCN", "score": -4.442, "n_models": 4, "name_inframe": 1.8833927166154165, "name_best_sampled": 1.8833927166154165, "obrms_inframe": 1.88339, "obrms_aligned": 0.916433, "obrms_fallback": false}

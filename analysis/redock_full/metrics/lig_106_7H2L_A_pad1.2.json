@@ -1,0 +1,1 @@
+{"pub": "lig_106", "pdb": "7H2L", "resname": "TT3", "chain": "B", "resseq": 203, "heavy_atoms": 14, "smiles": "Fc1cccc(c1)OCC(=O)N(C)C", "score": -4.685, "n_models": 6, "name_inframe": 6.011652904389702, "name_best_sampled": 0.7688059851855625, "obrms_inframe": 6.01165, "obrms_aligned": 0.678053, "obrms_fallback": false}

@@ -1,0 +1,1 @@
+{"pub": "lig_004", "pdb": "5RHG", "resname": "NY7", "chain": "A", "resseq": 704, "heavy_atoms": 14, "smiles": "NCC(=O)Nc1cc(C)ccc1OC", "score": -4.512, "n_models": 7, "name_inframe": 0.7351823388987058, "name_best_sampled": 0.7351823388987058, "obrms_inframe": 0.735182, "obrms_aligned": 0.302956, "obrms_fallback": false}

@@ -1,0 +1,1 @@
+{"pub": "lig_026", "pdb": "5ZOB", "resname": "00S", "chain": "I", "resseq": 5, "heavy_atoms": 11, "smiles": "NCc1ccc(cc1)C(=N)N", "score": -2.65, "n_models": 3, "name_inframe": 4.433958984105206, "name_best_sampled": 1.667598272966243, "obrms_inframe": 4.27964, "obrms_aligned": 0.367687, "obrms_fallback": false}

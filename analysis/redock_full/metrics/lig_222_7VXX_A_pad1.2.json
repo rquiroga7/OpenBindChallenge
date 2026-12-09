@@ -1,0 +1,1 @@
+{"pub": "lig_222", "pdb": "7VXX", "resname": "PBZ", "chain": "D", "resseq": 201, "heavy_atoms": 10, "smiles": "Nc1ccc(cc1)C(=N)N", "score": -5.407, "n_models": 2, "name_inframe": 1.8201302975336682, "name_best_sampled": 1.8201302975336682, "obrms_inframe": 0.506243, "obrms_aligned": 0.162546, "obrms_fallback": false}

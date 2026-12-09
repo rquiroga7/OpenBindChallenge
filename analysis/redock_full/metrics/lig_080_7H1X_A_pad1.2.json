@@ -1,0 +1,1 @@
+{"pub": "lig_080", "pdb": "7H1X", "resname": "T6R", "chain": "B", "resseq": 202, "heavy_atoms": 11, "smiles": "CCn1cnc2c1cccc2", "score": -3.717, "n_models": 7, "name_inframe": 4.458424150873368, "name_best_sampled": 0.9111206386542993, "obrms_inframe": 4.45842, "obrms_aligned": 0.297863, "obrms_fallback": false}

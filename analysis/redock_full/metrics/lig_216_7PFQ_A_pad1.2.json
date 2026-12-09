@@ -1,0 +1,1 @@
+{"pub": "lig_216", "pdb": "7PFQ", "resname": "DNE", "chain": "D", "resseq": 4, "heavy_atoms": 8, "smiles": "CCCC[C@H](C=O)N", "score": -2.273, "n_models": 8, "name_inframe": 2.082997539604884, "name_best_sampled": 1.5945701223213735, "obrms_inframe": 2.083, "obrms_aligned": 0.669656, "obrms_fallback": false}

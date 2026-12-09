@@ -1,0 +1,1 @@
+{"pub": "lig_218", "pdb": "7PGC", "resname": "HMF", "chain": "C", "resseq": 2, "heavy_atoms": 12, "smiles": "O=C[C@@H](CCC1CCCCC1)N", "score": -3.633, "n_models": 5, "name_inframe": 1.8150744704648714, "name_best_sampled": 1.8150744704648714, "obrms_inframe": 1.80995, "obrms_aligned": 1.10127, "obrms_fallback": false}

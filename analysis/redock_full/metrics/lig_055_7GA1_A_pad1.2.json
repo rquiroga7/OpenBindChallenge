@@ -1,0 +1,1 @@
+{"pub": "lig_055", "pdb": "7GA1", "resname": "ZVH", "chain": "A", "resseq": 703, "heavy_atoms": 13, "smiles": "OC(=O)[C@H]1CCC[C@H]1c1cscc1", "score": -5.652, "n_models": 7, "name_inframe": 1.6928596197876808, "name_best_sampled": 1.6928596197876808, "obrms_inframe": 1.69286, "obrms_aligned": 0.423335, "obrms_fallback": false}

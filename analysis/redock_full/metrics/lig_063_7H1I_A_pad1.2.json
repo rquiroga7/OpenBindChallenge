@@ -1,0 +1,1 @@
+{"pub": "lig_063", "pdb": "7H1I", "resname": "VWJ", "chain": "B", "resseq": 203, "heavy_atoms": 13, "smiles": "CC(/N=C/1\\N=c2c(=N1)cccc2)C", "score": -5.256, "n_models": 5, "name_inframe": 0.43865791823557587, "name_best_sampled": 0.43865791823557587, "obrms_inframe": 0.438658, "obrms_aligned": 0.0930289, "obrms_fallback": false}

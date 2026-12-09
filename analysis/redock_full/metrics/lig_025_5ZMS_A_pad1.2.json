@@ -1,0 +1,1 @@
+{"pub": "lig_025", "pdb": "5ZMS", "resname": "2UE", "chain": "F", "resseq": 1, "heavy_atoms": 14, "smiles": "O=CCc1ccc(cc1)CN=C(N)N", "score": -4.452, "n_models": 8, "name_inframe": 3.7040837887776936, "name_best_sampled": 2.8506682925738156, "obrms_inframe": 3.49792, "obrms_aligned": 1.22565, "obrms_fallback": false}

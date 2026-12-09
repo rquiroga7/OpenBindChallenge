@@ -1,0 +1,1 @@
+{"pub": "lig_021", "pdb": "5YOD", "resname": "BEZ", "chain": "B", "resseq": 201, "heavy_atoms": 8, "smiles": "OCc1ccccc1", "score": -3.433, "n_models": 4, "name_inframe": 1.2346203870016081, "name_best_sampled": 1.2346203870016081, "obrms_inframe": 1.23462, "obrms_aligned": 0.429045, "obrms_fallback": false}

@@ -1,0 +1,1 @@
+{"pub": "lig_006", "pdb": "5RHI", "resname": "K2M", "chain": "A", "resseq": 705, "heavy_atoms": 16, "smiles": "NC(=O)N1CCN(CC1)C(=O)c1ccco1", "score": -3.861, "n_models": 8, "name_inframe": 2.630314501157609, "name_best_sampled": 0.8703395170851435, "obrms_inframe": 2.39515, "obrms_aligned": 0.149497, "obrms_fallback": false}

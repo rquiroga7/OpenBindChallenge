@@ -1,0 +1,1 @@
+{"pub": "lig_053", "pdb": "7G9Z", "resname": "ZVB", "chain": "A", "resseq": 705, "heavy_atoms": 12, "smiles": "CC(C1=Nc2c(C1)nccc2)C", "score": -3.311, "n_models": 4, "name_inframe": 2.3091372667441545, "name_best_sampled": 0.9669925887340942, "obrms_inframe": 2.30914, "obrms_aligned": 0.414131, "obrms_fallback": false}

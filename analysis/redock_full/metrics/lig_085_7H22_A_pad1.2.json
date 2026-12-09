@@ -1,0 +1,1 @@
+{"pub": "lig_085", "pdb": "7H22", "resname": "YX6", "chain": "B", "resseq": 204, "heavy_atoms": 15, "smiles": "O=C1CC[C@H](CN1)NC(=O)c1cscn1", "score": -5.506, "n_models": 6, "name_inframe": 0.692715333548589, "name_best_sampled": 0.692715333548589, "obrms_inframe": 0.692715, "obrms_aligned": 0.445874, "obrms_fallback": false}

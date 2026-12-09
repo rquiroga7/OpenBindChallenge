@@ -1,0 +1,1 @@
+{"pub": "lig_054", "pdb": "7GA0", "resname": "ZVE", "chain": "A", "resseq": 705, "heavy_atoms": 16, "smiles": "Cn1cc(nc1[C@@H]1CCCNC1)C(F)(F)F", "score": -4.109, "n_models": 7, "name_inframe": 0.5083541457488072, "name_best_sampled": 0.5083541457488072, "obrms_inframe": 0.508354, "obrms_aligned": 0.137801, "obrms_fallback": false}

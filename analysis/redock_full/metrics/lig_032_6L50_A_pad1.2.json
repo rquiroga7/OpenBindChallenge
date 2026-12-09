@@ -1,0 +1,1 @@
+{"pub": "lig_032", "pdb": "6L50", "resname": "E60", "chain": "H", "resseq": 201, "heavy_atoms": 7, "smiles": "O=C1CSC(=S)N1", "score": -4.137, "n_models": 4, "name_inframe": 2.391303708977893, "name_best_sampled": 0.5459122116761475, "obrms_inframe": 2.3913, "obrms_aligned": 0.000336773, "obrms_fallback": false}

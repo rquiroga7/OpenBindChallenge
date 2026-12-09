@@ -1,0 +1,1 @@
+{"pub": "lig_109", "pdb": "7H2O", "resname": "UWD", "chain": "B", "resseq": 202, "heavy_atoms": 12, "smiles": "CNCc1nnc2n1cccc2", "score": -4.824, "n_models": 5, "name_inframe": 4.592768972344824, "name_best_sampled": 1.6679356502375422, "obrms_inframe": 4.59277, "obrms_aligned": 0.350862, "obrms_fallback": false}

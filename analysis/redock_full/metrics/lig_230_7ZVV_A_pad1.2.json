@@ -1,0 +1,1 @@
+{"pub": "lig_230", "pdb": "7ZVV", "resname": "4CF", "chain": "B", "resseq": 204, "heavy_atoms": 13, "smiles": "NCc1ccc(cc1)C[C@@H](C=O)N", "score": -4.308, "n_models": 8, "name_inframe": 5.8167581573878815, "name_best_sampled": 1.9007852223590285, "obrms_inframe": 5.81676, "obrms_aligned": 0.889423, "obrms_fallback": false}

@@ -1,0 +1,1 @@
+{"pub": "lig_034", "pdb": "7A3O", "resname": "NAG", "chain": "B", "resseq": 1, "heavy_atoms": 14, "smiles": "OC[C@H]1OC[C@@H]([C@H]([C@@H]1O)O)NC(=O)C", "score": -2.08, "n_models": 7, "name_inframe": 3.002864227937816, "name_best_sampled": 1.9454401081209662, "obrms_inframe": 3.00286, "obrms_aligned": 0.334618, "obrms_fallback": false}

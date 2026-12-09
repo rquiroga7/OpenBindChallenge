@@ -1,0 +1,1 @@
+{"pub": "lig_219", "pdb": "7V2Z", "resname": "ATP", "chain": "A", "resseq": 702, "heavy_atoms": 14, "smiles": "CO[P@@](=O)(O[P@@](=O)(OP(=O)(O)O)O)O", "score": -5.732, "n_models": 5, "name_inframe": 2.0105906914564753, "name_best_sampled": 2.0105906914564753, "obrms_inframe": 1.63232, "obrms_aligned": 1.35578, "obrms_fallback": false}

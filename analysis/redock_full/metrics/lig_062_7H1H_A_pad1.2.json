@@ -1,0 +1,1 @@
+{"pub": "lig_062", "pdb": "7H1H", "resname": "NZ1", "chain": "B", "resseq": 202, "heavy_atoms": 12, "smiles": "COc1ccc2c(c1)nc(s2)N", "score": -4.315, "n_models": 6, "name_inframe": 4.584690356683499, "name_best_sampled": 0.8200204773865912, "obrms_inframe": 4.58469, "obrms_aligned": 0.0678744, "obrms_fallback": false}

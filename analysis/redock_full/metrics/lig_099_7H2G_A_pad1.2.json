@@ -1,0 +1,1 @@
+{"pub": "lig_099", "pdb": "7H2G", "resname": "ZA9", "chain": "B", "resseq": 202, "heavy_atoms": 15, "smiles": "C1CC[C@@H](CN1)C1=CC=C[C@H]2C1=CC=N2", "score": -6.028, "n_models": 7, "name_inframe": 1.5842967735454956, "name_best_sampled": 1.5842967735454956, "obrms_inframe": 1.5843, "obrms_aligned": 0.960421, "obrms_fallback": false}

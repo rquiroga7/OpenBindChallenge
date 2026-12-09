@@ -1,0 +1,1 @@
+{"pub": "lig_056", "pdb": "7GA2", "resname": "YEK", "chain": "A", "resseq": 704, "heavy_atoms": 14, "smiles": "COC(=O)[C@@]1(C)CCCN1S(=O)(=O)C", "score": -3.956, "n_models": 6, "name_inframe": 3.522281920654767, "name_best_sampled": 1.492467922603364, "obrms_inframe": 3.51859, "obrms_aligned": 1.21112, "obrms_fallback": false}

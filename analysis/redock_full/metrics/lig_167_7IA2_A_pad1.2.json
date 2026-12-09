@@ -1,0 +1,1 @@
+{"pub": "lig_167", "pdb": "7IA2", "resname": "A1B", "chain": "B", "resseq": 202, "heavy_atoms": 22, "smiles": "O=C(c1cc(F)c2=NCC=c2c1)Nc1ccc2c(c1)CNC2", "score": -7.741, "n_models": 4, "name_inframe": 1.9993342187292793, "name_best_sampled": 1.9993342187292793, "obrms_inframe": 1.99933, "obrms_aligned": 1.69399, "obrms_fallback": false}

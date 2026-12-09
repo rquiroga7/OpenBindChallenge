@@ -1,0 +1,1 @@
+{"pub": "lig_075", "pdb": "7H1S", "resname": "A1A", "chain": "B", "resseq": 202, "heavy_atoms": 16, "smiles": "N1CCN(CC1)c1ccnc2c1cccc2", "score": -5.275, "n_models": 6, "name_inframe": 3.8405044183674626, "name_best_sampled": 0.7239393103016298, "obrms_inframe": 3.66937, "obrms_aligned": 0.42804, "obrms_fallback": false}

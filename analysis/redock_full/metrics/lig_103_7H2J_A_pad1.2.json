@@ -1,0 +1,1 @@
+{"pub": "lig_103", "pdb": "7H2J", "resname": "K07", "chain": "B", "resseq": 202, "heavy_atoms": 15, "smiles": "CN(c1ncncc1Cl)C[C@@H]1COCC1", "score": -3.715, "n_models": 10, "name_inframe": 4.197830026732065, "name_best_sampled": 2.2091918884515214, "obrms_inframe": 4.19783, "obrms_aligned": 1.11726, "obrms_fallback": false}

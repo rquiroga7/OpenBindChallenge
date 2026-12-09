@@ -1,0 +1,1 @@
+{"pub": "lig_092", "pdb": "7H29", "resname": "Z2F", "chain": "B", "resseq": 202, "heavy_atoms": 13, "smiles": "NS(=O)(=O)c1ccc2c(c1)scn2", "score": -3.612, "n_models": 4, "name_inframe": 5.142964619450836, "name_best_sampled": 1.4331824995174471, "obrms_inframe": 5.14296, "obrms_aligned": 0.592213, "obrms_fallback": false}

@@ -1,0 +1,1 @@
+{"pub": "lig_213", "pdb": "7ZWK", "resname": "DPN", "chain": "C", "resseq": 5, "heavy_atoms": 11, "smiles": "O=C[C@@H](Cc1ccccc1)N", "score": -3.433, "n_models": 8, "name_inframe": 2.0468163305262856, "name_best_sampled": 2.0468163305262856, "obrms_inframe": 2.04682, "obrms_aligned": 0.914168, "obrms_fallback": false}

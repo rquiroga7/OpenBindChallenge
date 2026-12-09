@@ -1,0 +1,1 @@
+{"pub": "lig_128", "pdb": "7HPB", "resname": "A1B", "chain": "B", "resseq": 202, "heavy_atoms": 25, "smiles": "OCC(NC(=O)c1cc(cc(c1)Cl)NC(=O)c1cc(=O)n(o1)C)(C)C", "score": -2.528, "n_models": 7, "name_inframe": 8.956225617970999, "name_best_sampled": 3.349982298460695, "obrms_inframe": 8.95623, "obrms_aligned": 0.739637, "obrms_fallback": false}

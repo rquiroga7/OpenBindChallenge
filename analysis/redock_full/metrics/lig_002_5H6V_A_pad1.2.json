@@ -1,0 +1,1 @@
+{"pub": "lig_002", "pdb": "5H6V", "resname": "7HS", "chain": "B", "resseq": 201, "heavy_atoms": 23, "smiles": "NCCCC[C@@H](C(=O)N[C@@H](CCCN=C(N)N)C=O)NC(=O)C", "score": -7.234, "n_models": 20, "name_inframe": 1.874730357423029, "name_best_sampled": 1.874730357423029, "obrms_inframe": 1.87473, "obrms_aligned": 1.33519, "obrms_fallback": false}

@@ -1,0 +1,1 @@
+{"pub": "lig_001", "pdb": "5H4I", "resname": "7HQ", "chain": "B", "resseq": 201, "heavy_atoms": 11, "smiles": "OCn1cnc2c1cccc2", "score": -3.978, "n_models": 5, "name_inframe": 0.8075437505738678, "name_best_sampled": 0.8075437505738678, "obrms_inframe": 0.807544, "obrms_aligned": 0.0389984, "obrms_fallback": false}

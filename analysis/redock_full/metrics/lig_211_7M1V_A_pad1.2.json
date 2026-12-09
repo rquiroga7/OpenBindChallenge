@@ -1,0 +1,1 @@
+{"pub": "lig_211", "pdb": "7M1V", "resname": "YO1", "chain": "A", "resseq": 1201, "heavy_atoms": 42, "smiles": "Nc1cc(N)c(cc1NNc1ccc(cc1)S(=O)(=O)Nc1nccs1)NNc1ccc(cc1)S(=O)(=O)Nc1nccs1", "score": -4.68, "n_models": 20, "name_inframe": 10.611062426049703, "name_best_sampled": 4.892937152282919, "obrms_inframe": 8.42642, "obrms_aligned": 2.77015, "obrms_fallback": false}

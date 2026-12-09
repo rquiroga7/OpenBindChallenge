@@ -1,0 +1,1 @@
+{"pub": "lig_035", "pdb": "7A3O", "resname": "FUC", "chain": "B", "resseq": 2, "heavy_atoms": 10, "smiles": "O[C@@H]1CO[C@H]([C@H]([C@H]1O)O)C", "score": -1.608, "n_models": 6, "name_inframe": 3.240383110065846, "name_best_sampled": 2.2099911764529745, "obrms_inframe": 3.24038, "obrms_aligned": 0.00043685, "obrms_fallback": false}

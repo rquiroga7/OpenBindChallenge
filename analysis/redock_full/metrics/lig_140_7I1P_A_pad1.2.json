@@ -1,0 +1,1 @@
+{"pub": "lig_140", "pdb": "7I1P", "resname": "A1B", "chain": "B", "resseq": 204, "heavy_atoms": 34, "smiles": "C#C.C=O.CO.CO.CN.CC.CC.CC.O.N.N.N.C.C.C.C.C.C.C.C.C.C.C.C.C.C", "score": -5.3, "n_models": 7, "name_inframe": 1.01550196223056, "name_best_sampled": 1.01550196223056, "obrms_inframe": 1.0155, "obrms_aligned": 0.784486, "obrms_fallback": false}

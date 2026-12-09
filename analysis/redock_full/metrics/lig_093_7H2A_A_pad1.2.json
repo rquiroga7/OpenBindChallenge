@@ -1,0 +1,1 @@
+{"pub": "lig_093", "pdb": "7H2A", "resname": "Z2Z", "chain": "B", "resseq": 202, "heavy_atoms": 14, "smiles": "CS(=O)(=O)c1cccc2c1nccc2", "score": -3.872, "n_models": 8, "name_inframe": 3.398822201460802, "name_best_sampled": 1.4202805054937966, "obrms_inframe": 3.39882, "obrms_aligned": 0.98119, "obrms_fallback": false}

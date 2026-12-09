@@ -1,0 +1,1 @@
+{"pub": "lig_020", "pdb": "5RHX", "resname": "UR1", "chain": "A", "resseq": 705, "heavy_atoms": 12, "smiles": "Cc1cc(F)cc(c1)S(=O)(=O)N", "score": -3.783, "n_models": 9, "name_inframe": 1.9071700238835547, "name_best_sampled": 1.9071700238835547, "obrms_inframe": 1.90717, "obrms_aligned": 0.928462, "obrms_fallback": false}

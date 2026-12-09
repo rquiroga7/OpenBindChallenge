@@ -1,0 +1,1 @@
+{"pub": "lig_102", "pdb": "7H2I", "resname": "T1J", "chain": "B", "resseq": 204, "heavy_atoms": 18, "smiles": "Oc1ccccc1CNC1=N[C@H]2C(=N1)C=CC=C2", "score": -4.78, "n_models": 7, "name_inframe": 6.330878642723212, "name_best_sampled": 1.5365566844228185, "obrms_inframe": 6.33088, "obrms_aligned": 1.54005, "obrms_fallback": false}

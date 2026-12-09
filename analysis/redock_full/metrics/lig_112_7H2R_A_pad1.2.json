@@ -1,0 +1,1 @@
+{"pub": "lig_112", "pdb": "7H2R", "resname": "GWA", "chain": "B", "resseq": 205, "heavy_atoms": 16, "smiles": "COCC(=O)Nc1cccc(c1)NC(=O)C", "score": -4.524, "n_models": 13, "name_inframe": 2.3766739627050235, "name_best_sampled": 1.7333915094403802, "obrms_inframe": 2.37667, "obrms_aligned": 0.713233, "obrms_fallback": false}

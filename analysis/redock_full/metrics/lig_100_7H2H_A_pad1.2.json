@@ -1,0 +1,1 @@
+{"pub": "lig_100", "pdb": "7H2H", "resname": "A1A", "chain": "B", "resseq": 202, "heavy_atoms": 12, "smiles": "N#CCC1=N[C@@H]2[C@H](N1)CCCC2", "score": -4.62, "n_models": 5, "name_inframe": 0.7772496917550586, "name_best_sampled": 0.7772496917550586, "obrms_inframe": 0.77725, "obrms_aligned": 0.268191, "obrms_fallback": false}

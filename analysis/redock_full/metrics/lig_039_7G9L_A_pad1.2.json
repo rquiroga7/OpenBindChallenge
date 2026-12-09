@@ -1,0 +1,1 @@
+{"pub": "lig_039", "pdb": "7G9L", "resname": "ZTQ", "chain": "A", "resseq": 705, "heavy_atoms": 18, "smiles": "C[C@@H](C(=O)O)Oc1ccc(cc1)c1ccccc1", "score": -5.359, "n_models": 8, "name_inframe": 1.2615614663318364, "name_best_sampled": 1.2615614663318364, "obrms_inframe": 1.25874, "obrms_aligned": 0.764036, "obrms_fallback": false}

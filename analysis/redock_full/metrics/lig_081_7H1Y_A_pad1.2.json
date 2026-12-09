@@ -1,0 +1,1 @@
+{"pub": "lig_081", "pdb": "7H1Y", "resname": "NNK", "chain": "B", "resseq": 202, "heavy_atoms": 9, "smiles": "N#CC1=CCN(C=C1)C", "score": -3.167, "n_models": 3, "name_inframe": 0.6195142362277791, "name_best_sampled": 0.6195142362277791, "obrms_inframe": 0.619514, "obrms_aligned": 0.00167984, "obrms_fallback": false}

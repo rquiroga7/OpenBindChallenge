@@ -1,0 +1,1 @@
+{"pub": "lig_040", "pdb": "7G9M", "resname": "AWD", "chain": "A", "resseq": 704, "heavy_atoms": 17, "smiles": "CN1CCN(CC1)C(=O)Nc1ccc(cc1)F", "score": -4.217, "n_models": 7, "name_inframe": 2.277624097477844, "name_best_sampled": 2.277624097477844, "obrms_inframe": 1.97243, "obrms_aligned": 0.590013, "obrms_fallback": false}

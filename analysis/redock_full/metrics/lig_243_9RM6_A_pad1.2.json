@@ -1,0 +1,1 @@
+{"pub": "lig_243", "pdb": "9RM6", "resname": "A1J", "chain": "B", "resseq": 301, "heavy_atoms": 22, "smiles": "ClC1=C[C@@H](C2=CN=NC2=C1)C(=O)Nc1ccc2c(c1)CNC2", "score": -7.432, "n_models": 3, "name_inframe": 2.7274268926124225, "name_best_sampled": 1.734850936745654, "obrms_inframe": 2.72743, "obrms_aligned": 1.51896, "obrms_fallback": false}

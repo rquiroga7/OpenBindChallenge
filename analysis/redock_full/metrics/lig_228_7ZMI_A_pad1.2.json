@@ -1,0 +1,1 @@
+{"pub": "lig_228", "pdb": "7ZMI", "resname": "IXJ", "chain": "B", "resseq": 201, "heavy_atoms": 40, "smiles": "NCCCC[C@@H](C(=O)NCCCC[C@H](C(=O)O)N=C(N)N)NC(=O)[C@@H](NC(=O)Cc1ccccc1)CCCCN", "score": -7.343, "n_models": 20, "name_inframe": 5.324354939802568, "name_best_sampled": 2.3267513457608655, "obrms_inframe": 5.31079, "obrms_aligned": 3.43975, "obrms_fallback": false}

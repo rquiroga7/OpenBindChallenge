@@ -1,0 +1,1 @@
+{"pub": "lig_049", "pdb": "7G9V", "resname": "LHR", "chain": "A", "resseq": 705, "heavy_atoms": 13, "smiles": "CC(=O)NC1=C[C@H]2C(=CN=N2)C=C1", "score": -5.087, "n_models": 6, "name_inframe": 1.9546809300910313, "name_best_sampled": 1.9242497638940104, "obrms_inframe": 1.95468, "obrms_aligned": 1.07574, "obrms_fallback": false}

@@ -1,0 +1,1 @@
+{"pub": "lig_086", "pdb": "7H23", "resname": "WKY", "chain": "B", "resseq": 202, "heavy_atoms": 11, "smiles": "CC(=O)Nc1ccncc1C", "score": -4.182, "n_models": 8, "name_inframe": 1.195293345509035, "name_best_sampled": 1.195293345509035, "obrms_inframe": 1.19529, "obrms_aligned": 0.590692, "obrms_fallback": false}

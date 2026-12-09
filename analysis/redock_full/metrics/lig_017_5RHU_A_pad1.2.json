@@ -1,0 +1,1 @@
+{"pub": "lig_017", "pdb": "5RHU", "resname": "UR7", "chain": "A", "resseq": 705, "heavy_atoms": 13, "smiles": "Cc1ccc(cc1F)CS(=O)(=O)N", "score": -4.432, "n_models": 7, "name_inframe": 2.2027769711469625, "name_best_sampled": 1.2573632055890736, "obrms_inframe": 2.08045, "obrms_aligned": 1.20263, "obrms_fallback": false}

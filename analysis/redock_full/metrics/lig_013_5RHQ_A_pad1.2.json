@@ -1,0 +1,1 @@
+{"pub": "lig_013", "pdb": "5RHQ", "resname": "JFS", "chain": "A", "resseq": 705, "heavy_atoms": 17, "smiles": "OCc1ccc(cc1)n1cnc2c1cccc2", "score": -3.877, "n_models": 8, "name_inframe": 1.1562919435953576, "name_best_sampled": 1.1562919435953576, "obrms_inframe": 0.669526, "obrms_aligned": 0.461891, "obrms_fallback": false}

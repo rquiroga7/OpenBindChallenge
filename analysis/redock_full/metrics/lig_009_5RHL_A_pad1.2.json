@@ -1,0 +1,1 @@
+{"pub": "lig_009", "pdb": "5RHL", "resname": "H04", "chain": "A", "resseq": 705, "heavy_atoms": 15, "smiles": "CCOc1ccccc1N1CCNCC1", "score": -4.361, "n_models": 8, "name_inframe": 1.759248172752592, "name_best_sampled": 1.759248172752592, "obrms_inframe": 1.40554, "obrms_aligned": 0.760005, "obrms_fallback": false}

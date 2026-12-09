@@ -1,0 +1,1 @@
+{"pub": "lig_043", "pdb": "7HOL", "resname": "ZUC", "chain": "B", "resseq": 203, "heavy_atoms": 18, "smiles": "O=C(c1ccncc1F)Nc1c(C)cccc1O", "score": -4.472, "n_models": 6, "name_inframe": 1.7928277942959276, "name_best_sampled": 1.7928277942959276, "obrms_inframe": 1.79283, "obrms_aligned": 1.71094, "obrms_fallback": false}

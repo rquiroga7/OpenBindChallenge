@@ -1,0 +1,1 @@
+{"pub": "lig_031", "pdb": "6L4Z", "resname": "E5X", "chain": "H", "resseq": 201, "heavy_atoms": 11, "smiles": "OCc1ccc(cc1)C(=O)O", "score": -3.922, "n_models": 3, "name_inframe": 1.6450697415445512, "name_best_sampled": 1.6450697415445512, "obrms_inframe": 0.84938, "obrms_aligned": 0.354089, "obrms_fallback": false}

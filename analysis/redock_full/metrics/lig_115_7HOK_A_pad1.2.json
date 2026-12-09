@@ -1,0 +1,1 @@
+{"pub": "lig_115", "pdb": "7HOK", "resname": "O2J", "chain": "B", "resseq": 202, "heavy_atoms": 15, "smiles": "COC[C@@H]1OCCN(C1)c1ccccn1", "score": -3.497, "n_models": 3, "name_inframe": 6.208075284122555, "name_best_sampled": 2.457008655526743, "obrms_inframe": 6.20808, "obrms_aligned": 1.29873, "obrms_fallback": false}

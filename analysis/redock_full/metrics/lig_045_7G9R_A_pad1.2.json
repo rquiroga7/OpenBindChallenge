@@ -1,0 +1,1 @@
+{"pub": "lig_045", "pdb": "7G9R", "resname": "LL0", "chain": "A", "resseq": 705, "heavy_atoms": 14, "smiles": "FC(Oc1ccccc1S(=O)(=O)N)F", "score": -2.77, "n_models": 11, "name_inframe": 2.962079578365752, "name_best_sampled": 2.388776480005731, "obrms_inframe": 2.96208, "obrms_aligned": 1.02928, "obrms_fallback": false}

@@ -1,0 +1,1 @@
+{"pub": "lig_225", "pdb": "7WNJ", "resname": "SAH", "chain": "A", "resseq": 301, "heavy_atoms": 26, "smiles": "OC(=O)[C@H](CCSC[C@H]1O[C@H]([C@@H]([C@@H]1O)O)n1cnc2c1ncnc2N)N", "score": -7.925, "n_models": 19, "name_inframe": 0.49868079816806493, "name_best_sampled": 0.49868079816806493, "obrms_inframe": 0.498681, "obrms_aligned": 0.382674, "obrms_fallback": false}

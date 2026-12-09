@@ -1,0 +1,1 @@
+{"pub": "lig_047", "pdb": "7G9T", "resname": "ZUZ", "chain": "A", "resseq": 704, "heavy_atoms": 14, "smiles": "COC(=O)CNC(=O)C1CCCCC1", "score": -5.034, "n_models": 6, "name_inframe": 2.3859538673542824, "name_best_sampled": 2.3357019287571776, "obrms_inframe": 1.98464, "obrms_aligned": 1.17928, "obrms_fallback": false}

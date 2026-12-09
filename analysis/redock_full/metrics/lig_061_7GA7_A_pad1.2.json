@@ -1,0 +1,1 @@
+{"pub": "lig_061", "pdb": "7GA7", "resname": "ZW5", "chain": "A", "resseq": 705, "heavy_atoms": 16, "smiles": "COc1ccc(cc1F)CN1CCNCC1", "score": -3.622, "n_models": 5, "name_inframe": 6.620750438960828, "name_best_sampled": 1.4464325943506668, "obrms_inframe": 6.58315, "obrms_aligned": 0.82956, "obrms_fallback": false}

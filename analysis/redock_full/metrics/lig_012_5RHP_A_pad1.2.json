@@ -1,0 +1,1 @@
+{"pub": "lig_012", "pdb": "5RHP", "resname": "7ZC", "chain": "A", "resseq": 705, "heavy_atoms": 15, "smiles": "COc1ccc2c(c1)c(c[nH]2)CN(C)C", "score": -3.481, "n_models": 7, "name_inframe": 3.9882839584630054, "name_best_sampled": 1.104830122688552, "obrms_inframe": 3.95738, "obrms_aligned": 0.981737, "obrms_fallback": false}

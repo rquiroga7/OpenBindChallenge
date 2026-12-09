@@ -1,0 +1,1 @@
+{"pub": "lig_095", "pdb": "7H2C", "resname": "J4Q", "chain": "B", "resseq": 203, "heavy_atoms": 15, "smiles": "CS(=O)(=O)c1nccn1Cc1cscn1", "score": -3.973, "n_models": 10, "name_inframe": 1.6188800861500932, "name_best_sampled": 1.6188800861500932, "obrms_inframe": 1.4376, "obrms_aligned": 1.41471, "obrms_fallback": false}

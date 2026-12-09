@@ -1,0 +1,1 @@
+{"pub": "lig_016", "pdb": "5RHT", "resname": "LV4", "chain": "A", "resseq": 705, "heavy_atoms": 15, "smiles": "NC(=S)Nc1ccccc1OC(F)(F)F", "score": -3.95, "n_models": 4, "name_inframe": 3.7094399397573032, "name_best_sampled": 1.3274596290157625, "obrms_inframe": 3.66779, "obrms_aligned": 1.10649, "obrms_fallback": false}

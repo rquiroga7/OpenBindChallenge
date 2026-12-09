@@ -1,0 +1,1 @@
+{"pub": "lig_042", "pdb": "7G9O", "resname": "Z3H", "chain": "A", "resseq": 705, "heavy_atoms": 15, "smiles": "CS(=O)(=O)N[C@@H]1CCOc2c1cccc2", "score": -3.967, "n_models": 9, "name_inframe": 0.3357549701791472, "name_best_sampled": 0.3357549701791472, "obrms_inframe": 0.335755, "obrms_aligned": 0.230042, "obrms_fallback": false}

@@ -1,0 +1,1 @@
+{"pub": "lig_064", "pdb": "7H1J", "resname": "JOV", "chain": "B", "resseq": 202, "heavy_atoms": 15, "smiles": "OCC(NC(=O)c1cccc(c1)Cl)(C)C", "score": -5.615, "n_models": 8, "name_inframe": 1.6765316579176186, "name_best_sampled": 1.6765316579176186, "obrms_inframe": 1.4754, "obrms_aligned": 1.43242, "obrms_fallback": false}

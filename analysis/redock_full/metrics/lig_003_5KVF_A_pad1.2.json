@@ -1,0 +1,1 @@
+{"pub": "lig_003", "pdb": "5KVF", "resname": "PCA", "chain": "H", "resseq": 1, "heavy_atoms": 8, "smiles": "O=C[C@@H]1CCC(=O)N1", "score": -2.188, "n_models": 4, "name_inframe": 3.1183613886142187, "name_best_sampled": 2.1041317983909655, "obrms_inframe": 3.11836, "obrms_aligned": 0.428266, "obrms_fallback": false}

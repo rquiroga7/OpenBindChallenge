@@ -1,0 +1,1 @@
+{"pub": "lig_200", "pdb": "7IAY", "resname": "A1E", "chain": "D", "resseq": 201, "heavy_atoms": 10, "smiles": "NCCOc1ccccc1", "score": -3.18, "n_models": 2, "name_inframe": 2.131340915949394, "name_best_sampled": 2.131340915949394, "obrms_inframe": 2.02845, "obrms_aligned": 0.472764, "obrms_fallback": false}

@@ -1,0 +1,1 @@
+{"pub": "lig_058", "pdb": "7GA4", "resname": "ZVK", "chain": "A", "resseq": 705, "heavy_atoms": 15, "smiles": "CCc1ccc(cc1)/N=C\\1/NCCCS1", "score": -2.589, "n_models": 9, "name_inframe": 6.588538214201994, "name_best_sampled": 2.6616321183314056, "obrms_inframe": 6.57159, "obrms_aligned": 0.628429, "obrms_fallback": false}

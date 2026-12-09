@@ -1,0 +1,1 @@
+{"pub": "lig_057", "pdb": "7GA3", "resname": "HV2", "chain": "A", "resseq": 705, "heavy_atoms": 7, "smiles": "OC1CS(=O)(=O)C1", "score": -4.318, "n_models": 2, "name_inframe": 1.8174161014237453, "name_best_sampled": 1.8174161014237453, "obrms_inframe": 0.471502, "obrms_aligned": 0.000324166, "obrms_fallback": false}

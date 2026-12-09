@@ -1,0 +1,1 @@
+{"pub": "lig_023", "pdb": "5ZMS", "resname": "DLY", "chain": "F", "resseq": 2, "heavy_atoms": 9, "smiles": "NCCCC[C@H](C=O)N", "score": -4.214, "n_models": 5, "name_inframe": 4.7042355973692, "name_best_sampled": 2.2852750138416362, "obrms_inframe": 4.70424, "obrms_aligned": 1.32565, "obrms_fallback": false}

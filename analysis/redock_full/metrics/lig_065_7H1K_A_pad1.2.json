@@ -1,0 +1,1 @@
+{"pub": "lig_065", "pdb": "7H1K", "resname": "ELQ", "chain": "B", "resseq": 204, "heavy_atoms": 17, "smiles": "CN1CCN(CC1)C(=O)c1ccc(c(c1)F)F", "score": -5.053, "n_models": 11, "name_inframe": 0.22540682175594776, "name_best_sampled": 0.22540682175594776, "obrms_inframe": 0.225407, "obrms_aligned": 0.122458, "obrms_fallback": false}

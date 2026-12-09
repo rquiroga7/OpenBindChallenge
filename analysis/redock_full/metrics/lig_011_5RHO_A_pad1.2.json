@@ -1,0 +1,1 @@
+{"pub": "lig_011", "pdb": "5RHO", "resname": "UQV", "chain": "A", "resseq": 705, "heavy_atoms": 14, "smiles": "OC(=O)Cc1ccccc1NC(=O)C", "score": -4.406, "n_models": 5, "name_inframe": 4.436744817028423, "name_best_sampled": 1.4827551334304279, "obrms_inframe": 4.43674, "obrms_aligned": 1.03042, "obrms_fallback": false}

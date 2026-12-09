@@ -1,0 +1,1 @@
+{"pub": "lig_212", "pdb": "8AQK", "resname": "V7T", "chain": "C", "resseq": 1, "heavy_atoms": 12, "smiles": "NCCCC[C@@H](N=C(N)N)C=O", "score": -5.184, "n_models": 5, "name_inframe": 1.2771514201534602, "name_best_sampled": 1.2771514201534602, "obrms_inframe": 1.27715, "obrms_aligned": 0.517457, "obrms_fallback": false}

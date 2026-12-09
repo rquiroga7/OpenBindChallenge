@@ -1,0 +1,1 @@
+{"pub": "lig_231", "pdb": "7ZVV", "resname": "3CF", "chain": "B", "resseq": 205, "heavy_atoms": 13, "smiles": "O=C[C@H](Cc1cccc(c1)CN)N", "score": -5.503, "n_models": 7, "name_inframe": 1.4646219254863642, "name_best_sampled": 1.4646219254863642, "obrms_inframe": 1.46462, "obrms_aligned": 1.24485, "obrms_fallback": false}

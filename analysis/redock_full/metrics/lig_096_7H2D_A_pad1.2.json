@@ -1,0 +1,1 @@
+{"pub": "lig_096", "pdb": "7H2D", "resname": "GWP", "chain": "B", "resseq": 202, "heavy_atoms": 11, "smiles": "NC(=O)C1=N[C@H](N=C1)C1CC1", "score": -4.626, "n_models": 4, "name_inframe": 1.1765899880587125, "name_best_sampled": 1.1765899880587125, "obrms_inframe": 1.17659, "obrms_aligned": 0.975973, "obrms_fallback": false}

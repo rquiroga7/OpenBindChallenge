@@ -1,0 +1,1 @@
+{"pub": "lig_050", "pdb": "7G9W", "resname": "8C2", "chain": "A", "resseq": 705, "heavy_atoms": 15, "smiles": "CC1=NN=C([C@H]1CNC1CCCCC1)C", "score": -4.752, "n_models": 8, "name_inframe": 2.9463555114751516, "name_best_sampled": 1.8774509136947717, "obrms_inframe": 2.26938, "obrms_aligned": 0.905826, "obrms_fallback": false}

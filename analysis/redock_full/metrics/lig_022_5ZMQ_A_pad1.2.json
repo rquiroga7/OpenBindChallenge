@@ -1,0 +1,1 @@
+{"pub": "lig_022", "pdb": "5ZMQ", "resname": "PAC", "chain": "I", "resseq": 1, "heavy_atoms": 9, "smiles": "O=CCc1ccccc1", "score": -1.738, "n_models": 4, "name_inframe": 2.3810119697305168, "name_best_sampled": 2.163439956283615, "obrms_inframe": 2.38101, "obrms_aligned": 0.508893, "obrms_fallback": false}

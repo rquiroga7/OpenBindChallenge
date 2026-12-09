@@ -1,0 +1,1 @@
+{"pub": "lig_232", "pdb": "8AQA", "resname": "LDO", "chain": "C", "resseq": 4, "heavy_atoms": 9, "smiles": "OCCCC[C@@H](C=O)N", "score": -3.339, "n_models": 7, "name_inframe": 4.207094114574677, "name_best_sampled": 2.838320414924604, "obrms_inframe": 4.20709, "obrms_aligned": 1.17341, "obrms_fallback": false}

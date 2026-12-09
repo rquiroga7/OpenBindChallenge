@@ -1,0 +1,1 @@
+{"pub": "lig_010", "pdb": "5RHM", "resname": "UQS", "chain": "A", "resseq": 705, "heavy_atoms": 14, "smiles": "Fc1ccccc1CNC1=CN=NC1", "score": -3.293, "n_models": 7, "name_inframe": 3.501792459380114, "name_best_sampled": 1.3426662174302926, "obrms_inframe": 3.37181, "obrms_aligned": 0.700703, "obrms_fallback": false}

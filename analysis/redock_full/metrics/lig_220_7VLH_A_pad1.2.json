@@ -1,0 +1,1 @@
+{"pub": "lig_220", "pdb": "7VLH", "resname": "7Q3", "chain": "B", "resseq": 201, "heavy_atoms": 42, "smiles": "NCCCC[C@@H]1NC(=O)[C@@H](CCCCN)NC(=O)CNC(=O)CNC(=O)CNC(=O)[C@@H](CCCCNC1=O)N=C(N)N", "score": -9.624, "n_models": 20, "name_inframe": 1.1891212541801013, "name_best_sampled": 1.1891212541801013, "obrms_inframe": 1.18912, "obrms_aligned": 1.14518, "obrms_fallback": false}

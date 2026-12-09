@@ -1,0 +1,1 @@
+{"pub": "lig_234", "pdb": "8RS6", "resname": "A1H", "chain": "A", "resseq": 1201, "heavy_atoms": 28, "smiles": "O=C(Nc1cccc(c1)C(F)(F)F)NC1=CN(NO1)[C@@H](Cc1ccccc1)C", "score": -6.2, "n_models": 12, "name_inframe": 1.584674504658381, "name_best_sampled": 1.584674504658381, "obrms_inframe": 1.47503, "obrms_aligned": 1.38869, "obrms_fallback": false}

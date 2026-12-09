@@ -1,0 +1,1 @@
+{"pub": "lig_024", "pdb": "5ZMS", "resname": "DAR", "chain": "F", "resseq": 4, "heavy_atoms": 12, "smiles": "OC(=O)[C@@H](CCCN=C(N)N)N", "score": -6.21, "n_models": 5, "name_inframe": 2.312920754515093, "name_best_sampled": 2.232018238426081, "obrms_inframe": 2.13384, "obrms_aligned": 1.09498, "obrms_fallback": false}

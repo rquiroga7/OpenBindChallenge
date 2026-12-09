@@ -1,0 +1,1 @@
+{"pub": "lig_046", "pdb": "7G9S", "resname": "ZUW", "chain": "A", "resseq": 705, "heavy_atoms": 14, "smiles": "CC(=O)N1CCOc2c(C1)cccc2", "score": -2.594, "n_models": 8, "name_inframe": 4.865787786752962, "name_best_sampled": 2.0776192418934025, "obrms_inframe": 4.86579, "obrms_aligned": 0.000509115, "obrms_fallback": false}

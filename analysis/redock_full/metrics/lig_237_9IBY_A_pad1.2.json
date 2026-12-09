@@ -1,0 +1,1 @@
+{"pub": "lig_237", "pdb": "9IBY", "resname": "A1I", "chain": "A", "resseq": 1201, "heavy_atoms": 34, "smiles": "O=C(Nc1cccc(c1)C(F)(F)F)NC1=CN(NO1)Cc1ccc(cn1)c1c(C)ncnc1C", "score": -7.15, "n_models": 14, "name_inframe": 1.4353211671751993, "name_best_sampled": 1.4353211671751993, "obrms_inframe": 1.27459, "obrms_aligned": 1.23868, "obrms_fallback": false}

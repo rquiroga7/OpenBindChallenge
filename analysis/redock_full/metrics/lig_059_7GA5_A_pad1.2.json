@@ -1,0 +1,1 @@
+{"pub": "lig_059", "pdb": "7GA5", "resname": "ZVN", "chain": "A", "resseq": 705, "heavy_atoms": 15, "smiles": "N1CCN(CC1)c1nc2c(s1)cccc2", "score": -4.514, "n_models": 10, "name_inframe": 1.0960995088646528, "name_best_sampled": 1.0960995088646528, "obrms_inframe": 1.0961, "obrms_aligned": 0.000533224, "obrms_fallback": false}

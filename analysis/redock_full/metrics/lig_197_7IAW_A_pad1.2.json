@@ -1,0 +1,1 @@
+{"pub": "lig_197", "pdb": "7IAW", "resname": "WQY", "chain": "D", "resseq": 301, "heavy_atoms": 12, "smiles": "NCc1cnc2c(c1)cccc2", "score": -5.469, "n_models": 6, "name_inframe": 0.340026959715451, "name_best_sampled": 0.340026959715451, "obrms_inframe": 0.340027, "obrms_aligned": 0.244976, "obrms_fallback": false}

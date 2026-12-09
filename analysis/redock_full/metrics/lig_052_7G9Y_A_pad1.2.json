@@ -1,0 +1,1 @@
+{"pub": "lig_052", "pdb": "7G9Y", "resname": "ZV8", "chain": "A", "resseq": 703, "heavy_atoms": 14, "smiles": "CC(c1ncc2c(n1)CCNC2)(C)C", "score": -5.094, "n_models": 7, "name_inframe": 1.4087789292250834, "name_best_sampled": 1.4087789292250834, "obrms_inframe": 0.775251, "obrms_aligned": 0.190151, "obrms_fallback": false}

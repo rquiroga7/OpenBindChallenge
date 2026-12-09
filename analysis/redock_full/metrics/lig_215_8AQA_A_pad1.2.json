@@ -1,0 +1,1 @@
+{"pub": "lig_215", "pdb": "8AQA", "resname": "V8N", "chain": "C", "resseq": 3, "heavy_atoms": 11, "smiles": "O=CCc1cccc(c1)CN", "score": -2.646, "n_models": 4, "name_inframe": 3.6821894919389275, "name_best_sampled": 2.510068905247605, "obrms_inframe": 3.68219, "obrms_aligned": 0.678541, "obrms_fallback": false}

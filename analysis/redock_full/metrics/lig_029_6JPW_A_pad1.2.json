@@ -1,0 +1,1 @@
+{"pub": "lig_029", "pdb": "6JPW", "resname": "C0F", "chain": "J", "resseq": 2, "heavy_atoms": 19, "smiles": "O=C[C@@H]1CSC(=N1)c1nccc(c1)C[C@@H](C(=O)N)N", "score": -4.477, "n_models": 12, "name_inframe": 4.353847916982232, "name_best_sampled": 3.009012576279888, "obrms_inframe": 4.35385, "obrms_aligned": 1.29899, "obrms_fallback": false}

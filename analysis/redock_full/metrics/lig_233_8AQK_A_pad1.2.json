@@ -1,0 +1,1 @@
+{"pub": "lig_233", "pdb": "8AQK", "resname": "4J5", "chain": "C", "resseq": 5, "heavy_atoms": 10, "smiles": "O=C[C@H](CCN=C(N)N)N", "score": -4.529, "n_models": 4, "name_inframe": 5.445015922841732, "name_best_sampled": 1.6532833695407454, "obrms_inframe": 5.35151, "obrms_aligned": 1.00995, "obrms_fallback": false}

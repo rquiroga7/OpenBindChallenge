@@ -1,0 +1,1 @@
+{"pub": "lig_116", "pdb": "7HOM", "resname": "A1B", "chain": "B", "resseq": 202, "heavy_atoms": 16, "smiles": "Cn1cc(nc1[C@H]1CCCNC1)C(F)(F)F", "score": -5.035, "n_models": 6, "name_inframe": 0.7429954575904216, "name_best_sampled": 0.7429954575904216, "obrms_inframe": 0.477351, "obrms_aligned": 0.347307, "obrms_fallback": false}

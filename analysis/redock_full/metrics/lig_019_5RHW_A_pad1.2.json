@@ -1,0 +1,1 @@
+{"pub": "lig_019", "pdb": "5RHW", "resname": "GV1", "chain": "A", "resseq": 705, "heavy_atoms": 14, "smiles": "CN(c1ncnc2c1c(C)c(s2)C)C", "score": -5.034, "n_models": 5, "name_inframe": 4.505157441358578, "name_best_sampled": 1.0190105144557775, "obrms_inframe": 4.46976, "obrms_aligned": 0.509812, "obrms_fallback": false}

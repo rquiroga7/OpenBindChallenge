@@ -1,0 +1,1 @@
+{"pub": "lig_088", "pdb": "7H25", "resname": "K4R", "chain": "B", "resseq": 203, "heavy_atoms": 11, "smiles": "N#Cc1[nH]nc2c1cccc2", "score": -3.567, "n_models": 4, "name_inframe": 0.5732140644090683, "name_best_sampled": 0.5732140644090683, "obrms_inframe": 0.573214, "obrms_aligned": 0.0099075, "obrms_fallback": false}

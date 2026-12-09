@@ -1,0 +1,1 @@
+{"pub": "lig_060", "pdb": "7GA6", "resname": "YFR", "chain": "A", "resseq": 705, "heavy_atoms": 15, "smiles": "O=C1OC(C)(C)Oc2c1cc(Br)c(c2)O", "score": -5.406, "n_models": 8, "name_inframe": 2.845036930047365, "name_best_sampled": 0.3307923820162731, "obrms_inframe": 2.7533, "obrms_aligned": 0.00042701, "obrms_fallback": false}

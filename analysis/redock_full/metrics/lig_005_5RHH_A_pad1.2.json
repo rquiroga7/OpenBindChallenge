@@ -1,0 +1,1 @@
+{"pub": "lig_005", "pdb": "5RHH", "resname": "UQJ", "chain": "A", "resseq": 705, "heavy_atoms": 12, "smiles": "Cn1nc(c(c1)C(=O)N)C(F)F", "score": -2.612, "n_models": 5, "name_inframe": 3.6594606273784853, "name_best_sampled": 3.0385014261419507, "obrms_inframe": 3.65946, "obrms_aligned": 1.06204, "obrms_fallback": false}

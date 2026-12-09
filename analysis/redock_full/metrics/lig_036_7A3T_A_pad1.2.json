@@ -1,0 +1,1 @@
+{"pub": "lig_036", "pdb": "7A3T", "resname": "BMA", "chain": "B", "resseq": 3, "heavy_atoms": 11, "smiles": "OC[C@H]1OC[C@H]([C@H]([C@@H]1O)O)O", "score": -0.01, "n_models": 6, "name_inframe": 2.2445483044276617, "name_best_sampled": 1.997662019825813, "obrms_inframe": 2.24455, "obrms_aligned": 0.380998, "obrms_fallback": false}

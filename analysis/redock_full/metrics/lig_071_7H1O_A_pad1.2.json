@@ -1,0 +1,1 @@
+{"pub": "lig_071", "pdb": "7H1O", "resname": "9OI", "chain": "B", "resseq": 202, "heavy_atoms": 7, "smiles": "NCc1cocn1", "score": -3.85, "n_models": 3, "name_inframe": 0.546239874048023, "name_best_sampled": 0.546239874048023, "obrms_inframe": 0.54624, "obrms_aligned": 0.0461725, "obrms_fallback": false}

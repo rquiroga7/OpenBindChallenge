@@ -1,0 +1,1 @@
+{"pub": "lig_205", "pdb": "7IB3", "resname": "A1C", "chain": "D", "resseq": 201, "heavy_atoms": 9, "smiles": "NCc1ccn(c1)CC", "score": -3.214, "n_models": 4, "name_inframe": 0.6021588937592248, "name_best_sampled": 0.6021588937592248, "obrms_inframe": 0.602159, "obrms_aligned": 0.12473, "obrms_fallback": false}

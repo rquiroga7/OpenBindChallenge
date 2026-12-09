@@ -1,0 +1,1 @@
+{"pub": "lig_027", "pdb": "6ADX", "resname": "ADP", "chain": "A", "resseq": 701, "heavy_atoms": 27, "smiles": "O[C@@H]1[C@@H](CO[P@@](=O)(OP(=O)(O)O)O)O[C@H]([C@@H]1O)n1cnc2c1ncnc2N", "score": -7.893, "n_models": 12, "name_inframe": 3.0416752145998602, "name_best_sampled": 1.4453113210705903, "obrms_inframe": 2.91512, "obrms_aligned": 1.68531, "obrms_fallback": false}

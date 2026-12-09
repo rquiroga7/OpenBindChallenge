@@ -1,0 +1,1 @@
+{"pub": "lig_069", "pdb": "7H1N", "resname": "U4C", "chain": "B", "resseq": 202, "heavy_atoms": 15, "smiles": "O=C1Nc2ccccc2C[C@]21CCCN2", "score": -5.317, "n_models": 7, "name_inframe": 0.20267971449226654, "name_best_sampled": 0.20267971449226654, "obrms_inframe": 0.20268, "obrms_aligned": 0.000429095, "obrms_fallback": false}

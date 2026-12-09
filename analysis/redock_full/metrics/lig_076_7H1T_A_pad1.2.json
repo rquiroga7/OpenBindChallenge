@@ -1,0 +1,1 @@
+{"pub": "lig_076", "pdb": "7H1T", "resname": "W3S", "chain": "B", "resseq": 202, "heavy_atoms": 10, "smiles": "Nc1nnc2n1cccc2", "score": -3.898, "n_models": 3, "name_inframe": 0.135847340791051, "name_best_sampled": 0.135847340791051, "obrms_inframe": 0.135847, "obrms_aligned": 0.00043569, "obrms_fallback": false}

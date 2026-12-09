@@ -1,0 +1,1 @@
+{"pub": "lig_227", "pdb": "7ZLD", "resname": "IY3", "chain": "B", "resseq": 201, "heavy_atoms": 42, "smiles": "NCCCC[C@@H](C(=O)NCCCC[C@H](C(=O)N)N=C(N)N)NC(=O)[C@@H](NC(=O)Cc1cccc(c1)CN)CCCCN", "score": -8.166, "n_models": 20, "name_inframe": 8.427050226728776, "name_best_sampled": 5.035923736610036, "obrms_inframe": 8.42705, "obrms_aligned": 5.00289, "obrms_fallback": false}

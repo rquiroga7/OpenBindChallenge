@@ -1,0 +1,1 @@
+{"pub": "lig_239", "pdb": "9QSP", "resname": "A1J", "chain": "B", "resseq": 201, "heavy_atoms": 12, "smiles": "CC(CNc1ccccn1)(C)C", "score": -4.124, "n_models": 5, "name_inframe": 1.6479744385153552, "name_best_sampled": 1.6479744385153552, "obrms_inframe": 1.15949, "obrms_aligned": 0.748304, "obrms_fallback": false}

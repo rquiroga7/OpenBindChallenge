@@ -1,0 +1,1 @@
+{"pub": "lig_070", "pdb": "7H1N", "resname": "W2M", "chain": "B", "resseq": 204, "heavy_atoms": 15, "smiles": "O=C1Nc2ccccc2C[C@@]21CCCN2", "score": -3.531, "n_models": 6, "name_inframe": 1.4482703937225718, "name_best_sampled": 1.4482703937225718, "obrms_inframe": 1.44827, "obrms_aligned": 0.000489971, "obrms_fallback": false}

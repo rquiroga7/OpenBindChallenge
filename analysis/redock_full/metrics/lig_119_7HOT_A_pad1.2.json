@@ -1,0 +1,1 @@
+{"pub": "lig_119", "pdb": "7HOT", "resname": "A1B", "chain": "B", "resseq": 204, "heavy_atoms": 42, "smiles": "CCC.CCC.C#N.C#C.C=O.CN.CC.CC.CC.CC.O.S.S.N.N.N.N.C.C.C.C.C.C.C.C.C.C.C.C.C", "score": -5.664, "n_models": 7, "name_inframe": 1.9327821299631167, "name_best_sampled": 1.9327821299631167, "obrms_inframe": 1.93278, "obrms_aligned": 1.83373, "obrms_fallback": false}

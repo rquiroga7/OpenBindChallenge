@@ -1,0 +1,1 @@
+{"pub": "lig_229", "pdb": "7ZVV", "resname": "ZAL", "chain": "B", "resseq": 202, "heavy_atoms": 11, "smiles": "O=C[C@@H](CC1CCCCC1)N", "score": -3.366, "n_models": 8, "name_inframe": 1.3962699660817097, "name_best_sampled": 1.3962699660817097, "obrms_inframe": 1.39627, "obrms_aligned": 0.564545, "obrms_fallback": false}

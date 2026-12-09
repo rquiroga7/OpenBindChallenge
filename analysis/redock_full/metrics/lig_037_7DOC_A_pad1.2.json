@@ -1,0 +1,1 @@
+{"pub": "lig_037", "pdb": "7DOC", "resname": "HHC", "chain": "I", "resseq": 1, "heavy_atoms": 22, "smiles": "O=C[C@@H]1CS[C@H](N1)c1nccc(c1)C(=O)NC[C@H](C(=O)N)N", "score": -5.391, "n_models": 7, "name_inframe": 2.571955163613154, "name_best_sampled": 2.571955163613154, "obrms_inframe": 2.57196, "obrms_aligned": 1.3388, "obrms_fallback": false}
