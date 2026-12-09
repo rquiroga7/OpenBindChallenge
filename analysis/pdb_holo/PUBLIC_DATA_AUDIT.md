@@ -11,6 +11,16 @@ consistent with this bracket.
 The old 76-ligand set was produced by three filters that removed most of the
 public chemistry, one of them incorrectly.
 
+## Covalent-ligand filter
+
+The 294-entry superset is preserved in `data/pdb_holo_ids_all294.txt`. A PDB
+`LINK` filter against the ligand inventory removes **29 entries with a
+covalently linked ligand**, leaving **265 non-covalent entries** in
+`data/pdb_holo_ids.txt`. The removed set is in
+`data/pdb_holo_ids_covalent.txt`; see `COVALENT_FILTER.md` for the breakdown
+(5 drug-like covalent entries — 5H6V, 5LC0, 5YOD, 5YOF, 7ZNO — plus peptide,
+isopeptide and N-glycosylation linkages).
+
 ## Where the numbers came from
 
 The ID list is the result of an RCSB **Search API** full-text query, not a
@@ -29,8 +39,8 @@ POST https://search.rcsb.org/rcsbsearch/v2/query
 }
 ```
 
-The API returned `total_count = 294`; `data/pdb_holo_ids.txt` is that
-`result_set`. The earlier list added the filter
+The API returned `total_count = 294`; `data/pdb_holo_ids_all294.txt` is that
+`result_set` (the filtered non-covalent list is separate). The earlier list added the filter
 
 ```json
 {"type": "terminal", "service": "text",
@@ -52,7 +62,7 @@ full-text result.
 7DOC, 7O55, 7OBV, 7OC2, 7PFQ, 7PFY, 7PFZ, 7PG1, 7PGC, 7T17, 7VXY, 8AQA,
 8PN6, 8V0H, 8Y9V`.
 
-All 294 are now downloaded (`data/pdb_holo_ids.txt`, `/tmp/opencode/pdb_holo`).
+All 294 are now downloaded (`data/pdb_holo_ids_all294.txt`, `/tmp/opencode/pdb_holo`).
 
 ## Why the old set had only 76
 
@@ -131,4 +141,7 @@ Reused codes (instances / unique SMILES):
 - `analysis/pdb_holo/all_ligands_unique.csv` — 247 unique chemistry, one
   representative per SMILES.
 - `scripts/build_public_ligand_inventory.py` — reproducible inventory builder.
-- `data/pdb_holo_ids.txt` — the 294 RCSB entry IDs.
+- `data/pdb_holo_ids.txt` — the **265 non-covalent** RCSB entry IDs.
+- `data/pdb_holo_ids_all294.txt` — the original 294-entry superset.
+- `data/pdb_holo_ids_covalent.txt` — the 29 entries removed by the covalent
+  filter; see `COVALENT_FILTER.md`.
