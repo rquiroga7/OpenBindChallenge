@@ -13,10 +13,40 @@ public chemistry, one of them incorrectly.
 
 ## Where the numbers came from
 
-The RCSB full-text query `Zika virus NS2B-NS3 protease` returns **294
-entries** exactly. The earlier scan added `nonpolymer_entity_count > 0`,
+The ID list is the result of an RCSB **Search API** full-text query, not a
+manual text match against individual PDB files. Exact request:
+
+```json
+POST https://search.rcsb.org/rcsbsearch/v2/query
+{
+  "query": {
+    "type": "terminal",
+    "service": "full_text",
+    "parameters": {"value": "Zika virus NS2B-NS3 protease"}
+  },
+  "return_type": "entry",
+  "request_options": {"paginate": {"start": 0, "rows": 1000}}
+}
+```
+
+The API returned `total_count = 294`; `data/pdb_holo_ids.txt` is that
+`result_set`. The earlier list added the filter
+
+```json
+{"type": "terminal", "service": "text",
+ "parameters": {"attribute": "rcsb_entry_info.nonpolymer_entity_count",
+                "operator": "greater", "value": 0}}
+```
+
 which reduced the search to **267** entries. The 27 excluded entries are
-apo/peptide-only (they add no small-molecule ligands):
+apo/peptide-only (they add no small-molecule ligands). The coordinates were
+then downloaded individually from `https://files.rcsb.org/download/<ID>.pdb`.
+
+This is a broad indexed full-text search (titles, abstracts and metadata), so
+it is a candidate set rather than a strict target-sequence definition. A
+stricter UniProt/polymer-entity or sequence-identity query can be run to
+reconcile the count; the challenge's quoted "≈294 entries" matches this
+full-text result.
 
 `29HN, 5GJB, 5GPI, 5GXJ, 5T1V, 5TFN, 5TFO, 5ZMQ, 5ZMS, 5ZOB, 6JPW, 7A3U,
 7DOC, 7O55, 7OBV, 7OC2, 7PFQ, 7PFY, 7PFZ, 7PG1, 7PGC, 7T17, 7VXY, 8AQA,

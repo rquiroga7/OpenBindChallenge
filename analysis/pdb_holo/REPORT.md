@@ -5,8 +5,10 @@ NS2B–NS3 protease structures that contain a bound ligand.
 
 ## Method
 
-- RCSB search: full text `Zika virus NS2B-NS3 protease` with
-  `nonpolymer_entity_count > 0` → **267 entries**.
+- RCSB Search API full text `Zika virus NS2B-NS3 protease` → **294 entries**
+  (current `data/pdb_holo_ids.txt`). The earlier scan added
+  `nonpolymer_entity_count > 0`, which gave the 267 liganded entries used for
+  the contact comparison.
 - Each structure was superposed onto our receptor (`data/29HN.pdb`) using
   shared Cα atoms. The median alignment RMSD was **0.25 Å** (median
   resolution 1.73 Å), confirming that the public structures share the same
@@ -118,4 +120,5 @@ the binding hotspot and protocol behaviour, not per-compound ground truth.
 - `analog_comparison.csv` — the nine close-analogue comparisons above.
 - `analog_ligands/` — those nine crystal ligands transformed into the
   `29HN` frame.
-- `data/pdb_holo_ids.txt` — the 267 RCSB entry IDs.
+- `data/pdb_holo_ids.txt` — the 294 RCSB entry IDs (full-text search; the
+  267-entry liganded subset is documented in `PUBLIC_DATA_AUDIT.md`).
